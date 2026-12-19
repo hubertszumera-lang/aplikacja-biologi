@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biologia rozszerzona 1</title>
+<meta name="claude:search" content="Aplikacja do codziennej nauki biologii rozszerzonej dla klasy 1 liceum, ułożona według podręcznika, z interaktywnym schematem komórki zwierzęcej i roślinnej: cztery działy podzielone na tematy z numerami stron, streszczenia, fiszki z powtórkami w odstępach i mini-testy. Każdego dnia prowadzi przez 30-minutową sesję: powtórka, nowy temat, test. Ma plan nauki z datami, serię dni, punkty XP, poziomy od komórki do biosfery i odznaki.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fdf6f9,#150c1d);--ink:light-dark(#22132f,#f3e9f7);--mute:light-dark(#6b5a78,#b9a6c6);
+--pur:light-dark(#4b2a7a,#9b7ae0);--pink:light-dark(#d63d7a,#ff7eb0);--panel:light-dark(#ffffff,#21152e);
+--line:light-dark(#ead9e6,#3a2a4a);--soft:light-dark(#f7e6ef,#2d1c38);--ok:light-dark(#1f7a4a,#5fd39a);--bad:light-dark(#c22d3d,#ff7a86);--gold:#f2b632}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.08;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+header{background:var(--pur);color:#fff}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding-top:18px}
+.brand{font:800 22px Outfit,sans-serif}
+.stats{display:flex;gap:16px;flex-wrap:wrap;font-weight:600}
+.stats span{display:flex;gap:6px;align-items:center}
+.stats svg{width:20px;height:20px}
+nav{display:flex;gap:2px;margin-top:14px;overflow-x:auto}
+nav a{color:#fff;text-decoration:none;font:600 16px Outfit,sans-serif;padding:12px 16px;border-radius:12px 12px 0 0;white-space:nowrap}
+nav a[aria-current]{background:var(--bg);color:var(--pur)}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+main{padding:26px 0 56px}
+section[hidden]{display:none}
+button{font:600 16px Inter,sans-serif;min-height:44px;border-radius:12px;border:0;padding:10px 18px;cursor:pointer;color:var(--ink);background:var(--panel);border:1px solid var(--line)}
+button:disabled{opacity:.5;cursor:default}
+.b1{background:var(--pur);color:#fff;border-color:var(--pur)}.b2{background:var(--pink);color:#fff;border-color:var(--pink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.muted{color:var(--mute)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:24px;align-items:center}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr) 120px;gap:12px}.ringbox,.ringbox svg{width:120px;height:120px}.ringbox b{font-size:30px}.ringbox span{font-size:12px}}
+.hero h1{font-size:clamp(30px,5vw,46px);font-weight:800;margin:4px 0 10px}
+.ringbox{position:relative;width:200px;height:200px}
+.ringbox svg{width:200px;height:200px;transform:rotate(-90deg)}
+.ringbox div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ringbox b{font:800 44px/1 Outfit,sans-serif}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}
+@media(max-width:640px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{border-radius:16px;padding:16px;background:var(--soft);border:2px solid transparent}
+.step.now{border-color:var(--pink);background:var(--panel)}
+.step.done{opacity:.75}
+.step h3{font-size:19px;margin:4px 0}
+.step small{color:var(--mute)}
+.chip{display:inline-block;font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px;background:var(--soft)}
+.stage{margin-top:8px}
+.card{perspective:1200px;max-width:680px;margin:0 auto}
+.flip{position:relative;min-height:280px;display:grid;transition:transform .45s;transform-style:preserve-3d;cursor:pointer}
+.flip.back{transform:rotateY(180deg)}
+.face{grid-area:1/1;backface-visibility:hidden;border-radius:22px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px}
+.f1{background:var(--pur);color:#fff}.f1 h3{font-size:clamp(24px,4vw,36px)}
+.f2{background:var(--panel);border:2px solid var(--pink);transform:rotateY(180deg);font-size:19px}
+.hint{font-size:14px;opacity:.75;margin-top:14px}
+.rate{justify-content:center;margin-top:16px}
+.rate .no{border-color:var(--bad);color:var(--bad)}.rate .mid{border-color:var(--gold)}.rate .yes{border-color:var(--ok);color:var(--ok)}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--pink);transition:width .3s}
+.q h3{font-size:clamp(22px,3vw,30px);margin:12px 0 16px}
+.opts{display:grid;gap:10px}
+.opts button{text-align:left;border-width:2px;padding:14px 18px;font-weight:400}
+.opts .good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--panel))}
+.opts .wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--panel))}
+.opts button:disabled{opacity:1;color:var(--ink)}
+.sum li{margin:8px 0}
+.sum{padding-left:22px}
+.dz{margin-bottom:26px}
+.dz h2{font-size:28px;display:flex;align-items:center;gap:10px}
+.dz h2 i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin-top:12px}
+.tp{display:block;text-align:left;font-weight:400;padding:14px 16px;border-radius:16px;width:100%}
+.tp b{display:block;font-weight:600;margin-bottom:8px}
+.tp .bar{height:6px;margin-top:8px}
+.plan{list-style:none;padding:0;margin:0}
+.plan li{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line)}
+.plan li.today{background:var(--soft);border-radius:12px;padding-inline:12px}
+.plan li.past{color:var(--mute)}
+@media(max-width:520px){.plan li{grid-template-columns:80px minmax(0,1fr)}.plan li .chip{grid-column:2}}
+.heat{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:230px}
+.heat i{aspect-ratio:1;border-radius:4px;background:var(--line)}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.bd{text-align:center;padding:16px 10px;border-radius:16px;background:var(--soft)}
+.bd svg{width:52px;height:52px}
+.bd.off{opacity:.35;filter:grayscale(1)}
+.bd b{display:block;margin-top:6px}.bd small{color:var(--mute)}
+.lvl{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.lvl span{padding:4px 10px;border-radius:999px;background:var(--soft);font-size:14px}
+.lvl span.on{background:var(--pink);color:#fff}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.big{font:800 46px/1 Outfit,sans-serif;color:var(--pink)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:14px;font-weight:600;z-index:9;max-width:90vw;text-align:center}
+.done-box{text-align:center;padding:30px 10px}
+.done-box .big{font-size:72px}
+footer{color:var(--mute);font-size:14px;padding:20px 0;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){.flip,.bar i{transition:none}}
+
+:root{--cyto:light-dark(#fbe3ee,#3a1f3d)}
+.cell{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:18px}
+@media(max-width:820px){.cell{grid-template-columns:minmax(0,1fr)}}
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:12px}
+.stage svg{width:100%;height:auto;display:block}
+.org{cursor:pointer;transition:filter .15s}
+.org:hover,.org.on{filter:drop-shadow(0 0 6px var(--pink))}
+.org:focus{outline:none}.org:focus-visible{filter:drop-shadow(0 0 8px var(--pink))}
+.lbl{font:600 13px Inter,sans-serif;fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.seg{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:14px;gap:2px}
+.seg button{border:0;background:transparent}
+.seg button[aria-pressed=true]{background:var(--pur);color:#fff}
+.info h2{font-size:clamp(28px,3.5vw,40px);color:var(--pur);margin-bottom:10px}
+.info .tag{display:inline-block;background:var(--soft);border-radius:999px;padding:2px 12px;font-size:14px;margin:0 6px 6px 0}
+.info p{margin:12px 0}
+.info .fact{border-left:4px solid var(--pink);padding:6px 0 6px 14px;color:var(--mute)}
+.list{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.list button{font-size:14px;min-height:40px}
+.list button.on{border-color:var(--pink);color:var(--pink)}
+@media(prefers-reduced-motion:reduce){.org{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="top">
+  <div class="brand">Biologia rozszerzona · klasa 1</div>
+  <div class="stats" aria-label="Twoje postępy">
+   <span title="Seria dni"><svg viewBox="0 0 24 24"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-3-1-6 1-9z" fill="#ffb347"/></svg><b id="hs">0</b>&nbsp;dni</span>
+   <span title="Punkty doświadczenia"><svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z" fill="#f2b632"/></svg><b id="hx">0</b>&nbsp;XP</span>
+   <span title="Poziom"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#ff7eb0"/><circle cx="12" cy="12" r="4" fill="#4b2a7a"/></svg><b id="hl">Komórka</b></span>
+  </div>
+ </div>
+ <nav aria-label="Sekcje"><a href="#dzis">Dziś</a><a href="#dzialy">Działy</a><a href="#komorka">Komórka</a><a href="#plan">Plan</a><a href="#postepy">Postępy</a></nav>
+</div></header>
+<main class="wrap">
+ <section id="v-dzis"><p class="muted">Wczytywanie…</p></section>
+ <section id="v-dzialy" hidden></section>
+ <section id="v-komorka" hidden></section>
+ <section id="v-plan" hidden></section>
+ <section id="v-postepy" hidden></section>
+</main>
+<footer><div class="wrap">Treść według podręcznika „Biologia na czasie 1”, zakres rozszerzony, bez fragmentów oznaczonych nożyczkami. Postęp zapisuje się na Twoim koncie (lub w tej przeglądarce, jeśli konto jest niedostępne).</div></footer>
+<script src="dane.js"></script>
+<script>
+{
+const K=window.KURS;
+const T=[],C={};
+K.forEach((d,di)=>d.t.forEach(t=>{t.d=di;T.push(t);t.c.forEach((c,i)=>C[t.id+'-'+i]={id:t.id+'-'+i,q:c[0],a:c[1],t:t.id,d:di})}));
+const TB=Object.fromEntries(T.map(t=>[t.id,t]));
+const ids=t=>t.c.map((_,i)=>t.id+'-'+i);
+const ALL=Object.keys(C);
+const LV=['Komórka','Tkanka','Narząd','Układ','Organizm','Populacja','Biocenoza','Ekosystem','Biosfera'];
+const LX=[0,250,600,1100,1800,2700,3800,5200,7000];
+const GAP=[0,1,2,4,8,16,32];
+const GOAL=30;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dayNum=(dt=new Date())=>Math.floor((Date.UTC(dt.getFullYear(),dt.getMonth(),dt.getDate()))/864e5);
+const fromDay=n=>{const u=new Date(n*864e5);return new Date(u.getUTCFullYear(),u.getUTCMonth(),u.getUTCDate())};
+const fmt=n=>fromDay(n).toLocaleDateString('pl-PL',{weekday:'short',day:'numeric',month:'short'});
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const $=i=>document.getElementById(i);
+
+// ---------- stan ----------
+const blank=()=>({v:1,ts:0,start:null,xp:0,cards:{},log:{},done:{},topics:{},badges:{},tests:{},sess:null});
+let S=blank();
+const LS='bio-rozsz-1';
+try{const j=JSON.parse(localStorage.getItem(LS));if(j&&j.v)S=Object.assign(blank(),j)}catch(e){}
+let db=null,docRef=null,saveT=null;
+function save(now){
+ S.ts=Date.now();
+ try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}
+ clearTimeout(saveT);
+ const push=()=>{if(docRef)docRef.set(JSON.parse(JSON.stringify(S))).catch(()=>{})};
+ now?push():saveT=setTimeout(push,1500);
+}
+const sync=async()=>{try{
+ const cl=window.claude;if(!cl?.use)return;
+ const [d,u]=await Promise.all([cl.use('db'),cl.use('user')]);
+ if(!d||!u)return;const id=await u.id();if(!id)return;
+ db=d;docRef=db.doc('data/users/'+id+'/postep');
+ const snap=await docRef.get();
+ if(snap.exists){const r=snap.data();if(r&&r.v&&(r.ts||0)>(S.ts||0)){S=Object.assign(blank(),JSON.parse(JSON.stringify(r)));try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}render()}else if((S.ts||0)>(r?.ts||0))save(true)}
+ else if(S.ts)save(true);
+}catch(e){}};
+window.claude?.use?sync():addEventListener('load',sync);
+
+// ---------- logika ----------
+const today=()=>dayNum();
+const card=id=>S.cards[id];
+const due=()=>ALL.filter(id=>S.cards[id]&&S.cards[id].d<=today());
+const mastered=()=>ALL.filter(id=>(S.cards[id]?.b||0)>=3).length;
+const seen=()=>ALL.filter(id=>S.cards[id]).length;
+const level=()=>{let l=0;LX.forEach((x,i)=>{if(S.xp>=x)l=i});return l};
+const mins=d=>Math.floor((S.log[d]||0)/60);
+const activeDay=d=>S.done[d]||mins(d)>=20;
+function streak(){let n=0,d=today();if(!activeDay(d))d--;while(activeDay(d)){n++;d--}return n}
+function bestStreak(){const ks=[...Object.keys(S.log),...Object.keys(S.done)].map(Number);if(!ks.length)return 0;let b=0,c=0;for(let d=Math.min(...ks);d<=today();d++){c=activeDay(d)?c+1:0;b=Math.max(b,c)}return b}
+const topicPct=t=>{const c=ids(t);return Math.round(c.reduce((s,id)=>s+Math.min(S.cards[id]?.b||0,3),0)/(c.length*3)*100)};
+const nextTopic=()=>T.find(t=>!S.topics[t.id]);
+function addXP(n,why){const l=level();S.xp+=n;if(level()>l)toast('Nowy poziom: '+LV[level()]+'!');else if(why)toast('+'+n+' XP · '+why)}
+function rateCard(id,r){
+ const c=S.cards[id]||{b:0,d:today()};
+ if(r===0){c.b=1;c.d=today()}
+ else if(r===1){c.b=Math.max(1,c.b);c.d=today()+1}
+ else{c.b=Math.min(6,c.b+1);c.d=today()+GAP[c.b];S.xp+=c.b<=1?10:5}
+ S.cards[id]=c;
+}
+// Plan: kolejne dni od dziś; co 7. dzień powtórka; po zakończeniu działu dzień testu działu.
+function buildPlan(){
+ if(S.start==null)S.start=today();
+ const items=[];
+ K.forEach((d,di)=>{d.t.forEach(t=>items.push({k:'t',t}));items.push({k:'dz',d:di})});
+ const out=[];let day=today()+(S.done[today()]?1:0),n=0;
+ const left=items.filter(it=>it.k==='t'?!S.topics[it.t.id]:!S.tests['dz'+it.d]);
+ left.forEach(it=>{n++;if(n%7===0){out.push({day,k:'pw'});day++}out.push({day,...it});day++});
+ return out;
+}
+function todayKind(){const p=buildPlan()[0];return p||{k:'end'}}
+function badgeList(){
+ const st=Math.max(bestStreak(),streak());
+ return [
+  ['Pierwszy krok','Ukończ pierwszą sesję',Object.keys(S.done).length>=1,'#d63d7a'],
+  ['Rozgrzewka','Seria 3 dni',st>=3,'#ffb347'],['Tydzień nauki','Seria 7 dni',st>=7,'#ff8a3d'],['Dwa tygodnie','Seria 14 dni',st>=14,'#e0452c'],['Miesiąc!','Seria 30 dni',st>=30,'#b0182c'],
+  ['50 fiszek','Opanuj 50 fiszek',mastered()>=50,'#1f8a8a'],['150 fiszek','Opanuj 150 fiszek',mastered()>=150,'#16625f'],
+  ['Bezbłędnie','Test bez pomyłki',Object.values(S.tests).some(x=>x===100),'#f2b632'],
+  ...K.map((d,i)=>[d.n,'Zalicz test działu',!!S.tests['dz'+i],d.kol])];
+}
+let toastT;function toast(m){let el=$('toast');if(!el){el=document.createElement('div');el.id='toast';el.className='toast';el.setAttribute('role','status');document.body.append(el)}el.textContent=m;el.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>el.hidden=true,2600)}
+
+// ---------- czas nauki ----------
+let tick=null;
+function timerOn(on){
+ if(on&&!tick)tick=setInterval(()=>{if(document.visibilityState!=='visible')return;const d=today();const before=mins(d);S.log[d]=(S.log[d]||0)+5;if(mins(d)!==before){if(mins(d)===GOAL)toast('30 minut! Cel dnia osiągnięty.');save();hdr();const r=$('ring');if(r)drawRing()}},5000);
+ if(!on&&tick){clearInterval(tick);tick=null}
+}
+function drawRing(){
+ const m=mins(today()),p=Math.min(1,m/GOAL),c=2*Math.PI*86;
+ $('ringc').setAttribute('stroke-dasharray',`${c*p} ${c}`);$('ringc').style.opacity=p?1:0;$('ringm').textContent=m;
+}
+
+// ---------- nagłówek ----------
+function hdr(){$('hs').textContent=streak();$('hx').textContent=S.xp;$('hl').textContent=LV[level()]}
+
+// ---------- sesja dnia ----------
+function newSession(){
+ const k=todayKind();
+ const rev=shuffle(due()).slice(0,k.k==='t'?20:40);
+ S.sess={day:today(),step:0,kind:k.k,topic:k.t?.id||null,dz:k.d??null,rev,ri:0,flip:false,learn:null,li:0,test:null,read:false};
+ if(!rev.length)startStep2(S.sess);
+ save();
+}
+function curSess(){if(!S.sess||S.sess.day!==today())return null;return S.sess}
+function startStep2(s){
+ s.step=1;
+ if(s.kind==='t'){s.learn=ids(TB[s.topic]);}
+ else{s.learn=[];s.step=2;makeTest(s)}
+ s.li=0;s.flip=false;
+}
+function makeTest(s){
+ let pool;
+ if(s.kind==='t')pool=[...shuffle(ids(TB[s.topic])).slice(0,6),...shuffle(ALL.filter(id=>S.cards[id]&&C[id].t!==s.topic)).slice(0,2)];
+ else if(s.kind==='dz')pool=shuffle(ALL.filter(id=>C[id].d===s.dz)).slice(0,15);
+ else pool=shuffle(ALL.filter(id=>S.cards[id])).slice(0,12);
+ if(pool.length<4)pool=shuffle(ALL.filter(id=>C[id].d===0)).slice(0,6);
+ s.test={qs:pool.map(id=>{const same=ALL.filter(x=>x!==id&&C[x].d===C[id].d);return{id,o:shuffle([id,...shuffle(same).slice(0,3)])}}),i:0,ans:[]};
+ s.step=2;
+}
+function finishSession(s){
+ s.step=3;const ok=s.test.ans.filter((a,i)=>a===s.test.qs[i].id).length,pct=Math.round(ok/s.test.qs.length*100);
+ s.score=pct;
+ if(s.kind==='t'){S.topics[s.topic]=today();S.tests['t'+s.topic]=Math.max(S.tests['t'+s.topic]||0,pct)}
+ if(s.kind==='dz'){if(pct>=60)S.tests['dz'+s.dz]=pct;else s.fail=true}
+ if(pct===100)S.tests.perfect=100;
+ const first=!S.done[today()];S.done[today()]=1;
+ addXP(50+ok*5,null);
+ const before=Object.keys(S.badges);badgeList().forEach(b=>{if(b[2])S.badges[b[0]]=S.badges[b[0]]||today()});
+ s.newB=Object.keys(S.badges).filter(b=>!before.includes(b));
+ if(first)s.streakNow=streak();
+ save(true);
+}
+const QUOTES=['Mitochondria pracują codziennie — dzisiejsza porcja też zrobiona.','Każda fiszka to nowe połączenie w Twoim mózgu. Dosłownie.','Powtórki w odstępach to najskuteczniejsza znana metoda zapamiętywania.','Pół godziny dziennie to ok. 180 godzin w roku. Matura to doceni.','Fotosynteza też działa krok po kroku.'];
+
+function renderDzis(){
+ const v=$('v-dzis'),s=curSess(),m=mins(today());
+ const k=s?{k:s.kind,t:TB[s.topic],d:s.dz}:todayKind();
+ const nt=nextTopic();
+ const lbl=k.k==='t'?`Nowy temat: ${esc(k.t.id)} ${esc(k.t.n)}`:k.k==='pw'?'Dzień powtórek: utrwalasz wszystko, co już znasz':k.k==='dz'?`Test działu: ${esc(K[k.d].n)}`:'Cały materiał przerobiony — teraz codzienne powtórki';
+ const dueN=due().length;
+ const ring=`<div class="ringbox"><svg id="ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="86" fill="none" stroke="var(--line)" stroke-width="16"/><circle id="ringc" cx="100" cy="100" r="86" fill="none" stroke="var(--pink)" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 600"/></svg><div><b id="ringm">${m}</b><span class="muted">z ${GOAL} min dziś</span></div></div>`;
+ const stepState=i=>!s?'':s.step>i?'done':s.step===i?'now':'';
+ const steps=`<div class="steps">
+  <div class="step ${stepState(0)}"><span class="chip">ok. 5 min</span><h3>1. Rozgrzewka</h3><small>${dueN?`${Math.min(dueN,k.k==='t'?20:40)} fiszek do powtórki`:'Brak zaległych powtórek'}</small></div>
+  <div class="step ${stepState(1)}"><span class="chip">ok. 15 min</span><h3>2. ${k.k==='t'?'Nowy temat':k.k==='end'?'Powtórki':'Utrwalanie'}</h3><small>${k.k==='t'?'Streszczenie i nowe fiszki':'Bez nowego materiału'}</small></div>
+  <div class="step ${stepState(2)}"><span class="chip">ok. 10 min</span><h3>3. Mini-test</h3><small>${k.k==='dz'?'15 pytań z działu, zaliczenie od 60%':'Pytania zamknięte'}</small></div></div>`;
+ let body='';
+ if(!s){
+  const done=S.done[today()];
+  body=`<div class="row">${done?`<button class="b1" id="go">Jeszcze jedna sesja</button>`:`<button class="b2" id="go">Zacznij dzisiejszą sesję</button>`}<span class="muted">${done?'Dzisiejsza sesja zaliczona. Możesz dalej się uczyć — kolejny temat z planu.':'Seria rośnie, gdy ukończysz sesję albo uczysz się min. 20 minut.'}</span></div>`;
+ } else body=`<div id="run" class="stage"></div>`;
+ v.innerHTML=`<div class="hero"><div><span class="chip">Dzień ${S.start==null?1:today()-S.start+1} · ${esc(fmt(today()))}</span><h1>${lbl}</h1><p class="muted">${streak()?`Seria: ${streak()} ${streak()===1?'dzień':'dni'} z rzędu. Nie przerywaj jej!`:'Zacznij serię — wystarczy jedna sesja dziennie.'} Opanowane fiszki: ${mastered()} z ${ALL.length}.</p></div>${ring}</div>${steps}${body}`;
+ drawRing();
+ if(!s){$('go').onclick=()=>{newSession();renderDzis()};timerOn(false);return}
+ timerOn(s.step<3);
+ runSession(s);
+}
+function runSession(s){
+ const el=$('run');if(!el)return;
+ if(s.step===0){
+  if(s.ri>=s.rev.length){startStep2(s);save();return renderDzis()}
+  return flash(el,s.rev[s.ri],s,'Rozgrzewka',s.ri,s.rev.length,r=>{rateCard(s.rev[s.ri],r);if(r===0)s.rev.push(s.rev[s.ri]);s.ri++;s.flip=false;save();runSession(s);hdr()});
+ }
+ if(s.step===1){
+  const t=TB[s.topic];
+  if(!s.read){el.innerHTML=`<div class="panel"><span class="chip">${esc(K[t.d].n)}</span><h2 style="font-size:30px;margin:8px 0">${esc(t.id)} ${esc(t.n)}</h2><p class="muted">Podręcznik s. ${esc(t.p)}${t.w?' · treść wstępna (uzupełnię z kolejnej części podręcznika)':''}. Przeczytaj streszczenie, a potem te strony w podręczniku.</p><ol class="sum">${t.s.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><div class="row"><button class="b1" id="rd">Przeczytane — do fiszek (${t.c.length})</button></div></div>`;
+   $('rd').onclick=()=>{s.read=true;save();runSession(s)};return}
+  if(s.li>=s.learn.length){makeTest(s);save();return renderDzis()}
+  return flash(el,s.learn[s.li],s,'Nowe fiszki',s.li,s.learn.length,r=>{rateCard(s.learn[s.li],r);if(r===0)s.learn.push(s.learn[s.li]);s.li++;s.flip=false;save();runSession(s);hdr()});
+ }
+ if(s.step===2)return quiz(el,s.test,()=>{finishSession(s);renderDzis();hdr()},()=>save());
+ if(s.step===3){
+  const nt=nextTopic();
+  el.innerHTML=`<div class="panel done-box"><div class="big">${s.score}%</div><h2>${s.fail?'Prawie! Test działu zaliczysz od 60% — spróbuj jutro.':s.score>=80?'Świetna robota!':'Sesja ukończona!'}</h2>
+  <p class="muted">${esc(QUOTES[today()%QUOTES.length])}</p>
+  ${s.streakNow?`<p><b>Seria: ${s.streakNow} ${s.streakNow===1?'dzień':'dni'}</b></p>`:''}
+  ${s.newB?.length?`<p>Nowa odznaka: <b>${s.newB.map(esc).join(', ')}</b></p>`:''}
+  <div class="row" style="justify-content:center"><button class="b1" id="again">${nt?'Następny temat (dodatkowo)':'Kolejna powtórka'}</button><a href="#postepy"><button tabindex="-1">Zobacz postępy</button></a></div></div>`;
+  $('again').onclick=()=>{S.sess=null;newSession();renderDzis()};
+ }
+}
+function flash(el,id,st,title,i,n,cb){
+ const c=C[id],t=TB[c.t];
+ el.innerHTML=`<div class="card"><div class="row" style="justify-content:space-between;margin-bottom:8px"><span class="chip">${esc(title)} · ${esc(t.id)} ${esc(t.n)}</span><span class="muted">${i+1} / ${n}</span></div><div class="bar" style="margin-bottom:14px"><i style="width:${i/n*100}%"></i></div>
+ <div class="flip ${st.flip?'back':''}" id="fl" tabindex="0" role="button" aria-label="Odwróć fiszkę"><div class="face f1"><h3>${esc(c.q)}</h3><div class="hint">Pomyśl o odpowiedzi, potem kliknij lub naciśnij spację</div></div><div class="face f2"><div>${esc(c.a)}</div></div></div>
+ <div class="row rate" id="rt" ${st.flip?'':'hidden'}><button class="no" data-r="0">Nie wiem (1)</button><button class="mid" data-r="1">Trudne (2)</button><button class="yes" data-r="2">Wiem (3)</button></div></div>`;
+ const fl=$('fl');
+ const flip=()=>{st.flip=!st.flip;fl.classList.toggle('back',st.flip);$('rt').hidden=!st.flip};
+ fl.onclick=flip;fl.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();flip()}};
+ $('rt').onclick=e=>{const b=e.target.closest('[data-r]');if(b)cb(+b.dataset.r)};
+ keyH=e=>{if(e.target.tagName==='INPUT')return;if(e.key===' '&&e.target===document.body){e.preventDefault();flip()}if(st.flip&&['1','2','3'].includes(e.key))cb(+e.key-1)};
+}
+let keyH=null;addEventListener('keydown',e=>{if(keyH&&document.querySelector('#fl'))keyH(e)});
+function quiz(el,q,onEnd,onSave){
+ if(q.i>=q.qs.length)return onEnd();
+ keyH=null;
+ const it=q.qs[q.i],a=q.ans[q.i],ok=q.ans.filter((x,i)=>x===q.qs[i].id).length;
+ el.innerHTML=`<div class="panel q"><div class="row" style="justify-content:space-between"><span class="chip">Mini-test · pytanie ${q.i+1} z ${q.qs.length}</span><span class="muted">Poprawne: ${ok}</span></div><div class="bar" style="margin-top:10px"><i style="width:${q.i/q.qs.length*100}%"></i></div>
+ <h3>${esc(C[it.id].q)}</h3><p class="muted" style="margin-top:-8px">Wybierz właściwą odpowiedź.</p>
+ <div class="opts">${it.o.map(o=>`<button data-o="${o}" ${a!=null?'disabled':''} class="${a!=null?(o===it.id?'good':o===a?'wrong':''):''}">${esc(C[o].a)}</button>`).join('')}</div>
+ ${a!=null?`<div class="row" style="margin-top:16px"><b style="color:${a===it.id?'var(--ok)':'var(--bad)'}">${a===it.id?'Dobrze!':'Nie tym razem — zapamiętaj zieloną odpowiedź.'}</b><button class="b1" id="qn">${q.i+1<q.qs.length?'Dalej':'Wynik'}</button></div>`:''}</div>`;
+ el.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{q.ans[q.i]=b.dataset.o;if(b.dataset.o!==it.id){const c=S.cards[it.id];if(c){c.b=1;c.d=today()+1}}onSave();quiz(el,q,onEnd,onSave)});
+ if(a!=null){$('qn').onclick=()=>{q.i++;onSave();quiz(el,q,onEnd,onSave)};$('qn').focus()}
+}
+
+// ---------- działy ----------
+let open=null;
+function renderDzialy(){
+ const v=$('v-dzialy');
+ if(open&&open.t){return topicView(v)}
+ v.innerHTML=`<h1 style="font-size:clamp(30px,5vw,44px);margin-bottom:6px">Działy i tematy</h1><p class="muted" style="margin-top:0">${T.length} tematów, ${ALL.length} fiszek. Pasek pokazuje, jak dobrze znasz fiszki tematu.</p>`+
+ K.map((d,di)=>{const p=Math.round(d.t.reduce((s,t)=>s+topicPct(t),0)/d.t.length);
+ return `<div class="dz"><h2><i style="background:${d.kol}"></i>${di+1}. ${esc(d.n)} <span class="chip">${p}%</span>${S.tests['dz'+di]?'<span class="chip">test zaliczony</span>':''}</h2><div class="tl">${d.t.map(t=>`<button class="tp" data-t="${t.id}"><b>${t.id} ${esc(t.n)}</b><span class="muted">s. ${esc(t.p)} · ${t.c.length} fiszek · ${S.topics[t.id]?'przerobiony':'do nauki'}${t.w?' · treść wstępna':''}</span><div class="bar"><i style="width:${topicPct(t)}%;background:${d.kol}"></i></div></button>`).join('')}</div></div>`}).join('');
+ v.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{open={t:b.dataset.t,mode:'sum'};renderDzialy();scrollTo(0,0)});
+}
+function topicView(v){
+ const t=TB[open.t];
+ v.innerHTML=`<button id="bk">← Wszystkie działy</button><div class="panel" style="margin-top:14px"><span class="chip">${esc(K[t.d].n)}</span><h2 style="font-size:clamp(26px,4vw,38px);margin:8px 0">${t.id} ${esc(t.n)}</h2><p class="muted">Podręcznik s. ${esc(t.p)}${t.w?' · treść wstępna, uzupełnię ją z kolejnej części podręcznika':''}</p>
+ <ol class="sum">${t.s.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
+ <div class="row"><button class="b1" id="lf">Ucz się fiszek (${t.c.length})</button><button id="lt">Test tematu</button><button id="ll">Lista fiszek</button></div></div><div id="tv" style="margin-top:18px"></div>`;
+ $('bk').onclick=()=>{open=null;keyH=null;timerOn(!!curSess()&&curSess().step<3&&location.hash==='#dzis');renderDzialy()};
+ const tv=$('tv');
+ const learn=()=>{timerOn(true);const st={flip:false,q:shuffle(ids(t)),i:0};const go=()=>{if(st.i>=st.q.length){save();tv.innerHTML=`<div class="panel done-box"><h2>Temat powtórzony!</h2><p class="muted">Fiszki trafiły do powtórek w odstępach.</p></div>`;return}flash(tv,st.q[st.i],st,'Nauka tematu',st.i,st.q.length,r=>{rateCard(st.q[st.i],r);if(r===0)st.q.push(st.q[st.i]);st.i++;st.flip=false;save();hdr();go()})};go()};
+ $('lf').onclick=learn;
+ $('lt').onclick=()=>{timerOn(true);const s={kind:'t',topic:t.id};makeTest(s);quiz(tv,s.test,()=>{const ok=s.test.ans.filter((a,i)=>a===s.test.qs[i].id).length,p=Math.round(ok/s.test.qs.length*100);S.tests['t'+t.id]=Math.max(S.tests['t'+t.id]||0,p);if(p===100)S.tests.perfect=100;addXP(ok*5,'test tematu');save();hdr();tv.innerHTML=`<div class="panel done-box"><div class="big">${p}%</div><h2>${p>=80?'Bardzo dobrze!':'Powtórz fiszki i spróbuj jeszcze raz.'}</h2></div>`},()=>save())};
+ $('ll').onclick=()=>{tv.innerHTML=`<div class="panel"><table style="width:100%;border-collapse:collapse">${t.c.map(c=>`<tr><td style="padding:10px 8px;border-bottom:1px solid var(--line);font-weight:600;width:38%;vertical-align:top">${esc(c[0])}</td><td style="padding:10px 8px;border-bottom:1px solid var(--line)">${esc(c[1])}</td></tr>`).join('')}</table></div>`};
+}
+
+// ---------- plan ----------
+function renderPlan(){
+ const v=$('v-plan'),p=buildPlan();
+ const doneT=T.filter(t=>S.topics[t.id]).sort((a,b)=>S.topics[a.id]-S.topics[b.id]);
+ const end=p.length?p[p.length-1].day:today();
+ const name=x=>x.k==='t'?`${x.t.id} ${esc(x.t.n)}`:x.k==='pw'?'Powtórka tygodnia':`Test działu: ${esc(K[x.d].n)}`;
+ const tag=x=>x.k==='t'?esc(K[x.t.d].n):x.k==='pw'?'powtórki':'sprawdzian';
+ v.innerHTML=`<div class="grid2"><div><h1 style="font-size:clamp(30px,5vw,44px)">Twój plan: 30 minut dziennie</h1>
+ <p>Każdy dzień to jedna sesja w trzech krokach: <b>5 min</b> rozgrzewki z powtórkami, <b>15 min</b> nowego tematu (streszczenie i fiszki), <b>10 min</b> mini-testu. Co siódmy dzień jest dniem powtórek bez nowego materiału, a po każdym dziale robisz test działu.</p>
+ <p class="muted">Powtórki w odstępach: fiszka, którą znasz, wraca po 1, 2, 4, 8, 16 i 32 dniach. Taką, której nie znasz, zobaczysz jeszcze tego samego dnia. Gdy opuścisz dzień, plan po prostu przesuwa się dalej.</p></div>
+ <div class="panel"><div class="muted">Przewidywany koniec materiału</div><div class="big">${esc(fromDay(end).toLocaleDateString('pl-PL',{day:'numeric',month:'long'}))}</div><p class="muted">${p.length} dni nauki przed Tobą · przerobione tematy: ${doneT.length} z ${T.length}</p><div class="bar"><i style="width:${doneT.length/T.length*100}%"></i></div></div></div>
+ <h2 style="margin:28px 0 8px">Kolejne dni</h2><ul class="plan">${p.map((x,i)=>`<li class="${i===0?'today':''}"><b>${i===0?'Dziś':esc(fmt(x.day))}</b><span>${name(x)}</span><span class="chip">${tag(x)}</span></li>`).join('')||'<li><span></span><span>Cały materiał przerobiony. Codziennie rób powtórki, żeby nie zapomnieć.</span></li>'}</ul>
+ ${doneT.length?`<h2 style="margin:28px 0 8px">Przerobione</h2><ul class="plan">${doneT.map(t=>`<li class="past"><b>${esc(fmt(S.topics[t.id]))}</b><span>${t.id} ${esc(t.n)}</span><span class="chip">test ${S.tests['t'+t.id]??'–'}%</span></li>`).join('')}</ul>`:''}`;
+}
+
+// ---------- postępy ----------
+const medal=c=>`<svg viewBox="0 0 52 52"><path d="M16 2h8l4 14h-8zM36 2h-8l-4 14h8z" fill="${c}" opacity=".6"/><circle cx="26" cy="32" r="17" fill="${c}"/><circle cx="26" cy="32" r="11" fill="none" stroke="#fff" stroke-width="2.5" opacity=".8"/><path d="M26 24l2.5 5.2 5.5.6-4 3.8 1 5.4-5-2.7-5 2.7 1-5.4-4-3.8 5.5-.6z" fill="#fff"/></svg>`;
+function renderPostepy(){
+ const v=$('v-postepy'),l=level(),nx=LX[l+1];
+ const t0=today()-today()%7-7*7; // 8 tygodni
+ const cells=[];for(let d=t0;d<t0+56;d++){const m=mins(d);const a=d>today()?0:Math.min(1,m/GOAL);cells.push(`<i title="${esc(fmt(d))}: ${m} min" style="${a?`background:color-mix(in srgb,var(--pink) ${20+a*80}%,var(--line))`:''}${d===today()?';outline:2px solid var(--pur)':''}"></i>`)}
+ const week=Array.from({length:7},(_,i)=>mins(today()-i)).reduce((a,b)=>a+b,0);
+ v.innerHTML=`<div class="grid2">
+ <div class="panel"><div class="muted">Poziom</div><div class="big">${LV[l]}</div><p class="muted">${S.xp} XP${nx?` · do poziomu „${LV[l+1]}” brakuje ${nx-S.xp} XP`:' · najwyższy poziom!'}</p>${nx?`<div class="bar"><i style="width:${(S.xp-LX[l])/(nx-LX[l])*100}%"></i></div>`:''}<div class="lvl">${LV.map((n,i)=>`<span class="${i<=l?'on':''}">${n}</span>`).join('')}</div></div>
+ <div class="panel"><div class="row" style="gap:28px"><div><div class="muted">Seria</div><div class="big">${streak()}</div></div><div><div class="muted">Najdłuższa</div><div class="big">${Math.max(bestStreak(),streak())}</div></div><div><div class="muted">Ostatnie 7 dni</div><div class="big">${week}<small style="font-size:18px"> min</small></div></div></div>
+ <p class="muted" style="margin-bottom:8px">Ostatnie 8 tygodni (im ciemniej, tym bliżej 30 minut)</p><div class="heat">${cells.join('')}</div></div></div>
+ <h2 style="margin:28px 0 10px">Fiszki</h2><div class="panel"><div class="row" style="gap:28px"><div><div class="muted">Poznane</div><div class="big">${seen()}</div></div><div><div class="muted">Opanowane</div><div class="big">${mastered()}</div></div><div><div class="muted">Do powtórki dziś</div><div class="big">${due().length}</div></div><div><div class="muted">Wszystkie</div><div class="big">${ALL.length}</div></div></div></div>
+ <h2 style="margin:28px 0 10px">Odznaki</h2><div class="badges">${badgeList().map(b=>`<div class="bd ${b[2]?'':'off'}">${medal(b[3])}<b>${esc(b[0])}</b><small>${esc(b[1])}</small></div>`).join('')}</div>
+ <details style="margin-top:28px"><summary class="muted">Zacznij od nowa</summary><p class="muted">Usuwa cały postęp: XP, serię, fiszki i plan.</p><button id="rs" style="border-color:var(--bad);color:var(--bad)">Usuń postęp</button> <span id="rs2"></span></details>`;
+ $('rs').onclick=()=>{$('rs2').innerHTML='<button id="rsy" class="b2">Tak, usuń wszystko</button>';$('rsy').onclick=()=>{S=blank();save(true);hdr();toast('Postęp wyzerowany');location.hash='#dzis'}};
+}
+
+// ---------- komórka (interaktywny schemat) ----------
+const O={
+ blona:{n:'Błona komórkowa',t:['wszystkie komórki'],tp:'3.2',d:'Dwuwarstwa fosfolipidów i glikolipidów z białkami integralnymi i powierzchniowymi (model płynnej mozaiki). Oddziela komórkę od otoczenia, odbiera sygnały i wybiórczo przepuszcza substancje.',f:'Cholesterol występuje tylko w błonach komórek zwierzęcych — zmniejsza ich płynność.'},
+ jadro:{n:'Jądro komórkowe',t:['eukarionty'],tp:'3.4',d:'Zawiera materiał genetyczny (chromatynę: DNA + histony) i kontroluje procesy życiowe komórki. Otacza je otoczka jądrowa z dwóch błon z porami jądrowymi.',f:'Erytrocyty ssaków tracą jądro podczas specjalizacji.'},
+ jaderko:{n:'Jąderko',t:['wewnątrz jądra'],tp:'3.4',d:'Obszar jądra, w którym powstaje rRNA i są składane podjednostki rybosomów.',f:'Podczas mitozy i mejozy jąderko zanika, bo chromatyna się kondensuje.'},
+ mito:{n:'Mitochondrium',t:['zwierzęca','roślinna','grzybowa'],tp:'3.5',d:'Miejsce oddychania tlenowego. Dwie błony; wewnętrzna tworzy grzebienie z łańcuchem oddechowym i syntazą ATP. W matriks są enzymy cyklu Krebsa, rybosomy i mtDNA.',f:'Pochodzi od proteobakterii (teoria endosymbiozy) — to organellum półautonomiczne.'},
+ er:{n:'Siateczka śródplazmatyczna',t:['eukarionty'],tp:'3.6',d:'System cystern i kanalików powstający z zewnętrznej błony otoczki jądrowej. Szorstka (z rybosomami) syntetyzuje białka błonowe i wydzielnicze; gładka — lipidy, neutralizuje toksyny i magazynuje Ca²⁺.',f:'Dużo siateczki szorstkiej mają komórki wydzielnicze, np. trzustki.'},
+ golgi:{n:'Aparat Golgiego',t:['eukarionty'],tp:'3.6',d:'Stos 3–20 cystern ze strefą wejściową (cis) i wyjściową (trans). Modyfikuje, sortuje i pakuje substancje do pęcherzyków transportujących.',f:'U roślin syntetyzuje pektyny i hemicelulozy do ściany komórkowej.'},
+ rybo:{n:'Rybosomy',t:['wszystkie komórki'],tp:'3.6',d:'Nieobłonione struktury z dwóch podjednostek (rRNA + białka), na których zachodzi synteza białek.',f:'80 S — cytoplazmatyczne eukariontów; 70 S — prokarionty i chloroplasty.'},
+ lizo:{n:'Lizosom',t:['zwierzęca'],tp:'3.6',d:'Pęcherzyk otoczony jedną błoną z enzymami trawiennymi; trawienie wewnątrzkomórkowe zużytych organelli i pobranych cząstek.',f:'Wnętrze ma pH ≈ 5 dzięki pompom protonowym. W komórkach roślin tę funkcję pełnią wakuole lityczne.'},
+ centr:{n:'Centrosom (centriole)',t:['zwierzęca'],tp:'3.4',d:'Struktura z parą centrioli, która organizuje mikrotubule, m.in. wrzeciono podziałowe.',f:'Większość komórek roślinnych nie ma centrosomu — wrzeciono powstaje u nich inaczej.'},
+ cyto:{n:'Cytozol',t:['wszystkie komórki'],tp:'3.4',d:'Płynna część cytoplazmy z cytoszkieletem (filamenty aktynowe, filamenty pośrednie, mikrotubule), w której zanurzone są organella. Zachodzi w nim m.in. glikoliza.',f:'Cytozol ma pH ok. 7,2.'},
+ sciana:{n:'Ściana komórkowa',t:['roślinna'],tp:'3.7',d:'Zewnętrzna warstwa z mikrofibryli celulozy w macierzy z hemiceluloz, pektyn, białek i wody. Nadaje kształt i chroni przed pęknięciem w środowisku hipotonicznym.',f:'Grzyby mają ścianę z chityny, bakterie — z mureiny.'},
+ chloro:{n:'Chloroplast',t:['roślinna'],tp:'3.5',d:'Miejsce fotosyntezy. Dwie błony, tylakoidy (grana) z barwnikami i syntazą ATP oraz stroma z enzymami cyklu Calvina–Bensona.',f:'Pochodzi od sinic — ma własne koliste DNA i rybosomy 70 S.'},
+ wak:{n:'Wakuola',t:['roślinna'],tp:'3.6',d:'Pęcherz otoczony tonoplastem, wypełniony sokiem komórkowym. Utrzymuje turgor, magazynuje jony, substancje zapasowe i produkty uboczne.',f:'Sztywna ściana pozwala roślinom magazynować w wakuoli substancje osmotycznie czynne.'}
+};
+const CS=id=>`class="org" data-o="${id}" tabindex="0" role="button" aria-label="${O[id].n}"`;
+const cMito=(x,y,r)=>`<g ${CS('mito')} transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="34" ry="16" fill="#f08a3c" stroke="#a5481a" stroke-width="2"/><path d="M-24 0 q6 -12 10 0 t10 0 t10 0 t10 0 t10 0" fill="none" stroke="#a5481a" stroke-width="2"/></g>`;
+const cChl=(x,y,r)=>`<g ${CS('chloro')} transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="36" ry="18" fill="#3fa24f" stroke="#1d5e2a" stroke-width="2"/>${[-18,-6,6,18].map(d=>`<rect x="${d-4}" y="-8" width="8" height="16" rx="2" fill="#1d5e2a"/>`).join('')}</g>`;
+const cRibo=[[150,190],[170,330],[300,380],[460,330],[520,200],[250,110],[420,110],[340,300],[200,260]];
+function drawCell(plant){
+ const R=plant?{x:60,y:40,w:520,h:380}:null;
+ let s='';
+ if(plant)s+=`<rect ${CS('sciana')} x="${R.x-14}" y="${R.y-14}" width="${R.w+28}" height="${R.h+28}" rx="26" fill="#9ccf7a" stroke="#4f8a2d" stroke-width="4"/>`;
+ s+=plant?`<rect ${CS('blona')} x="${R.x}" y="${R.y}" width="${R.w}" height="${R.h}" rx="16" fill="var(--cyto)" stroke="#c23f7f" stroke-width="5"/>`
+        :`<path ${CS('blona')} d="M320 28 C470 22 610 110 606 240 C602 360 480 438 320 432 C160 428 36 360 34 230 C30 110 170 34 320 28Z" fill="var(--cyto)" stroke="#c23f7f" stroke-width="5"/>`;
+ s+=`<rect ${CS('cyto')} x="${plant?500:520}" y="${plant?370:380}" width="40" height="30" fill="transparent"/>`;
+ if(plant)s+=`<rect ${CS('wak')} x="250" y="150" width="250" height="170" rx="70" fill="#b9dcf2" stroke="#3d7fb0" stroke-width="3" opacity=".9"/>`;
+ // ER
+ s+=`<g ${CS('er')}>${[0,1,2,3].map(i=>`<path d="M${plant?110:150} ${300+i*16} q30 -20 60 0 t60 0 t60 0" fill="none" stroke="#7b5cc4" stroke-width="7" stroke-linecap="round"/>`).join('')}${[0,1,2,3].flatMap(i=>[0,1,2,3,4,5].map(k=>`<circle cx="${(plant?114:154)+k*34}" cy="${300+i*16-((k%2)?8:-2)}" r="2.6" fill="#2b1650"/>`)).join('')}</g>`;
+ // nucleus
+ const nx=plant?160:290,ny=plant?150:220;
+ s+=`<g ${CS('jadro')}><circle cx="${nx}" cy="${ny}" r="${plant?62:80}" fill="#b49be0" stroke="#4b2a7a" stroke-width="5"/>${[0,60,120,180,240,300].map(a=>`<circle cx="${nx+Math.cos(a*Math.PI/180)*(plant?62:80)}" cy="${ny+Math.sin(a*Math.PI/180)*(plant?62:80)}" r="3" fill="var(--cyto)"/>`).join('')}<path d="M${nx-40} ${ny+20} q20 -30 40 -10 t40 -20" fill="none" stroke="#6d4ca8" stroke-width="2"/></g>`;
+ s+=`<circle ${CS('jaderko')} cx="${nx+14}" cy="${ny-10}" r="${plant?18:24}" fill="#4b2a7a"/>`;
+ // golgi
+ const gx=plant?440:470,gy=plant?360:150;
+ s+=`<g ${CS('golgi')}>${[0,1,2,3,4].map(i=>`<path d="M${gx-40+i*2} ${gy+i*11} q40 -18 ${80-i*4} 0" fill="none" stroke="#e0528f" stroke-width="7" stroke-linecap="round"/>`).join('')}<circle cx="${gx+52}" cy="${gy+8}" r="6" fill="#e0528f"/><circle cx="${gx+50}" cy="${gy+34}" r="5" fill="#e0528f"/></g>`;
+ s+=(plant?[[110,260,-20],[530,90,30]]:[[150,140,-25],[480,300,20],[380,370,-10]]).map(a=>cMito(...a)).join('');
+ if(plant)s+=[[350,85,10],[540,250,80],[170,390,0],[330,360,-8]].map(a=>cChl(...a)).join('');
+ if(!plant){s+=`<g ${CS('lizo')}><circle cx="420" cy="230" r="16" fill="#f6c443" stroke="#a37a0d" stroke-width="2"/><circle cx="415" cy="226" r="3" fill="#a37a0d"/><circle cx="425" cy="235" r="3" fill="#a37a0d"/></g>`;
+  s+=`<g ${CS('centr')} transform="translate(420 100)"><rect x="-14" y="-6" width="28" height="12" rx="3" fill="#3c9aa8"/><rect x="-6" y="-10" width="12" height="28" rx="3" fill="#2a7581" transform="translate(22 6)"/></g>`;}
+ s+=`<g ${CS('rybo')}>${(plant?cRibo.map(([x,y])=>[x-20,y+(y>300?0:20)]):cRibo).map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="#2b1650"/>`).join('')}</g>`;
+ const L=plant?[['jadro',nx,ny-72],['wak',375,240],['sciana',320,20],['chloro',350,62],['er',200,358],['golgi',gx,gy-18],['mito',515,128],['cyto',520,408]]
+  :[['jadro',nx,ny-92],['er',240,358],['golgi',gx,gy-14],['mito',150,110],['lizo',420,268],['centr',420,80],['blona',320,20],['cyto',540,408]];
+ s+=L.map(([k,x,y])=>`<text class="lbl" x="${x}" y="${y}" text-anchor="middle">${({golgi:'Aparat Golgiego',er:'Siateczka (ER)'})[k]||O[k].n.split(' ')[0]}</text>`).join('');
+ return s;
+}
+
+let cellSt={plant:false,sel:'mito'};
+function renderKomorka(){
+ const v=$('v-komorka');
+ if(!v.dataset.ok){
+  v.dataset.ok=1;
+  v.innerHTML=`<h1 style="font-size:clamp(30px,5vw,44px);margin-bottom:6px">Komórka od środka</h1><p class="muted" style="margin-top:0">Kliknij element na schemacie, żeby zobaczyć jego budowę i funkcję. Przycisk pod opisem otwiera temat z podręcznika.</p>
+  <div class="cell"><div><div class="seg" role="group" aria-label="Typ komórki"><button id="t-zw">Zwierzęca</button><button id="t-ro">Roślinna</button></div>
+  <div class="stage"><svg id="csvg" viewBox="0 0 640 460" role="img" aria-label="Schemat komórki"></svg></div></div>
+  <div class="info" id="cinfo" aria-live="polite"></div></div>`;
+  const svg=$('csvg'),info=$('cinfo');
+  const pick=k=>{cellSt.sel=k;drawK()};
+  svg.addEventListener('click',e=>{const g=e.target.closest('[data-o]');if(g)pick(g.dataset.o)});
+  svg.addEventListener('keydown',e=>{const g=e.target.closest('[data-o]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(g.dataset.o)}});
+  info.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)return pick(b.dataset.k);const o=e.target.closest('button[data-open]');if(o){open={t:o.dataset.open,mode:'sum'};location.hash='#dzialy'}});
+  $('t-zw').onclick=()=>{cellSt.plant=false;drawK()};
+  $('t-ro').onclick=()=>{cellSt.plant=true;drawK()};
+ }
+ drawK();
+}
+function drawK(){
+ const svg=$('csvg'),info=$('cinfo');
+ svg.innerHTML=drawCell(cellSt.plant);
+ $('t-zw').setAttribute('aria-pressed',!cellSt.plant);$('t-ro').setAttribute('aria-pressed',cellSt.plant);
+ const have=[...new Set([...svg.querySelectorAll('[data-o]')].map(e=>e.dataset.o))];
+ if(!have.includes(cellSt.sel))cellSt.sel=have[0];
+ svg.querySelectorAll(`[data-o="${cellSt.sel}"]`).forEach(e=>e.classList.add('on'));
+ const o=O[cellSt.sel],t=TB[o.tp];
+ info.innerHTML=`<h2>${o.n}</h2>${o.t.map(x=>`<span class="tag">${x}</span>`).join('')}<p>${o.d}</p><p class="fact">${o.f}</p>
+ ${t?`<button class="b1" data-open="${t.id}">Temat ${t.id} ${esc(t.n)} →</button>`:''}
+ <div class="list">${have.map(k=>`<button data-k="${k}" class="${k===cellSt.sel?'on':''}">${O[k].n}</button>`).join('')}</div>`;
+}
+
+// ---------- routing ----------
+const V=['dzis','dzialy','komorka','plan','postepy'];
+function render(){
+ const h=location.hash.slice(1),cur=V.includes(h)?h:'dzis';
+ V.forEach(x=>$('v-'+x).hidden=x!==cur);
+ document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+cur?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ keyH=null;timerOn(false);hdr();
+ ({dzis:renderDzis,dzialy:renderDzialy,komorka:renderKomorka,plan:renderPlan,postepy:renderPostepy})[cur]();
+}
+addEventListener('hashchange',()=>{render();scrollTo(0,0)});
+if(S.start==null){S.start=today();}
+render();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biologia: komórka od środka</title>
+<meta name="claude:search" content="Interaktywna aplikacja do nauki biologii po polsku. Klikasz organella na rysunku komórki zwierzęcej lub roślinnej i czytasz, do czego służą, a potem uczysz się z fiszek i rozwiązujesz quiz z wynikiem. Fioletowo-różowa kolorystyka jak barwienie preparatu mikroskopowego.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fdf6f9,#160d1f);--ink:light-dark(#22132f,#f3e9f7);--mute:light-dark(#6b5a78,#b9a6c6);
+--pur:light-dark(#4b2a7a,#9b7ae0);--pink:light-dark(#d63d7a,#ff7eb0);--panel:light-dark(#ffffff,#21152e);
+--line:light-dark(#ead9e6,#3a2a4a);--cyto:light-dark(#fbe3ee,#3a1f3d);--ok:light-dark(#1f7a4a,#5fd39a);--bad:light-dark(#c22d3d,#ff7a86)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.05;margin:0}
+header{background:var(--pur);color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;padding-top:28px;padding-bottom:0}
+h1{font-size:clamp(32px,5vw,48px);font-weight:800}
+header p{margin:6px 0 18px;opacity:.85;max-width:60ch}
+nav{display:flex;gap:4px}
+nav a{color:#fff;text-decoration:none;font:600 16px Outfit,sans-serif;padding:12px 18px;border-radius:12px 12px 0 0;min-height:44px}
+nav a[aria-current]{background:var(--bg);color:var(--pur)}
+nav a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+main{padding:28px 0 48px}
+section[hidden]{display:none}
+.cell{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:820px){.cell{grid-template-columns:minmax(0,1fr)}}
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:12px}
+svg{width:100%;height:auto;display:block}
+.org{cursor:pointer;transition:filter .15s}
+.org:hover,.org.on{filter:drop-shadow(0 0 6px var(--pink))}
+.org:focus{outline:none}.org:focus-visible{filter:drop-shadow(0 0 8px var(--pink))}
+.lbl{font:600 13px Inter,sans-serif;fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.seg{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:14px}
+button{font:600 16px Inter,sans-serif;min-height:44px;border-radius:10px;border:0;padding:8px 16px;cursor:pointer;background:transparent;color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--pur);color:#fff}
+.info h2{font-size:clamp(28px,3.5vw,40px);color:var(--pur);margin-bottom:10px}
+.info .tag{display:inline-block;background:var(--cyto);color:var(--ink);border-radius:999px;padding:2px 12px;font-size:14px;margin:0 6px 6px 0}
+.info p{margin:12px 0}
+.info .fact{border-left:4px solid var(--pink);padding:6px 0 6px 14px;color:var(--mute)}
+.list{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.list button{background:var(--panel);border:1px solid var(--line);font-size:14px;min-height:40px}
+.list button.on{border-color:var(--pink);color:var(--pink)}
+.card{perspective:1200px;max-width:640px;margin:0 auto}
+.flip{position:relative;height:300px;transition:transform .5s;transform-style:preserve-3d;cursor:pointer}
+.flip.back{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:28px}
+.f1{background:var(--pur);color:#fff}.f1 h3{font-size:clamp(30px,5vw,44px)}
+.f2{background:var(--panel);border:2px solid var(--pink);transform:rotateY(180deg);font-size:18px}
+.hint{font-size:14px;opacity:.75;margin-top:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin-top:18px}
+.btn{background:var(--pur);color:#fff}.btn2{background:var(--panel);border:1px solid var(--line)}
+.btnp{background:var(--pink);color:#fff}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;max-width:640px;margin:0 auto 18px}
+.bar i{display:block;height:100%;background:var(--pink);transition:width .3s}
+.quiz{max-width:720px;margin:0 auto}
+.quiz h3{font-size:clamp(24px,3vw,32px);margin:8px 0 18px}
+.opts{display:grid;gap:10px}
+.opts button{text-align:left;background:var(--panel);border:2px solid var(--line);padding:14px 18px}
+.opts button.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--panel))}
+.opts button.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--panel))}
+.opts button:disabled{cursor:default;color:var(--ink)}
+.exp{margin-top:16px;color:var(--mute)}
+.meta{display:flex;justify-content:space-between;color:var(--mute);font-size:14px}
+.score{text-align:center;padding:30px 0}
+.score b{display:block;font:800 clamp(64px,12vw,120px)/1 Outfit,sans-serif;color:var(--pink)}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding:18px 0}
+@media(prefers-reduced-motion:reduce){.flip,.bar i,.org{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div><h1>Komórka od środka</h1><p>Kliknij organellum, przejrzyj fiszki, sprawdź się w quizie.</p></div>
+  <nav aria-label="Sekcje"><a href="#komorka">Komórka</a><a href="#fiszki">Fiszki</a><a href="#quiz">Quiz</a></nav>
+</div></header>
+<main class="wrap">
+  <section id="v-komorka">
+    <div class="cell">
+      <div>
+        <div class="seg" role="group" aria-label="Typ komórki">
+          <button id="t-zw" aria-pressed="true">Zwierzęca</button><button id="t-ro" aria-pressed="false">Roślinna</button>
+        </div>
+        <div class="stage"><svg id="svg" viewBox="0 0 640 460" role="img" aria-label="Schemat komórki"></svg></div>
+      </div>
+      <div class="info" id="info" aria-live="polite"></div>
+    </div>
+  </section>
+  <section id="v-fiszki" hidden>
+    <div class="bar"><i id="fbar"></i></div>
+    <div class="card"><div class="flip" id="flip" tabindex="0" role="button" aria-label="Odwróć fiszkę">
+      <div class="face f1"><h3 id="fq"></h3><div class="hint">Kliknij lub naciśnij spację, aby odwrócić</div></div>
+      <div class="face f2"><div id="fa"></div></div>
+    </div></div>
+    <div class="row"><button class="btn2" id="fprev">← Poprzednia</button><span id="fnum"></span><button class="btn2" id="fnext">Następna →</button><button class="btn2" id="fmix">Wymieszaj</button></div>
+  </section>
+  <section id="v-quiz" hidden><div class="quiz" id="qz"></div></section>
+</main>
+<footer><div class="wrap">Materiał na poziomie szkoły średniej. Wynik quizu zapisuje się tylko w tej przeglądarce.</div></footer>
+
+<script>
+{
+const O={
+ blona:{n:'Błona komórkowa',t:['wszystkie komórki'],d:'Podwójna warstwa fosfolipidów z białkami. Oddziela wnętrze komórki od otoczenia i decyduje, co wchodzi i wychodzi (półprzepuszczalność).',f:'Model budowy błony nazywa się modelem płynnej mozaiki.'},
+ jadro:{n:'Jądro komórkowe',t:['eukarionty'],d:'Zawiera DNA w postaci chromatyny i steruje pracą komórki. Otoczone podwójną otoczką jądrową z porami.',f:'Erytrocyty ssaków nie mają jądra.'},
+ jaderko:{n:'Jąderko',t:['wewnątrz jądra'],d:'Miejsce syntezy rRNA i składania podjednostek rybosomów.',f:'Jąderko nie ma własnej błony.'},
+ mito:{n:'Mitochondrium',t:['zwierzęca','roślinna'],d:'Centrum oddychania komórkowego: wytwarza ATP. Ma dwie błony; wewnętrzna tworzy grzebienie (cristae).',f:'Ma własne DNA i rybosomy — ślad endosymbiozy.'},
+ er:{n:'Siateczka śródplazmatyczna szorstka',t:['zwierzęca','roślinna'],d:'System kanałów pokrytych rybosomami. Syntetyzuje i transportuje białka, m.in. wydzielnicze i błonowe.',f:'Siateczka gładka (bez rybosomów) produkuje lipidy i odtruwa.'},
+ golgi:{n:'Aparat Golgiego',t:['zwierzęca','roślinna'],d:'Stos spłaszczonych cystern. Modyfikuje, sortuje i pakuje białka do pęcherzyków.',f:'Tworzy lizosomy i — w roślinach — składniki ściany komórkowej.'},
+ rybo:{n:'Rybosomy',t:['wszystkie komórki'],d:'Małe struktury z rRNA i białek, na których zachodzi translacja, czyli synteza białek.',f:'Rybosomy prokariontów (70S) są mniejsze niż eukariontów (80S).'},
+ lizo:{n:'Lizosom',t:['głównie zwierzęca'],d:'Pęcherzyk z enzymami hydrolitycznymi. Trawi zużyte organella i pochłonięte cząstki.',f:'Wnętrze lizosomu ma kwaśne pH ok. 5.'},
+ centr:{n:'Centriole',t:['zwierzęca'],d:'Para cylindrów z mikrotubul. Organizują wrzeciono podziałowe w czasie mitozy.',f:'Większość roślin okrytonasiennych nie ma centrioli.'},
+ cyto:{n:'Cytoplazma',t:['wszystkie komórki'],d:'Płynne wnętrze komórki (cytozol) z organellami. Zachodzi w niej m.in. glikoliza.',f:'Cytozol to ok. 70–80% wody.'},
+ sciana:{n:'Ściana komórkowa',t:['roślinna'],d:'Sztywna warstwa z celulozy na zewnątrz błony. Nadaje kształt i chroni przed pęknięciem.',f:'Grzyby mają ścianę z chityny, bakterie — z mureiny.'},
+ chloro:{n:'Chloroplast',t:['roślinna'],d:'Miejsce fotosyntezy. Zawiera chlorofil w tylakoidach ułożonych w grana.',f:'Podobnie jak mitochondrium ma własne DNA.'},
+ wak:{n:'Wakuola',t:['roślinna'],d:'Duży pęcherz z sokiem komórkowym. Magazynuje substancje i utrzymuje turgor.',f:'Może zajmować do 90% objętości komórki.'}
+};
+const S=id=>`class="org" data-o="${id}" tabindex="0" role="button" aria-label="${O[id].n}"`;
+const mito=(x,y,r)=>`<g ${S('mito')} transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="34" ry="16" fill="#f08a3c" stroke="#a5481a" stroke-width="2"/><path d="M-24 0 q6 -12 10 0 t10 0 t10 0 t10 0 t10 0" fill="none" stroke="#a5481a" stroke-width="2"/></g>`;
+const chl=(x,y,r)=>`<g ${S('chloro')} transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="36" ry="18" fill="#3fa24f" stroke="#1d5e2a" stroke-width="2"/>${[-18,-6,6,18].map(d=>`<rect x="${d-4}" y="-8" width="8" height="16" rx="2" fill="#1d5e2a"/>`).join('')}</g>`;
+const ribo=[[150,190],[170,330],[300,380],[460,330],[520,200],[250,110],[420,110],[340,300],[200,260]];
+function draw(plant){
+ const R=plant?{x:60,y:40,w:520,h:380}:null;
+ let s='';
+ if(plant)s+=`<rect ${S('sciana')} x="${R.x-14}" y="${R.y-14}" width="${R.w+28}" height="${R.h+28}" rx="26" fill="#9ccf7a" stroke="#4f8a2d" stroke-width="4"/>`;
+ s+=plant?`<rect ${S('blona')} x="${R.x}" y="${R.y}" width="${R.w}" height="${R.h}" rx="16" fill="var(--cyto)" stroke="#c23f7f" stroke-width="5"/>`
+        :`<path ${S('blona')} d="M320 28 C470 22 610 110 606 240 C602 360 480 438 320 432 C160 428 36 360 34 230 C30 110 170 34 320 28Z" fill="var(--cyto)" stroke="#c23f7f" stroke-width="5"/>`;
+ s+=`<rect ${S('cyto')} x="${plant?500:520}" y="${plant?370:380}" width="40" height="30" fill="transparent"/>`;
+ if(plant)s+=`<rect ${S('wak')} x="250" y="150" width="250" height="170" rx="70" fill="#b9dcf2" stroke="#3d7fb0" stroke-width="3" opacity=".9"/>`;
+ // ER
+ s+=`<g ${S('er')}>${[0,1,2,3].map(i=>`<path d="M${plant?110:150} ${300+i*16} q30 -20 60 0 t60 0 t60 0" fill="none" stroke="#7b5cc4" stroke-width="7" stroke-linecap="round"/>`).join('')}${[0,1,2,3].flatMap(i=>[0,1,2,3,4,5].map(k=>`<circle cx="${(plant?114:154)+k*34}" cy="${300+i*16-((k%2)?8:-2)}" r="2.6" fill="#2b1650"/>`)).join('')}</g>`;
+ // nucleus
+ const nx=plant?160:290,ny=plant?150:220;
+ s+=`<g ${S('jadro')}><circle cx="${nx}" cy="${ny}" r="${plant?62:80}" fill="#b49be0" stroke="#4b2a7a" stroke-width="5"/>${[0,60,120,180,240,300].map(a=>`<circle cx="${nx+Math.cos(a*Math.PI/180)*(plant?62:80)}" cy="${ny+Math.sin(a*Math.PI/180)*(plant?62:80)}" r="3" fill="var(--cyto)"/>`).join('')}<path d="M${nx-40} ${ny+20} q20 -30 40 -10 t40 -20" fill="none" stroke="#6d4ca8" stroke-width="2"/></g>`;
+ s+=`<circle ${S('jaderko')} cx="${nx+14}" cy="${ny-10}" r="${plant?18:24}" fill="#4b2a7a"/>`;
+ // golgi
+ const gx=plant?440:470,gy=plant?360:150;
+ s+=`<g ${S('golgi')}>${[0,1,2,3,4].map(i=>`<path d="M${gx-40+i*2} ${gy+i*11} q40 -18 ${80-i*4} 0" fill="none" stroke="#e0528f" stroke-width="7" stroke-linecap="round"/>`).join('')}<circle cx="${gx+52}" cy="${gy+8}" r="6" fill="#e0528f"/><circle cx="${gx+50}" cy="${gy+34}" r="5" fill="#e0528f"/></g>`;
+ s+=(plant?[[110,260,-20],[530,90,30]]:[[150,140,-25],[480,300,20],[380,370,-10]]).map(a=>mito(...a)).join('');
+ if(plant)s+=[[350,85,10],[540,250,80],[170,390,0],[330,360,-8]].map(a=>chl(...a)).join('');
+ if(!plant){s+=`<g ${S('lizo')}><circle cx="420" cy="230" r="16" fill="#f6c443" stroke="#a37a0d" stroke-width="2"/><circle cx="415" cy="226" r="3" fill="#a37a0d"/><circle cx="425" cy="235" r="3" fill="#a37a0d"/></g>`;
+  s+=`<g ${S('centr')} transform="translate(420 100)"><rect x="-14" y="-6" width="28" height="12" rx="3" fill="#3c9aa8"/><rect x="-6" y="-10" width="12" height="28" rx="3" fill="#2a7581" transform="translate(22 6)"/></g>`;}
+ s+=`<g ${S('rybo')}>${(plant?ribo.map(([x,y])=>[x-20,y+(y>300?0:20)]):ribo).map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="#2b1650"/>`).join('')}</g>`;
+ const L=plant?[['jadro',nx,ny-72],['wak',375,240],['sciana',320,20],['chloro',350,62],['er',200,358],['golgi',gx,gy-18],['mito',515,128],['cyto',520,408]]
+  :[['jadro',nx,ny-92],['er',240,358],['golgi',gx,gy-14],['mito',150,110],['lizo',420,268],['centr',420,80],['blona',320,20],['cyto',540,408]];
+ s+=L.map(([k,x,y])=>`<text class="lbl" x="${x}" y="${y}" text-anchor="middle">${({golgi:'Aparat Golgiego',er:'Siateczka (ER)'})[k]||O[k].n.split(' ')[0]}</text>`).join('');
+ return s;
+}
+let st={view:'komorka',plant:false,sel:'mito',fi:0,order:null,flipped:false,q:{i:0,ans:[],order:null}};
+const $=i=>document.getElementById(i);
+const svg=$('svg'),info=$('info');
+function renderCell(){
+ svg.innerHTML=draw(st.plant);
+ $('t-zw').setAttribute('aria-pressed',!st.plant);$('t-ro').setAttribute('aria-pressed',st.plant);
+ const have=[...new Set([...svg.querySelectorAll('[data-o]')].map(e=>e.dataset.o))];
+ if(!have.includes(st.sel))st.sel=have[0];
+ svg.querySelectorAll(`[data-o="${st.sel}"]`).forEach(e=>e.classList.add('on'));
+ const o=O[st.sel];
+ info.innerHTML=`<h2>${o.n}</h2>${o.t.map(t=>`<span class="tag">${t}</span>`).join('')}<p>${o.d}</p><p class="fact">${o.f}</p>
+ <div class="list">${have.map(k=>`<button data-k="${k}" class="${k===st.sel?'on':''}">${O[k].n}</button>`).join('')}</div>`;
+}
+const pick=k=>{st.sel=k;renderCell();save()};
+svg.addEventListener('click',e=>{const g=e.target.closest('[data-o]');if(g)pick(g.dataset.o)});
+svg.addEventListener('keydown',e=>{const g=e.target.closest('[data-o]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(g.dataset.o)}});
+info.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)pick(b.dataset.k)});
+$('t-zw').onclick=()=>{st.plant=false;renderCell();save()};
+$('t-ro').onclick=()=>{st.plant=true;renderCell();save()};
+
+const F=[
+ ['Mitochondrium','Wytwarza ATP w procesie oddychania komórkowego.'],['Chloroplast','Przeprowadza fotosyntezę: CO₂ + H₂O + światło → glukoza + O₂.'],
+ ['Rybosom','Synteza białek (translacja).'],['Mitoza','Podział jądra dający dwie genetycznie identyczne komórki potomne (2n → 2n).'],
+ ['Mejoza','Podział redukcyjny: z komórki 2n powstają cztery komórki 1n — gamety lub zarodniki.'],['DNA','Kwas deoksyrybonukleinowy: podwójna helisa, zasady A–T i G–C.'],
+ ['Gen','Odcinek DNA kodujący białko lub funkcjonalne RNA.'],['Fenotyp','Zespół cech organizmu wynikający z genotypu i wpływu środowiska.'],
+ ['Osmoza','Przenikanie wody przez błonę półprzepuszczalną w stronę roztworu o wyższym stężeniu.'],['Enzym','Biokatalizator (zwykle białko), który obniża energię aktywacji reakcji.'],
+ ['Homeostaza','Utrzymywanie stałych warunków środowiska wewnętrznego organizmu.'],['Fotosynteza — faza jasna','Zachodzi w tylakoidach: powstaje ATP, NADPH i tlen z rozkładu wody.'],
+ ['Cykl Calvina','Faza ciemna fotosyntezy w stromie: wiązanie CO₂ i synteza cukrów.'],['Allel dominujący','Ujawnia się w fenotypie już w jednej kopii (heterozygota Aa).'],
+ ['Ekosystem','Biocenoza (organizmy) razem z biotopem (środowisko nieożywione).']
+];
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function renderF(){
+ const ord=st.order||F.map((_,i)=>i),c=F[ord[st.fi]];
+ $('fq').textContent=c[0];$('fa').textContent=c[1];
+ $('flip').classList.toggle('back',st.flipped);
+ $('fnum').textContent=`${st.fi+1} / ${F.length}`;
+ $('fbar').style.width=((st.fi+1)/F.length*100)+'%';
+}
+const flip=()=>{st.flipped=!st.flipped;renderF();save()};
+$('flip').onclick=flip;
+$('flip').onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();flip()}};
+const go=d=>{st.fi=(st.fi+d+F.length)%F.length;st.flipped=false;renderF();save()};
+$('fprev').onclick=()=>go(-1);$('fnext').onclick=()=>go(1);
+$('fmix').onclick=()=>{st.order=shuffle(F.map((_,i)=>i));st.fi=0;st.flipped=false;renderF();save()};
+addEventListener('keydown',e=>{if(st.view==='fiszki'&&e.target.tagName!=='BUTTON'){if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)}});
+
+const Q=[
+ ['Które organellum jest miejscem oddychania komórkowego?',['Chloroplast','Mitochondrium','Aparat Golgiego','Lizosom'],1,'Mitochondria wytwarzają większość ATP komórki.'],
+ ['Czego NIE ma typowa komórka zwierzęca?',['Rybosomów','Błony komórkowej','Ściany komórkowej','Jądra'],2,'Ścianę komórkową mają rośliny, grzyby i bakterie.'],
+ ['Gdzie zachodzi translacja?',['Na rybosomach','W jąderku','W wakuoli','W lizosomie'],0,'Rybosom odczytuje mRNA i łączy aminokwasy w białko.'],
+ ['Ile komórek potomnych powstaje w mejozie?',['Dwie','Trzy','Cztery','Osiem'],2,'Mejoza to dwa podziały: powstają cztery komórki haploidalne.'],
+ ['Która para zasad występuje w DNA?',['A–U','G–T','A–T','C–A'],2,'W DNA: A–T i G–C. Uracyl (U) występuje w RNA.'],
+ ['Krzyżówka Aa × Aa. Jaki odsetek potomstwa ma fenotyp recesywny?',['0%','25%','50%','75%'],1,'Tylko genotyp aa (1 z 4) ujawnia cechę recesywną.'],
+ ['Gdzie zachodzi faza jasna fotosyntezy?',['W stromie','W tylakoidach','W cytozolu','W mitochondrium'],1,'Faza jasna — błony tylakoidów; cykl Calvina — stroma.'],
+ ['Co jest głównym składnikiem ściany komórkowej roślin?',['Chityna','Mureina','Celuloza','Skrobia'],2,'Celuloza to polisacharyd z glukozy.'],
+ ['Komórkę roślinną włożono do wody destylowanej. Co się stanie?',['Plazmoliza','Pęknie','Turgor wzrośnie','Nic'],2,'Woda wnika osmotycznie, a ściana chroni przed pęknięciem.'],
+ ['Która struktura organizuje wrzeciono podziałowe w komórce zwierzęcej?',['Centriole','Jąderko','Siateczka gładka','Peroksysom'],0,'Centriole wchodzą w skład centrosomu.']
+];
+function renderQ(){
+ const q=st.q,el=$('qz');
+ if(!q.order){q.order=shuffle(Q.map((_,i)=>i))}
+ if(q.i>=Q.length){
+  const ok=q.ans.filter((a,i)=>a===Q[q.order[i]][2]).length;
+  let best=0;try{best=+localStorage.getItem('bio-best')||0;if(ok>best)localStorage.setItem('bio-best',ok)}catch(e){}
+  el.innerHTML=`<div class="score"><b>${ok}/${Q.length}</b><h3>${ok>=9?'Świetnie! Komórka nie ma przed Tobą tajemnic.':ok>=6?'Dobrze — przejrzyj fiszki i spróbuj znowu.':'Warto powtórzyć materiał w zakładce Komórka.'}</h3><p>Najlepszy wynik: ${Math.max(ok,best)}/${Q.length}</p><div class="row"><button class="btnp" id="qre">Zagraj jeszcze raz</button></div></div>`;
+  $('qre').onclick=()=>{st.q={i:0,ans:[],order:null};renderQ();save()};return;
+ }
+ const [t,opts,good,ex]=Q[q.order[q.i]],a=q.ans[q.i];
+ const okSoFar=q.ans.filter((x,i)=>x===Q[q.order[i]][2]).length;
+ el.innerHTML=`<div class="bar"><i style="width:${q.i/Q.length*100}%"></i></div><div class="meta"><span>Pytanie ${q.i+1} z ${Q.length}</span><span>Poprawne: ${okSoFar}</span></div><h3>${t}</h3>
+ <div class="opts">${opts.map((o,i)=>`<button data-i="${i}" ${a!=null?'disabled':''} class="${a!=null?(i===good?'good':i===a?'wrong':''):''}">${o}</button>`).join('')}</div>
+ ${a!=null?`<p class="exp">${a===good?'Dobrze! ':'Niestety. '}${ex}</p><div class="row"><button class="btn" id="qn">${q.i+1<Q.length?'Dalej →':'Zobacz wynik'}</button></div>`:''}`;
+ el.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{q.ans[q.i]=+b.dataset.i;renderQ();save()});
+ if(a!=null)$('qn').onclick=()=>{q.i++;renderQ();save();$('qz').querySelector('button')?.focus()};
+}
+const views=['komorka','fiszki','quiz'];
+function route(){
+ const h=location.hash.slice(1);st.view=views.includes(h)?h:'komorka';
+ views.forEach(v=>{$('v-'+v).hidden=v!==st.view});
+ document.querySelectorAll('nav a').forEach(a=>a.href.endsWith('#'+st.view)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+}
+addEventListener('hashchange',route);
+const save=()=>{};
+function start(d){
+ if(d&&d.q)Object.assign(st,d);
+ route();renderCell();renderF();renderQ();
+}
+window.claude?.hot?.snapshot(()=>({plant:st.plant,sel:st.sel,fi:st.fi,order:st.order,flipped:st.flipped,q:st.q}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
