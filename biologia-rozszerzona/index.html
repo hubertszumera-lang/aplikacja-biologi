@@ -422,6 +422,10 @@ const O={
  cyto:{n:'Cytozol',t:['wszystkie komórki'],tp:'3.4',d:'Płynna część cytoplazmy z cytoszkieletem (filamenty aktynowe, filamenty pośrednie, mikrotubule), w której zanurzone są organella. Zachodzi w nim m.in. glikoliza.',f:'Cytozol ma pH ok. 7,2.'},
  sciana:{n:'Ściana komórkowa',t:['roślinna'],tp:'3.7',d:'Zewnętrzna warstwa z mikrofibryli celulozy w macierzy z hemiceluloz, pektyn, białek i wody. Nadaje kształt i chroni przed pęknięciem w środowisku hipotonicznym.',f:'Grzyby mają ścianę z chityny, bakterie — z mureiny.'},
  chloro:{n:'Chloroplast',t:['roślinna'],tp:'3.5',d:'Miejsce fotosyntezy. Dwie błony, tylakoidy (grana) z barwnikami i syntazą ATP oraz stroma z enzymami cyklu Calvina–Bensona.',f:'Pochodzi od sinic — ma własne koliste DNA i rybosomy 70 S.'},
+ scianaG:{n:'Ściana komórkowa (chitynowa)',t:['grzybowa'],tp:'3.7',d:'Zewnętrzna warstwa komórki grzyba zbudowana głównie z chityny. Nadaje komórce kształt, chroni ją przed uszkodzeniami mechanicznymi, pęknięciem w środowisku hipotonicznym i drobnoustrojami.',f:'Rośliny mają ścianę z celulozy, a bakterie — z mureiny.'},
+ glik:{n:'Ziarna glikogenu',t:['grzybowa','zwierzęca'],tp:'4.9',d:'Glikogen to silnie rozgałęziony polisacharyd zapasowy grzybów i zwierząt, gromadzony w cytozolu w postaci silnie uwodnionych ziaren. W glikogenolizie jest rozkładany do glukozy.',f:'Grzyby, tak jak zwierzęta, magazynują glikogen, a nie skrobię.'},
+ perox:{n:'Peroksysom',t:['eukarionty'],tp:'3.6',d:'Drobny pęcherzyk otoczony jedną błoną, powstający z gładkiej siateczki śródplazmatycznej. Jego enzymy katalizują reakcje z udziałem tlenu, m.in. neutralizowanie substancji szkodliwych.',f:'Katalaza rozkłada szkodliwy H₂O₂: 2 H₂O₂ → 2 H₂O + O₂.'},
+ wakG:{n:'Wakuola',t:['grzybowa'],tp:'3.6',d:'Pęcherz otoczony pojedynczą błoną. Wakuole występują w komórkach grzybów, podobnie jak w komórkach roślin.',f:'W komórkach zwierzęcych wakuole pojawiają się tylko okresowo.'},
  wak:{n:'Wakuola',t:['roślinna'],tp:'3.6',d:'Pęcherz otoczony tonoplastem, wypełniony sokiem komórkowym. Utrzymuje turgor, magazynuje jony, substancje zapasowe i produkty uboczne.',f:'Sztywna ściana pozwala roślinom magazynować w wakuoli substancje osmotycznie czynne.'}
 };
 const CS=id=>`class="org" data-o="${id}" tabindex="0" role="button" aria-label="${O[id].n}"`;
@@ -456,13 +460,32 @@ function drawCell(plant){
  return s;
 }
 
-let cellSt={plant:false,sel:'mito'};
+function drawFungus(){
+ let s=`<rect ${CS('scianaG')} x="30" y="60" width="580" height="340" rx="60" fill="#d9c08a" stroke="#8a6a2a" stroke-width="4"/>`;
+ s+=`<rect ${CS('blona')} x="46" y="76" width="548" height="308" rx="46" fill="var(--cyto)" stroke="#c23f7f" stroke-width="5"/>`;
+ s+=`<rect ${CS('cyto')} x="555" y="345" width="30" height="28" fill="transparent"/>`;
+ s+=`<ellipse ${CS('wakG')} cx="440" cy="235" rx="78" ry="58" fill="#b9dcf2" stroke="#3d7fb0" stroke-width="3" opacity=".9"/>`;
+ s+=`<g ${CS('er')}>${[0,1,2,3].map(i=>`<path d="M100 ${296+i*16} q30 -20 60 0 t60 0 t60 0" fill="none" stroke="#7b5cc4" stroke-width="7" stroke-linecap="round"/>`).join('')}${[0,1,2,3].flatMap(i=>[0,1,2,3,4,5].map(k=>`<circle cx="${104+k*34}" cy="${296+i*16-((k%2)?8:-2)}" r="2.6" fill="#2b1650"/>`)).join('')}</g>`;
+ const nx=190,ny=190;
+ s+=`<g ${CS('jadro')}><circle cx="${nx}" cy="${ny}" r="62" fill="#b49be0" stroke="#4b2a7a" stroke-width="5"/>${[0,60,120,180,240,300].map(a=>`<circle cx="${nx+Math.cos(a*Math.PI/180)*62}" cy="${ny+Math.sin(a*Math.PI/180)*62}" r="3" fill="var(--cyto)"/>`).join('')}<path d="M${nx-34} ${ny+18} q18 -26 34 -8 t34 -18" fill="none" stroke="#6d4ca8" stroke-width="2"/></g>`;
+ s+=`<circle ${CS('jaderko')} cx="${nx+12}" cy="${ny-10}" r="18" fill="#4b2a7a"/>`;
+ const gx=330,gy=112;
+ s+=`<g ${CS('golgi')}>${[0,1,2,3,4].map(i=>`<path d="M${gx-40+i*2} ${gy+i*11} q40 -18 ${80-i*4} 0" fill="none" stroke="#e0528f" stroke-width="7" stroke-linecap="round"/>`).join('')}<circle cx="${gx+52}" cy="${gy+8}" r="6" fill="#e0528f"/><circle cx="${gx+50}" cy="${gy+34}" r="5" fill="#e0528f"/></g>`;
+ s+=[[548,140,30],[318,340,-10],[548,318,-20]].map(a=>cMito(...a)).join('');
+ s+=`<g ${CS('glik')}>${[[118,118],[134,110],[126,132],[144,126],[110,140],[410,340],[426,350],[442,338],[418,362],[436,366]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="#c98bb0" stroke="#8a3f6a" stroke-width="1.5"/>`).join('')}</g>`;
+ s+=`<g ${CS('perox')}><circle cx="300" cy="225" r="14" fill="#9fc8a0" stroke="#3f7a44" stroke-width="2"/><circle cx="300" cy="225" r="5" fill="#3f7a44"/></g>`;
+ s+=`<g ${CS('rybo')}>${[[270,170],[340,280],[470,96],[240,280],[90,220],[380,200],[520,380-20]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="#2b1650"/>`).join('')}</g>`;
+ const L=[['jadro',nx,ny-72],['wakG',440,240],['scianaG',320,52],['er',190,372],['golgi',gx,gy-16],['mito',548,112],['glik',130,100],['perox',300,258],['cyto',520,376]];
+ s+=L.map(([k,x,y])=>`<text class="lbl" x="${x}" y="${y}" text-anchor="middle">${({golgi:'Aparat Golgiego',er:'Siateczka (ER)',glik:'Glikogen'})[k]||O[k].n.split(' ')[0]}</text>`).join('');
+ return s;
+}
+let cellSt={typ:'zw',sel:'mito'};
 function renderKomorka(){
  const v=$('v-komorka');
  if(!v.dataset.ok){
   v.dataset.ok=1;
   v.innerHTML=`<h1 style="font-size:clamp(30px,5vw,44px);margin-bottom:6px">Komórka od środka</h1><p class="muted" style="margin-top:0">Kliknij element na schemacie, żeby zobaczyć jego budowę i funkcję. Przycisk pod opisem otwiera temat z podręcznika.</p>
-  <div class="cell"><div><div class="seg" role="group" aria-label="Typ komórki"><button id="t-zw">Zwierzęca</button><button id="t-ro">Roślinna</button></div>
+  <div class="cell"><div><div class="seg" role="group" aria-label="Typ komórki"><button id="t-zw">Zwierzęca</button><button id="t-ro">Roślinna</button><button id="t-gr">Grzybowa</button></div>
   <div class="stage"><svg id="csvg" viewBox="0 0 640 460" role="img" aria-label="Schemat komórki"></svg></div></div>
   <div class="info" id="cinfo" aria-live="polite"></div></div>`;
   const svg=$('csvg'),info=$('cinfo');
@@ -470,15 +493,14 @@ function renderKomorka(){
   svg.addEventListener('click',e=>{const g=e.target.closest('[data-o]');if(g)pick(g.dataset.o)});
   svg.addEventListener('keydown',e=>{const g=e.target.closest('[data-o]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(g.dataset.o)}});
   info.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)return pick(b.dataset.k);const o=e.target.closest('button[data-open]');if(o){open={t:o.dataset.open,mode:'sum'};location.hash='#dzialy'}});
-  $('t-zw').onclick=()=>{cellSt.plant=false;drawK()};
-  $('t-ro').onclick=()=>{cellSt.plant=true;drawK()};
+  ['zw','ro','gr'].forEach(k=>$('t-'+k).onclick=()=>{cellSt.typ=k;drawK()});
  }
  drawK();
 }
 function drawK(){
  const svg=$('csvg'),info=$('cinfo');
- svg.innerHTML=drawCell(cellSt.plant);
- $('t-zw').setAttribute('aria-pressed',!cellSt.plant);$('t-ro').setAttribute('aria-pressed',cellSt.plant);
+ svg.innerHTML=cellSt.typ==='gr'?drawFungus():drawCell(cellSt.typ==='ro');
+ ['zw','ro','gr'].forEach(k=>$('t-'+k).setAttribute('aria-pressed',cellSt.typ===k));
  const have=[...new Set([...svg.querySelectorAll('[data-o]')].map(e=>e.dataset.o))];
  if(!have.includes(cellSt.sel))cellSt.sel=have[0];
  svg.querySelectorAll(`[data-o="${cellSt.sel}"]`).forEach(e=>e.classList.add('on'));
