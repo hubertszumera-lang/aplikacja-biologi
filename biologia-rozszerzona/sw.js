@@ -1,6 +1,6 @@
 // Service worker: aplikacja działa offline po pierwszym otwarciu.
 // Przy zmianie plików aplikacji podbij numer wersji, żeby stara pamięć podręczna się wyczyściła.
-const WERSJA = 'bio-v1';
+const WERSJA = 'bio-v3';
 const PLIKI = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
   './icon-maskable-512.png', './apple-touch-icon.png', './favicon.png'];
 
