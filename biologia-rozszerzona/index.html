@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Biologia rozszerzona 1</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#4b2a7a">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Biologia">
 <meta name="claude:search" content="Aplikacja do codziennej nauki biologii rozszerzonej dla klasy 1 liceum, ułożona według podręcznika, z interaktywnym schematem komórki zwierzęcej i roślinnej: cztery działy podzielone na tematy z numerami stron, streszczenia, fiszki z powtórkami w odstępach i mini-testy. Każdego dnia prowadzi przez 30-minutową sesję: powtórka, nowy temat, test. Ma plan nauki z datami, serię dni, punkty XP, poziomy od komórki do biosfery i odznaki.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -1146,6 +1153,9 @@ addEventListener('hashchange',()=>{render();scrollTo(0,0)});
 if(S.start==null){S.start=today();}
 render();
 }
+</script>
+<script>
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
 </body>
 </html>

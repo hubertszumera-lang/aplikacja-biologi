@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "Biologia rozszerzona · klasa 1",
+  "short_name": "Biologia",
+  "description": "Codzienna nauka biologii rozszerzonej według podręcznika „Biologia na czasie 1”: fiszki, testy, plan nauki i schematy komórek.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fdf6f9",
+  "theme_color": "#4b2a7a",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Dzisiejsza sesja", "url": "./#dzis", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Komórka", "url": "./#komorka", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}

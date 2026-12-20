@@ -5,6 +5,18 @@ Aplikacje do nauki biologii (zakres rozszerzony, klasa 1).
 - `biologia-rozszerzona/` — główna aplikacja według podręcznika „Biologia na czasie 1”, zakres rozszerzony: 4 działy, 28 tematów, streszczenia, 425 fiszek z powtórkami w odstępach, mini-testy, plan nauki na 30 minut dziennie i zakładka „Komórka” z interaktywnym schematem komórki. Treść kursu jest w tym samym pliku (`window.KURS`), bez fragmentów oznaczonych w podręczniku nożyczkami (treści niewymagane od września 2024).
 - `komorka-od-srodka/` — pierwsza, prostsza aplikacja (schemat komórki, fiszki, quiz). Jej schemat jest już wbudowany w główną aplikację.
 
+## Instalacja jako aplikacja (Windows, Android, iPhone)
+
+Aplikacja jest aplikacją PWA: ma manifest, ikony i service worker, więc po wejściu na stronę przez GitHub Pages można ją zainstalować i działa bez internetu.
+Adres: `https://hubertszumera-lang.github.io/aplikacja-biologi/` (przekierowuje do `biologia-rozszerzona/`).
+
+- **Windows (Edge lub Chrome):** otwórz adres, kliknij ikonę „Zainstaluj” na końcu paska adresu (monitor ze strzałką) albo menu ⋯ → Aplikacje → Zainstaluj tę witrynę jako aplikację. Aplikacja pojawi się w menu Start; można ją przypiąć do paska zadań.
+- **Android (Chrome):** menu ⋮ → Zainstaluj aplikację (lub Dodaj do ekranu głównego).
+- **iPhone/iPad (Safari):** przycisk Udostępnij → Do ekranu początkowego.
+
+Postęp w zainstalowanej aplikacji zapisuje się osobno od pliku otwieranego z dysku (inny adres = osobna pamięć przeglądarki).
+Po zmianie plików aplikacji podbij `WERSJA` w `biologia-rozszerzona/sw.js`, żeby zainstalowane kopie pobrały nowe pliki.
+
 ## Jak pobrać i uruchomić na komputerze
 
 Cała aplikacja to **jeden plik**: `biologia-rozszerzona/index.html` (treść kursu jest w nim w środku).
