@@ -109,7 +109,7 @@ footer{color:var(--mute);font-size:14px;padding:20px 0;border-top:1px solid var(
 .org:hover,.org.on{filter:drop-shadow(0 0 6px var(--pink))}
 .org:focus{outline:none}.org:focus-visible{filter:drop-shadow(0 0 8px var(--pink))}
 .lbl{font:600 13px Inter,sans-serif;fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--panel);stroke-width:4px}
-.seg{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:14px;gap:2px}
+.seg{display:inline-flex;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:14px;gap:2px}
 .seg button{border:0;background:transparent}
 .seg button[aria-pressed=true]{background:var(--pur);color:#fff}
 .info h2{font-size:clamp(28px,3.5vw,40px);color:var(--pur);margin-bottom:10px}
@@ -1008,7 +1008,18 @@ const O={
  jadro:{n:'Jądro komórkowe',t:['eukarionty'],tp:'3.4',d:'Zawiera materiał genetyczny (chromatynę: DNA + histony) i kontroluje procesy życiowe komórki. Otacza je otoczka jądrowa z dwóch błon z porami jądrowymi.',f:'Erytrocyty ssaków tracą jądro podczas specjalizacji.'},
  jaderko:{n:'Jąderko',t:['wewnątrz jądra'],tp:'3.4',d:'Obszar jądra, w którym powstaje rRNA i są składane podjednostki rybosomów.',f:'Podczas mitozy i mejozy jąderko zanika, bo chromatyna się kondensuje.'},
  mito:{n:'Mitochondrium',t:['zwierzęca','roślinna','grzybowa'],tp:'3.5',d:'Miejsce oddychania tlenowego. Dwie błony; wewnętrzna tworzy grzebienie z łańcuchem oddechowym i syntazą ATP. W matriks są enzymy cyklu Krebsa, rybosomy i mtDNA.',f:'Pochodzi od proteobakterii (teoria endosymbiozy) — to organellum półautonomiczne.'},
- er:{n:'Siateczka śródplazmatyczna',t:['eukarionty'],tp:'3.6',d:'System cystern i kanalików powstający z zewnętrznej błony otoczki jądrowej. Szorstka (z rybosomami) syntetyzuje białka błonowe i wydzielnicze; gładka — lipidy, neutralizuje toksyny i magazynuje Ca²⁺.',f:'Dużo siateczki szorstkiej mają komórki wydzielnicze, np. trzustki.'},
+ er:{n:'Siateczka śródplazmatyczna szorstka',t:['eukarionty'],tp:'3.6',d:'Cysterny pokryte rybosomami, powstające z zewnętrznej błony otoczki jądrowej. Syntetyzuje niektóre białka — wydzielnicze i błonowe — oraz je modyfikuje; przekazuje je pęcherzykami do aparatu Golgiego.',f:'Dużo siateczki szorstkiej mają komórki wydzielnicze, np. komórki trzustki.'},
+ ser:{n:'Siateczka śródplazmatyczna gładka',t:['eukarionty'],tp:'3.6',d:'Kanaliki i cysterny bez rybosomów. Miejsce syntezy lipidów (triglicerydów, fosfolipidów, cholesterolu i jego pochodnych), magazynowania jonów i neutralizowania substancji toksycznych.',f:'W wątrobie neutralizuje np. alkohol, a we włóknach mięśniowych magazynuje jony wapnia.'},
+ cytosz:{n:'Cytoszkielet',t:['eukarionty'],tp:'3.4',d:'Sieć włókien białkowych w cytozolu: filamenty aktynowe (ruch pełzakowaty, skurcz mięśni, ruch w komórce), filamenty pośrednie (odporność mechaniczna, np. keratyna) i mikrotubule z tubuliny (położenie organelli, szlaki transportu, wrzeciono podziałowe, rzęski i wici).',f:'Komórki bakterii nie mają cytoszkieletu.'},
+ wakZ:{n:'Wakuola',t:['zwierzęca'],tp:'3.1',d:'Niewyspecjalizowany, pojawiający się okresowo pęcherzyk, który magazynuje różne substancje.',f:'Komórka roślinna ma dużą, centralnie położoną wakuolę, która utrzymuje turgor.'},
+ cytoB:{n:'Cytozol',t:['bakteryjna'],tp:'3.1',d:'Wnętrze komórki bakterii, w którym leżą chromosom bakteryjny, plazmidy i rybosomy. Komórka bakteryjna nie ma organelli otoczonych błonami ani cytoszkieletu.',f:'Brak błon wewnętrznych oznacza brak kompartmentacji.'},
+ nukleoid:{n:'Chromosom bakteryjny (nukleoid)',t:['bakteryjna'],tp:'3.1',d:'Koliście zamknięta cząsteczka DNA z białkami histonopodobnymi; zawiera zwykle wszystkie geny niezbędne do funkcjonowania komórki. Obszar cytozolu z chromosomem to nukleoid — pełni funkcję jądra.',f:'U eukariontów DNA jest liniowy, połączony z histonami i zamknięty w jądrze.'},
+ plazmid:{n:'Plazmidy',t:['bakteryjna'],tp:'3.1',d:'Małe koliste cząsteczki DNA. Ich geny zawierają informacje o cechach przydatnych, ale nie zawsze niezbędnych do życia bakterii.',f:'Przykład: geny oporności na antybiotyki.'},
+ rzeska:{n:'Rzęska bakteryjna',t:['bakteryjna'],tp:'3.4',d:'Białkowy twór umożliwiający aktywny ruch bakterii. Składa się z ciałka podstawowego, haka i włókna.',f:'Ma inną budowę niż rzęska eukariotyczna (układ mikrotubul 9×2+2).'},
+ otoczka:{n:'Otoczka śluzowa',t:['bakteryjna'],tp:'3.1',d:'Otacza niektóre komórki bakterii; jest zbudowana głównie z polisacharydów.',f:'Nie wszystkie bakterie mają otoczkę.'},
+ blonaZ:{n:'Błona zewnętrzna',t:['bakteryjna'],tp:'3.1',d:'Dodatkowa błona na powierzchni ściany komórkowej niektórych bakterii (autotroficznych i heterotroficznych).',f:'Nie występuje u wszystkich bakterii.'},
+ scianaB:{n:'Ściana komórkowa (mureinowa)',t:['bakteryjna'],tp:'3.7',d:'Występuje u większości bakterii. Jest zbudowana m.in. z mureiny — peptydoglikanu z naprzemiennych łańcuchów NAG i NAM połączonych krótkimi peptydami. Jest sztywna i mocna.',f:'Chroni komórkę przed pęknięciem w środowisku hipotonicznym.'},
+ wpuk:{n:'Wpuklenia błony komórkowej',t:['bakteryjna'],tp:'3.1',d:'Błona komórkowa bakterii tworzy wpuklenia zwiększające jej powierzchnię; zachodzą w nich procesy oddychania tlenowego — pełnią funkcję mitochondriów.',f:'U bakterii fotosyntetyzujących fotosynteza zachodzi na tylakoidach (chromatoforach).'},
  golgi:{n:'Aparat Golgiego',t:['eukarionty'],tp:'3.6',d:'Stos 3–20 cystern ze strefą wejściową (cis) i wyjściową (trans). Modyfikuje, sortuje i pakuje substancje do pęcherzyków transportujących.',f:'U roślin syntetyzuje pektyny i hemicelulozy do ściany komórkowej.'},
  rybo:{n:'Rybosomy',t:['wszystkie komórki'],tp:'3.6',d:'Nieobłonione struktury z dwóch podjednostek (rRNA + białka), na których zachodzi synteza białek.',f:'80 S — cytoplazmatyczne eukariontów; 70 S — prokarionty i chloroplasty.'},
  lizo:{n:'Lizosom',t:['zwierzęca'],tp:'3.6',d:'Pęcherzyk otoczony jedną błoną z enzymami trawiennymi; trawienie wewnątrzkomórkowe zużytych organelli i pobranych cząstek.',f:'Wnętrze ma pH ≈ 5 dzięki pompom protonowym. W komórkach roślin tę funkcję pełnią wakuole lityczne.'},
@@ -1018,59 +1029,77 @@ const O={
  chloro:{n:'Chloroplast',t:['roślinna'],tp:'3.5',d:'Miejsce fotosyntezy. Dwie błony, tylakoidy (grana) z barwnikami i syntazą ATP oraz stroma z enzymami cyklu Calvina–Bensona.',f:'Pochodzi od sinic — ma własne koliste DNA i rybosomy 70 S.'},
  scianaG:{n:'Ściana komórkowa (chitynowa)',t:['grzybowa'],tp:'3.7',d:'Zewnętrzna warstwa komórki grzyba zbudowana głównie z chityny. Nadaje komórce kształt, chroni ją przed uszkodzeniami mechanicznymi, pęknięciem w środowisku hipotonicznym i drobnoustrojami.',f:'Rośliny mają ścianę z celulozy, a bakterie — z mureiny.'},
  glik:{n:'Ziarna glikogenu',t:['grzybowa','zwierzęca'],tp:'4.9',d:'Glikogen to silnie rozgałęziony polisacharyd zapasowy grzybów i zwierząt, gromadzony w cytozolu w postaci silnie uwodnionych ziaren. W glikogenolizie jest rozkładany do glukozy.',f:'Grzyby, tak jak zwierzęta, magazynują glikogen, a nie skrobię.'},
- perox:{n:'Peroksysom',t:['eukarionty'],tp:'3.6',d:'Drobny pęcherzyk otoczony jedną błoną, powstający z gładkiej siateczki śródplazmatycznej. Jego enzymy katalizują reakcje z udziałem tlenu, m.in. neutralizowanie substancji szkodliwych.',f:'Katalaza rozkłada szkodliwy H₂O₂: 2 H₂O₂ → 2 H₂O + O₂.'},
+ perox:{n:'Peroksysom',t:['zwierzęca','roślinna','grzybowa'],tp:'3.6',d:'Drobny pęcherzyk otoczony jedną błoną, powstający z gładkiej siateczki śródplazmatycznej. Jego enzymy katalizują reakcje z udziałem tlenu, m.in. neutralizowanie substancji szkodliwych.',f:'Katalaza rozkłada szkodliwy H₂O₂: 2 H₂O₂ → 2 H₂O + O₂.'},
  wakG:{n:'Wakuola',t:['grzybowa'],tp:'3.6',d:'Pęcherz otoczony pojedynczą błoną. Wakuole występują w komórkach grzybów, podobnie jak w komórkach roślin.',f:'W komórkach zwierzęcych wakuole pojawiają się tylko okresowo.'},
  wak:{n:'Wakuola',t:['roślinna'],tp:'3.6',d:'Pęcherz otoczony tonoplastem, wypełniony sokiem komórkowym. Utrzymuje turgor, magazynuje jony, substancje zapasowe i produkty uboczne.',f:'Sztywna ściana pozwala roślinom magazynować w wakuoli substancje osmotycznie czynne.'}
 };
 const CS=id=>`class="org" data-o="${id}" tabindex="0" role="button" aria-label="${O[id].n}"`;
 const cMito=(x,y,r)=>`<g ${CS('mito')} transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="34" ry="16" fill="#f08a3c" stroke="#a5481a" stroke-width="2"/><path d="M-24 0 q6 -12 10 0 t10 0 t10 0 t10 0 t10 0" fill="none" stroke="#a5481a" stroke-width="2"/></g>`;
 const cChl=(x,y,r)=>`<g ${CS('chloro')} transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="36" ry="18" fill="#3fa24f" stroke="#1d5e2a" stroke-width="2"/>${[-18,-6,6,18].map(d=>`<rect x="${d-4}" y="-8" width="8" height="16" rx="2" fill="#1d5e2a"/>`).join('')}</g>`;
-const cRibo=[[150,190],[170,330],[300,380],[460,330],[520,200],[250,110],[420,110],[340,300],[200,260]];
-function drawCell(plant){
- const R=plant?{x:60,y:40,w:520,h:380}:null;
+const cER=(x,y)=>`<g ${CS('er')}>${[0,1,2,3].map(i=>`<path d="M${x} ${y+i*16} q30 -20 60 0 t60 0 t60 0" fill="none" stroke="#7b5cc4" stroke-width="7" stroke-linecap="round"/>`).join('')}${[0,1,2,3].flatMap(i=>[0,1,2,3,4,5].map(k=>`<circle cx="${x+4+k*34}" cy="${y+i*16-((k%2)?8:-2)}" r="2.6" fill="#2b1650"/>`)).join('')}</g>`;
+const cSER=(x,y)=>`<g ${CS('ser')}>${[0,1,2].map(i=>`<path d="M${x+i*6} ${y+i*14} q20 -14 40 0 t40 0 t40 0" fill="none" stroke="#b39ce8" stroke-width="6" stroke-linecap="round"/>`).join('')}</g>`;
+const cNuc=(x,y,r)=>`<g ${CS('jadro')}><circle cx="${x}" cy="${y}" r="${r}" fill="#b49be0" stroke="#4b2a7a" stroke-width="5"/>${[0,60,120,180,240,300].map(a=>`<circle cx="${x+Math.cos(a*Math.PI/180)*r}" cy="${y+Math.sin(a*Math.PI/180)*r}" r="3" fill="var(--cyto)"/>`).join('')}<path d="M${x-r/2} ${y+r/4} q${r/4} -${r*.4} ${r/2} -${r/8} t${r/2} -${r/4}" fill="none" stroke="#6d4ca8" stroke-width="2"/></g><circle ${CS('jaderko')} cx="${x+r*.18}" cy="${y-r*.13}" r="${r*.29}" fill="#4b2a7a"/>`;
+const cGol=(gx,gy)=>`<g ${CS('golgi')}>${[0,1,2,3,4].map(i=>`<path d="M${gx-40+i*2} ${gy+i*11} q40 -18 ${80-i*4} 0" fill="none" stroke="#e0528f" stroke-width="7" stroke-linecap="round"/>`).join('')}<circle cx="${gx+52}" cy="${gy+8}" r="6" fill="#e0528f"/><circle cx="${gx+50}" cy="${gy+34}" r="5" fill="#e0528f"/></g>`;
+const cPer=(x,y)=>`<g ${CS('perox')}><circle cx="${x}" cy="${y}" r="13" fill="#9fc8a0" stroke="#3f7a44" stroke-width="2"/><circle cx="${x}" cy="${y}" r="5" fill="#3f7a44"/></g>`;
+const cRib=pts=>`<g ${CS('rybo')}>${pts.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="#2b1650"/>`).join('')}</g>`;
+const cCys=ds=>`<g ${CS('cytosz')}>${ds.map(d=>`<path d="${d}" fill="none" stroke="transparent" stroke-width="10"/><path d="${d}" fill="none" stroke="#b07aa4" stroke-width="1.8" stroke-dasharray="6 3"/>`).join('')}</g>`;
+const cLbl=L=>L.map(([k,x,y])=>`<text class="lbl" x="${x}" y="${y}" text-anchor="middle">${({golgi:'Aparat Golgiego',er:'Siateczka szorstka',ser:'Siateczka gładka',glik:'Glikogen',nukleoid:'Nukleoid',wpuk:'Wpuklenia błony',blonaZ:'Błona zewnętrzna',otoczka:'Otoczka śluzowa',blona:'Błona komórkowa'})[k]||O[k].n.split(' ')[0]}</text>`).join('');
+function drawCell(typ){
  let s='';
- if(plant)s+=`<rect ${CS('sciana')} x="${R.x-14}" y="${R.y-14}" width="${R.w+28}" height="${R.h+28}" rx="26" fill="#9ccf7a" stroke="#4f8a2d" stroke-width="4"/>`;
- s+=plant?`<rect ${CS('blona')} x="${R.x}" y="${R.y}" width="${R.w}" height="${R.h}" rx="16" fill="var(--cyto)" stroke="#c23f7f" stroke-width="5"/>`
-        :`<path ${CS('blona')} d="M320 28 C470 22 610 110 606 240 C602 360 480 438 320 432 C160 428 36 360 34 230 C30 110 170 34 320 28Z" fill="var(--cyto)" stroke="#c23f7f" stroke-width="5"/>`;
- s+=`<rect ${CS('cyto')} x="${plant?500:520}" y="${plant?370:380}" width="40" height="30" fill="transparent"/>`;
- if(plant)s+=`<rect ${CS('wak')} x="250" y="150" width="250" height="170" rx="70" fill="#b9dcf2" stroke="#3d7fb0" stroke-width="3" opacity=".9"/>`;
- // ER
- s+=`<g ${CS('er')}>${[0,1,2,3].map(i=>`<path d="M${plant?110:150} ${300+i*16} q30 -20 60 0 t60 0 t60 0" fill="none" stroke="#7b5cc4" stroke-width="7" stroke-linecap="round"/>`).join('')}${[0,1,2,3].flatMap(i=>[0,1,2,3,4,5].map(k=>`<circle cx="${(plant?114:154)+k*34}" cy="${300+i*16-((k%2)?8:-2)}" r="2.6" fill="#2b1650"/>`)).join('')}</g>`;
- // nucleus
- const nx=plant?160:290,ny=plant?150:220;
- s+=`<g ${CS('jadro')}><circle cx="${nx}" cy="${ny}" r="${plant?62:80}" fill="#b49be0" stroke="#4b2a7a" stroke-width="5"/>${[0,60,120,180,240,300].map(a=>`<circle cx="${nx+Math.cos(a*Math.PI/180)*(plant?62:80)}" cy="${ny+Math.sin(a*Math.PI/180)*(plant?62:80)}" r="3" fill="var(--cyto)"/>`).join('')}<path d="M${nx-40} ${ny+20} q20 -30 40 -10 t40 -20" fill="none" stroke="#6d4ca8" stroke-width="2"/></g>`;
- s+=`<circle ${CS('jaderko')} cx="${nx+14}" cy="${ny-10}" r="${plant?18:24}" fill="#4b2a7a"/>`;
- // golgi
- const gx=plant?440:470,gy=plant?360:150;
- s+=`<g ${CS('golgi')}>${[0,1,2,3,4].map(i=>`<path d="M${gx-40+i*2} ${gy+i*11} q40 -18 ${80-i*4} 0" fill="none" stroke="#e0528f" stroke-width="7" stroke-linecap="round"/>`).join('')}<circle cx="${gx+52}" cy="${gy+8}" r="6" fill="#e0528f"/><circle cx="${gx+50}" cy="${gy+34}" r="5" fill="#e0528f"/></g>`;
- s+=(plant?[[110,260,-20],[530,90,30]]:[[150,140,-25],[480,300,20],[380,370,-10]]).map(a=>cMito(...a)).join('');
- if(plant)s+=[[350,85,10],[540,250,80],[170,390,0],[330,360,-8]].map(a=>cChl(...a)).join('');
- if(!plant){s+=`<g ${CS('lizo')}><circle cx="420" cy="230" r="16" fill="#f6c443" stroke="#a37a0d" stroke-width="2"/><circle cx="415" cy="226" r="3" fill="#a37a0d"/><circle cx="425" cy="235" r="3" fill="#a37a0d"/></g>`;
-  s+=`<g ${CS('centr')} transform="translate(420 100)"><rect x="-14" y="-6" width="28" height="12" rx="3" fill="#3c9aa8"/><rect x="-6" y="-10" width="12" height="28" rx="3" fill="#2a7581" transform="translate(22 6)"/></g>`;}
- s+=`<g ${CS('rybo')}>${(plant?cRibo.map(([x,y])=>[x-20,y+(y>300?0:20)]):cRibo).map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="#2b1650"/>`).join('')}</g>`;
- const L=plant?[['jadro',nx,ny-72],['wak',375,240],['sciana',320,20],['chloro',350,62],['er',200,358],['golgi',gx,gy-18],['mito',515,128],['cyto',520,408]]
-  :[['jadro',nx,ny-92],['er',240,358],['golgi',gx,gy-14],['mito',150,110],['lizo',420,268],['centr',420,80],['blona',320,20],['cyto',540,408]];
- s+=L.map(([k,x,y])=>`<text class="lbl" x="${x}" y="${y}" text-anchor="middle">${({golgi:'Aparat Golgiego',er:'Siateczka (ER)'})[k]||O[k].n.split(' ')[0]}</text>`).join('');
- return s;
-}
-
-function drawFungus(){
- let s=`<rect ${CS('scianaG')} x="30" y="60" width="580" height="340" rx="60" fill="#d9c08a" stroke="#8a6a2a" stroke-width="4"/>`;
- s+=`<rect ${CS('blona')} x="46" y="76" width="548" height="308" rx="46" fill="var(--cyto)" stroke="#c23f7f" stroke-width="5"/>`;
- s+=`<rect ${CS('cyto')} x="555" y="345" width="30" height="28" fill="transparent"/>`;
- s+=`<ellipse ${CS('wakG')} cx="440" cy="235" rx="78" ry="58" fill="#b9dcf2" stroke="#3d7fb0" stroke-width="3" opacity=".9"/>`;
- s+=`<g ${CS('er')}>${[0,1,2,3].map(i=>`<path d="M100 ${296+i*16} q30 -20 60 0 t60 0 t60 0" fill="none" stroke="#7b5cc4" stroke-width="7" stroke-linecap="round"/>`).join('')}${[0,1,2,3].flatMap(i=>[0,1,2,3,4,5].map(k=>`<circle cx="${104+k*34}" cy="${296+i*16-((k%2)?8:-2)}" r="2.6" fill="#2b1650"/>`)).join('')}</g>`;
- const nx=190,ny=190;
- s+=`<g ${CS('jadro')}><circle cx="${nx}" cy="${ny}" r="62" fill="#b49be0" stroke="#4b2a7a" stroke-width="5"/>${[0,60,120,180,240,300].map(a=>`<circle cx="${nx+Math.cos(a*Math.PI/180)*62}" cy="${ny+Math.sin(a*Math.PI/180)*62}" r="3" fill="var(--cyto)"/>`).join('')}<path d="M${nx-34} ${ny+18} q18 -26 34 -8 t34 -18" fill="none" stroke="#6d4ca8" stroke-width="2"/></g>`;
- s+=`<circle ${CS('jaderko')} cx="${nx+12}" cy="${ny-10}" r="18" fill="#4b2a7a"/>`;
- const gx=330,gy=112;
- s+=`<g ${CS('golgi')}>${[0,1,2,3,4].map(i=>`<path d="M${gx-40+i*2} ${gy+i*11} q40 -18 ${80-i*4} 0" fill="none" stroke="#e0528f" stroke-width="7" stroke-linecap="round"/>`).join('')}<circle cx="${gx+52}" cy="${gy+8}" r="6" fill="#e0528f"/><circle cx="${gx+50}" cy="${gy+34}" r="5" fill="#e0528f"/></g>`;
- s+=[[548,140,30],[318,340,-10],[548,318,-20]].map(a=>cMito(...a)).join('');
- s+=`<g ${CS('glik')}>${[[118,118],[134,110],[126,132],[144,126],[110,140],[410,340],[426,350],[442,338],[418,362],[436,366]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="#c98bb0" stroke="#8a3f6a" stroke-width="1.5"/>`).join('')}</g>`;
- s+=`<g ${CS('perox')}><circle cx="300" cy="225" r="14" fill="#9fc8a0" stroke="#3f7a44" stroke-width="2"/><circle cx="300" cy="225" r="5" fill="#3f7a44"/></g>`;
- s+=`<g ${CS('rybo')}>${[[270,170],[340,280],[470,96],[240,280],[90,220],[380,200],[520,380-20]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="#2b1650"/>`).join('')}</g>`;
- const L=[['jadro',nx,ny-72],['wakG',440,240],['scianaG',320,52],['er',190,372],['golgi',gx,gy-16],['mito',548,112],['glik',130,100],['perox',300,258],['cyto',520,376]];
- s+=L.map(([k,x,y])=>`<text class="lbl" x="${x}" y="${y}" text-anchor="middle">${({golgi:'Aparat Golgiego',er:'Siateczka (ER)',glik:'Glikogen'})[k]||O[k].n.split(' ')[0]}</text>`).join('');
+ if(typ==='zw'){
+  s+=`<path ${CS('blona')} d="M320 28 C470 22 610 110 606 240 C602 360 480 438 320 432 C160 428 36 360 34 230 C30 110 170 34 320 28Z" fill="var(--cyto)" stroke="#c23f7f" stroke-width="5"/>`;
+  s+=`<rect ${CS('cyto')} x="520" y="380" width="40" height="30" fill="transparent"/>`;
+  s+=cCys(['M120 330 Q100 280 112 210','M540 180 Q575 220 560 280','M250 400 Q300 410 340 396']);
+  s+=`<circle ${CS('wakZ')} cx="128" cy="250" r="20" fill="#b9dcf2" stroke="#3d7fb0" stroke-width="2.5"/>`;
+  s+=cER(150,300)+cSER(440,342);
+  s+=cNuc(290,220,80)+cGol(470,150);
+  s+=[[150,140,-25],[480,296,20],[370,380,-10]].map(a=>cMito(...a)).join('');
+  s+=`<g ${CS('lizo')}><circle cx="420" cy="230" r="16" fill="#f6c443" stroke="#a37a0d" stroke-width="2"/><circle cx="415" cy="226" r="3" fill="#a37a0d"/><circle cx="425" cy="235" r="3" fill="#a37a0d"/></g>`;
+  s+=`<g ${CS('centr')} transform="translate(420 100)"><rect x="-14" y="-6" width="28" height="12" rx="3" fill="#3c9aa8"/><rect x="-6" y="-10" width="12" height="28" rx="3" fill="#2a7581" transform="translate(22 6)"/></g>`;
+  s+=cPer(548,236);
+  s+=cRib([[150,190],[200,380],[290,390],[520,200],[250,110],[360,110],[340,300],[200,260],[570,320]]);
+  s+=cLbl([['jadro',290,128],['er',240,368],['ser',500,400],['golgi',470,136],['mito',150,110],['lizo',420,268],['centr',420,80],['blona',320,20],['cyto',170,392],['wakZ',128,222],['perox',548,270],['cytosz',560,170]]);
+ } else if(typ==='ro'){
+  const R={x:60,y:40,w:520,h:380};
+  s+=`<rect ${CS('sciana')} x="${R.x-14}" y="${R.y-14}" width="${R.w+28}" height="${R.h+28}" rx="26" fill="#9ccf7a" stroke="#4f8a2d" stroke-width="4"/>`;
+  s+=`<rect ${CS('blona')} x="${R.x}" y="${R.y}" width="${R.w}" height="${R.h}" rx="16" fill="var(--cyto)" stroke="#c23f7f" stroke-width="5"/>`;
+  s+=`<rect ${CS('cyto')} x="510" y="372" width="40" height="30" fill="transparent"/>`;
+  s+=cCys(['M540 120 Q555 170 545 210','M80 200 Q90 240 78 280']);
+  s+=`<rect ${CS('wak')} x="250" y="150" width="250" height="170" rx="70" fill="#b9dcf2" stroke="#3d7fb0" stroke-width="3" opacity=".9"/>`;
+  s+=cER(110,300)+cSER(400,84);
+  s+=cNuc(160,150,62)+cGol(440,360);
+  s+=[[110,260,-20],[540,80,30]].map(a=>cMito(...a)).join('');
+  s+=[[330,90,10],[544,252,80],[170,392,0],[330,362,-8]].map(a=>cChl(...a)).join('');
+  s+=cPer(250,378);
+  s+=cRib([[130,210],[150,350],[280,390],[440,330],[520,200],[230,130],[470,140],[340,300].map((v,i)=>i?v+20:v),[180,280]]);
+  s+=cLbl([['jadro',160,78],['wak',375,240],['sciana',320,20],['chloro',330,62],['er',200,358],['ser',460,132],['golgi',440,344],['mito',540,52],['cyto',530,408],['perox',250,408],['cytosz',556,160]]);
+ } else if(typ==='gr'){
+  s+=`<rect ${CS('scianaG')} x="30" y="60" width="580" height="340" rx="60" fill="#d9c08a" stroke="#8a6a2a" stroke-width="4"/>`;
+  s+=`<rect ${CS('blona')} x="46" y="76" width="548" height="308" rx="46" fill="var(--cyto)" stroke="#c23f7f" stroke-width="5"/>`;
+  s+=`<rect ${CS('cyto')} x="545" y="348" width="34" height="28" fill="transparent"/>`;
+  s+=cCys(['M268 250 Q300 290 350 290','M60 230 Q80 260 66 300']);
+  s+=`<ellipse ${CS('wakG')} cx="440" cy="235" rx="78" ry="58" fill="#b9dcf2" stroke="#3d7fb0" stroke-width="3" opacity=".9"/>`;
+  s+=cER(100,296)+cSER(452,322);
+  s+=cNuc(190,190,62)+cGol(330,112);
+  s+=[[548,140,30],[318,340,-10],[556,250,80]].map(a=>cMito(...a)).join('');
+  s+=`<g ${CS('glik')}>${[[118,118],[134,110],[126,132],[144,126],[110,140],[386,336],[402,346],[418,334],[394,358],[412,362]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="#c98bb0" stroke="#8a3f6a" stroke-width="1.5"/>`).join('')}</g>`;
+  s+=cPer(300,225);
+  s+=cRib([[270,170],[350,270],[470,96],[240,280],[90,220],[380,200],[250,120]]);
+  s+=cLbl([['jadro',190,118],['wakG',440,240],['scianaG',320,52],['er',190,372],['ser',500,372],['golgi',330,96],['mito',548,112],['glik',130,100],['perox',300,258],['cyto',92,180],['cytosz',300,306]]);
+ } else {
+  s+=`<rect ${CS('otoczka')} x="20" y="118" width="480" height="224" rx="112" fill="#e7f1dc" stroke="#7fa35a" stroke-width="2.5" stroke-dasharray="7 4"/>`;
+  s+=`<rect ${CS('scianaB')} x="42" y="140" width="436" height="180" rx="90" fill="#d9c08a" stroke="#8a6a2a" stroke-width="3"/>`;
+  s+=`<rect ${CS('blonaZ')} x="40" y="138" width="440" height="184" rx="92" fill="none" stroke="#4f78c4" stroke-width="3.5"/>`;
+  s+=`<rect ${CS('blona')} x="58" y="156" width="404" height="148" rx="74" fill="var(--cyto)" stroke="#c23f7f" stroke-width="4"/>`;
+  s+=`<rect ${CS('cytoB')} x="100" y="250" width="60" height="30" fill="transparent"/>`;
+  s+=`<g ${CS('wpuk')}><path d="M300 304 q-6 -26 8 -34 q14 -8 6 -24 q-8 -14 10 -18 q18 4 10 18 q-8 16 6 24 q14 8 8 34" fill="var(--cyto)" stroke="#c23f7f" stroke-width="3.5"/></g>`;
+  s+=`<g ${CS('nukleoid')}><path d="M190 230 c0 -40 60 -40 70 -10 s50 30 40 -6 s-60 -20 -80 4 s10 50 40 40 s40 -40 10 -50 s-60 10 -60 40 s50 26 70 6" fill="none" stroke="#4b2a7a" stroke-width="3"/><rect x="180" y="190" width="140" height="80" fill="transparent"/></g>`;
+  s+=`<g ${CS('plazmid')}><circle cx="390" cy="200" r="11" fill="none" stroke="#d63d7a" stroke-width="3"/><circle cx="405" cy="262" r="8" fill="none" stroke="#d63d7a" stroke-width="3"/></g>`;
+  s+=cRib([[110,200],[140,240],[350,190],[350,250],[420,230],[240,290],[160,280],[440,200],[120,270]]);
+  s+=`<g ${CS('rzeska')}><path d="M462 230 h40 q20 -30 40 0 t40 0 t40 -6" fill="none" stroke="#7a5a2a" stroke-width="4" stroke-linecap="round"/><path d="M462 230 h40 q20 -30 40 0 t40 0 t40 -6" fill="none" stroke="transparent" stroke-width="16"/><rect x="452" y="222" width="14" height="16" rx="3" fill="#7a5a2a"/></g>`;
+  s+=`<line x1="260" y1="337" x2="260" y2="306" stroke="currentColor" stroke-width="1.2" opacity=".6"/>`;
+  s+=cLbl([['otoczka',110,108],['blonaZ',260,108],['scianaB',410,108],['blona',260,350],['nukleoid',158,206],['plazmid',395,182],['wpuk',372,292],['cytoB',125,292],['rzeska',580,198]]);
+ }
  return s;
 }
 let cellSt={typ:'zw',sel:'mito'};
@@ -1079,7 +1108,7 @@ function renderKomorka(){
  if(!v.dataset.ok){
   v.dataset.ok=1;
   v.innerHTML=`<h1 style="font-size:clamp(30px,5vw,44px);margin-bottom:6px">Komórka od środka</h1><p class="muted" style="margin-top:0">Kliknij element na schemacie, żeby zobaczyć jego budowę i funkcję. Przycisk pod opisem otwiera temat z podręcznika.</p>
-  <div class="cell"><div><div class="seg" role="group" aria-label="Typ komórki"><button id="t-zw">Zwierzęca</button><button id="t-ro">Roślinna</button><button id="t-gr">Grzybowa</button></div>
+  <div class="cell"><div><div class="seg" role="group" aria-label="Typ komórki"><button id="t-zw">Zwierzęca</button><button id="t-ro">Roślinna</button><button id="t-gr">Grzybowa</button><button id="t-ba">Bakteryjna</button></div>
   <div class="stage"><svg id="csvg" viewBox="0 0 640 460" role="img" aria-label="Schemat komórki"></svg></div></div>
   <div class="info" id="cinfo" aria-live="polite"></div></div>`;
   const svg=$('csvg'),info=$('cinfo');
@@ -1087,14 +1116,14 @@ function renderKomorka(){
   svg.addEventListener('click',e=>{const g=e.target.closest('[data-o]');if(g)pick(g.dataset.o)});
   svg.addEventListener('keydown',e=>{const g=e.target.closest('[data-o]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(g.dataset.o)}});
   info.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)return pick(b.dataset.k);const o=e.target.closest('button[data-open]');if(o){open={t:o.dataset.open,mode:'sum'};location.hash='#dzialy'}});
-  ['zw','ro','gr'].forEach(k=>$('t-'+k).onclick=()=>{cellSt.typ=k;drawK()});
+  ['zw','ro','gr','ba'].forEach(k=>$('t-'+k).onclick=()=>{cellSt.typ=k;drawK()});
  }
  drawK();
 }
 function drawK(){
  const svg=$('csvg'),info=$('cinfo');
- svg.innerHTML=cellSt.typ==='gr'?drawFungus():drawCell(cellSt.typ==='ro');
- ['zw','ro','gr'].forEach(k=>$('t-'+k).setAttribute('aria-pressed',cellSt.typ===k));
+ svg.innerHTML=drawCell(cellSt.typ);
+ ['zw','ro','gr','ba'].forEach(k=>$('t-'+k).setAttribute('aria-pressed',cellSt.typ===k));
  const have=[...new Set([...svg.querySelectorAll('[data-o]')].map(e=>e.dataset.o))];
  if(!have.includes(cellSt.sel))cellSt.sel=have[0];
  svg.querySelectorAll(`[data-o="${cellSt.sel}"]`).forEach(e=>e.classList.add('on'));
