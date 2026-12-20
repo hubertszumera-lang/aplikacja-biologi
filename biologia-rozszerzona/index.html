@@ -1098,13 +1098,20 @@ function startStep2(s){
  else{s.learn=[];s.step=2;makeTest(s)}
  s.li=0;s.flip=false;
 }
+const TEST_T=20;
 function makeTest(s){
  let pool;
- if(s.kind==='t')pool=[...shuffle(ids(TB[s.topic])).slice(0,6),...shuffle(ALL.filter(id=>S.cards[id]&&C[id].t!==s.topic)).slice(0,2)];
+ if(s.kind==='t'){
+  // Test tematu: co najmniej 20 pytań z tego tematu (gdy temat ma mniej fiszek, dobierane z tego samego działu) + 2 powtórki z wcześniejszych tematów.
+  const own=shuffle(ids(TB[s.topic])).slice(0,TEST_T),d=C[own[0]].d;
+  const fill=shuffle(ALL.filter(id=>C[id].d===d&&C[id].t!==s.topic)).slice(0,Math.max(0,TEST_T-own.length));
+  pool=[...shuffle([...own,...fill]),...shuffle(ALL.filter(id=>S.cards[id]&&C[id].t!==s.topic&&!fill.includes(id))).slice(0,2)];
+ }
  else if(s.kind==='dz')pool=shuffle(ALL.filter(id=>C[id].d===s.dz)).slice(0,15);
  else pool=shuffle(ALL.filter(id=>S.cards[id])).slice(0,12);
  if(pool.length<4)pool=shuffle(ALL.filter(id=>C[id].d===0)).slice(0,6);
- s.test={qs:pool.map(id=>{const same=ALL.filter(x=>x!==id&&C[x].d===C[id].d);return{id,o:shuffle([id,...shuffle(same).slice(0,3)])}}),i:0,ans:[]};
+ // Błędne odpowiedzi najpierw z tego samego tematu (podobne do poprawnej, więc trzeba znać szczegóły), potem z działu.
+ s.test={qs:pool.map(id=>{const sameT=shuffle(ALL.filter(x=>x!==id&&C[x].t===C[id].t)),sameD=shuffle(ALL.filter(x=>x!==id&&C[x].d===C[id].d&&C[x].t!==C[id].t));return{id,o:shuffle([id,...[...sameT,...sameD].slice(0,3)])}}),i:0,ans:[]};
  s.step=2;
 }
 function finishSession(s){
@@ -1133,7 +1140,7 @@ function renderDzis(){
  const steps=`<div class="steps">
   <div class="step ${stepState(0)}"><span class="chip">ok. 5 min</span><h3>1. Rozgrzewka</h3><small>${dueN?`${Math.min(dueN,k.k==='t'?20:40)} fiszek do powtórki`:'Brak zaległych powtórek'}</small></div>
   <div class="step ${stepState(1)}"><span class="chip">ok. 15 min</span><h3>2. ${k.k==='t'?'Nowy temat':k.k==='end'?'Powtórki':'Utrwalanie'}</h3><small>${k.k==='t'?'Streszczenie i nowe fiszki':'Bez nowego materiału'}</small></div>
-  <div class="step ${stepState(2)}"><span class="chip">ok. 10 min</span><h3>3. Mini-test</h3><small>${k.k==='dz'?'15 pytań z działu, zaliczenie od 60%':'Pytania zamknięte'}</small></div></div>`;
+  <div class="step ${stepState(2)}"><span class="chip">ok. 10 min</span><h3>3. Mini-test</h3><small>${k.k==='dz'?'15 pytań z działu, zaliczenie od 60%':'Min. 20 pytań z tematu'}</small></div></div>`;
  let body='';
  if(!s){
   const done=S.done[today()];
