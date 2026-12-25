@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Biologia">
-<meta name="claude:search" content="Aplikacja do codziennej nauki biologii rozszerzonej dla klasy 1 liceum, ułożona według podręcznika, z interaktywnym schematem komórki zwierzęcej i roślinnej: cztery działy podzielone na tematy z numerami stron, streszczenia, fiszki z powtórkami w odstępach i mini-testy. Każdego dnia prowadzi przez 30-minutową sesję: powtórka, nowy temat, test. Ma plan nauki z datami, serię dni, punkty XP, poziomy od komórki do biosfery i odznaki.">
+<meta name="claude:search" content="Aplikacja do codziennej nauki biologii rozszerzonej dla klasy 1 liceum, ułożona według podręcznika, z interaktywnym schematem komórki zwierzęcej i roślinnej: cztery działy podzielone na tematy z numerami stron, streszczenia, fiszki z powtórkami w odstępach i mini-testy. Każdego dnia prowadzi przez godzinną sesję: powtórka, nowy temat, test. Ma plan nauki z datami, serię dni, punkty XP, poziomy od komórki do biosfery i odznaki.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -1072,7 +1072,7 @@ const ALL=Object.keys(C);
 const LV=['Komórka','Tkanka','Narząd','Układ','Organizm','Populacja','Biocenoza','Ekosystem','Biosfera'];
 const LX=[0,250,600,1100,1800,2700,3800,5200,7000];
 const GAP=[0,1,2,4,8,16,32];
-const GOAL=30;
+const GOAL=60;
 const mdIn=x=>esc(x).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[^*])\*([^*\s][^*]*?)\*/g,'$1<i>$2</i>');
 function md(src){
  const L=src.replace(/\r/g,'').split('\n');let h='',i=0;
@@ -1134,7 +1134,7 @@ const mastered=()=>ALL.filter(id=>(S.cards[id]?.b||0)>=3).length;
 const seen=()=>ALL.filter(id=>S.cards[id]).length;
 const level=()=>{let l=0;LX.forEach((x,i)=>{if(S.xp>=x)l=i});return l};
 const mins=d=>Math.floor((S.log[d]||0)/60);
-const activeDay=d=>S.done[d]||mins(d)>=20;
+const activeDay=d=>S.done[d]||mins(d)>=40;
 function streak(){let n=0,d=today();if(!activeDay(d))d--;while(activeDay(d)){n++;d--}return n}
 function bestStreak(){const ks=[...Object.keys(S.log),...Object.keys(S.done)].map(Number);if(!ks.length)return 0;let b=0,c=0;for(let d=Math.min(...ks);d<=today();d++){c=activeDay(d)?c+1:0;b=Math.max(b,c)}return b}
 const topicPct=t=>{const c=ids(t);return Math.round(c.reduce((s,id)=>s+Math.min(S.cards[id]?.b||0,3),0)/(c.length*3)*100)};
@@ -1172,7 +1172,7 @@ let toastT;function toast(m){let el=$('toast');if(!el){el=document.createElement
 // ---------- czas nauki ----------
 let tick=null;
 function timerOn(on){
- if(on&&!tick)tick=setInterval(()=>{if(document.visibilityState!=='visible')return;const d=today();const before=mins(d);S.log[d]=(S.log[d]||0)+5;if(mins(d)!==before){if(mins(d)===GOAL)toast('30 minut! Cel dnia osiągnięty.');save();hdr();const r=$('ring');if(r)drawRing()}},5000);
+ if(on&&!tick)tick=setInterval(()=>{if(document.visibilityState!=='visible')return;const d=today();const before=mins(d);S.log[d]=(S.log[d]||0)+5;if(mins(d)!==before){if(mins(d)===GOAL)toast('Godzina nauki! Cel dnia osiągnięty.');save();hdr();const r=$('ring');if(r)drawRing()}},5000);
  if(!on&&tick){clearInterval(tick);tick=null}
 }
 function drawRing(){
@@ -1186,7 +1186,7 @@ function hdr(){$('hs').textContent=streak();$('hx').textContent=S.xp;$('hl').tex
 // ---------- sesja dnia ----------
 function newSession(){
  const k=todayKind();
- const rev=shuffle(due()).slice(0,k.k==='t'?20:40);
+ const rev=shuffle(due()).slice(0,k.k==='t'?30:60);
  S.sess={day:today(),step:0,kind:k.k,topic:k.t?.id||null,dz:k.d??null,rev,ri:0,flip:false,learn:null,li:0,test:null,read:false};
  if(!rev.length)startStep2(S.sess);
  save();
@@ -1198,17 +1198,17 @@ function startStep2(s){
  else{s.learn=[];s.step=2;makeTest(s)}
  s.li=0;s.flip=false;
 }
-const TEST_T=20;
+const TEST_T=30;
 function makeTest(s){
  let pool;
  if(s.kind==='t'){
-  // Test tematu: co najmniej 20 pytań z tego tematu (gdy temat ma mniej fiszek, dobierane z tego samego działu) + 2 powtórki z wcześniejszych tematów.
+  // Test tematu: co najmniej 30 pytań z tego tematu (gdy temat ma mniej fiszek, dobierane z tego samego działu) + 2 powtórki z wcześniejszych tematów.
   const own=shuffle(ids(TB[s.topic])).slice(0,TEST_T),d=C[own[0]].d;
   const fill=shuffle(ALL.filter(id=>C[id].d===d&&C[id].t!==s.topic)).slice(0,Math.max(0,TEST_T-own.length));
   pool=[...shuffle([...own,...fill]),...shuffle(ALL.filter(id=>S.cards[id]&&C[id].t!==s.topic&&!fill.includes(id))).slice(0,2)];
  }
- else if(s.kind==='dz')pool=shuffle(ALL.filter(id=>C[id].d===s.dz)).slice(0,15);
- else pool=shuffle(ALL.filter(id=>S.cards[id])).slice(0,12);
+ else if(s.kind==='dz')pool=shuffle(ALL.filter(id=>C[id].d===s.dz)).slice(0,25);
+ else pool=shuffle(ALL.filter(id=>S.cards[id])).slice(0,20);
  if(pool.length<4)pool=shuffle(ALL.filter(id=>C[id].d===0)).slice(0,6);
  // Błędne odpowiedzi najpierw z tego samego tematu (podobne do poprawnej, więc trzeba znać szczegóły), potem z działu.
  s.test={qs:pool.map(id=>{const sameT=shuffle(ALL.filter(x=>x!==id&&C[x].t===C[id].t)),sameD=shuffle(ALL.filter(x=>x!==id&&C[x].d===C[id].d&&C[x].t!==C[id].t));return{id,o:shuffle([id,...[...sameT,...sameD].slice(0,3)])}}),i:0,ans:[]};
@@ -1227,7 +1227,7 @@ function finishSession(s){
  if(first)s.streakNow=streak();
  save(true);
 }
-const QUOTES=['Mitochondria pracują codziennie — dzisiejsza porcja też zrobiona.','Każda fiszka to nowe połączenie w Twoim mózgu. Dosłownie.','Powtórki w odstępach to najskuteczniejsza znana metoda zapamiętywania.','Pół godziny dziennie to ok. 180 godzin w roku. Matura to doceni.','Fotosynteza też działa krok po kroku.'];
+const QUOTES=['Mitochondria pracują codziennie — dzisiejsza porcja też zrobiona.','Każda fiszka to nowe połączenie w Twoim mózgu. Dosłownie.','Powtórki w odstępach to najskuteczniejsza znana metoda zapamiętywania.','Godzina dziennie to ok. 365 godzin w roku. Matura to doceni.','Fotosynteza też działa krok po kroku.'];
 
 
 // ---------- wygląd v2: ikony i karty działów ----------
@@ -1266,13 +1266,13 @@ function renderDzis(){
  const ring=`<div class="ringbox"><svg id="ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="86" fill="none" stroke="var(--line)" stroke-width="16"/><circle id="ringc" cx="100" cy="100" r="86" fill="none" stroke="var(--pink)" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 600"/></svg><div><b id="ringm">${m}</b><span class="muted">z ${GOAL} min dziś</span></div></div>`;
  const stepState=i=>!s?'':s.step>i?'done':s.step===i?'now':'';
  const steps=`<div class="steps">
-  <div class="step ${stepState(0)}"><span class="ic">${SICO[0]}</span><div><span class="chip">ok. 5 min</span><h3>1. Rozgrzewka</h3><small>${dueN?`${Math.min(dueN,k.k==='t'?20:40)} fiszek do powtórki`:'Brak zaległych powtórek'}</small></div></div>
-  <div class="step ${stepState(1)}"><span class="ic">${SICO[1]}</span><div><span class="chip">${k.k==='t'?'ok. 15–20 min':'ok. 15 min'}</span><h3>2. ${k.k==='t'?'Nowy temat':k.k==='end'?'Powtórki':'Utrwalanie'}</h3><small>${k.k==='t'?'Notatka z tematu, potem fiszki':'Bez nowego materiału'}</small></div></div>
-  <div class="step ${stepState(2)}"><span class="ic">${SICO[2]}</span><div><span class="chip">ok. 10 min</span><h3>3. Mini-test</h3><small>${k.k==='dz'?'15 pytań z działu, zaliczenie od 60%':'Min. 20 pytań z tematu'}</small></div></div></div>`;
+  <div class="step ${stepState(0)}"><span class="ic">${SICO[0]}</span><div><span class="chip">ok. 10 min</span><h3>1. Rozgrzewka</h3><small>${dueN?`${Math.min(dueN,k.k==='t'?30:60)} fiszek do powtórki`:'Brak zaległych powtórek'}</small></div></div>
+  <div class="step ${stepState(1)}"><span class="ic">${SICO[1]}</span><div><span class="chip">${k.k==='t'?'ok. 30–35 min':'ok. 30 min'}</span><h3>2. ${k.k==='t'?'Nowy temat':k.k==='end'?'Powtórki':'Utrwalanie'}</h3><small>${k.k==='t'?'Notatka z tematu, potem fiszki':'Bez nowego materiału'}</small></div></div>
+  <div class="step ${stepState(2)}"><span class="ic">${SICO[2]}</span><div><span class="chip">ok. 15 min</span><h3>3. Test</h3><small>${k.k==='dz'?'25 pytań z działu, zaliczenie od 60%':'Min. 30 pytań z tematu'}</small></div></div></div>`;
  let body='';
  if(!s){
   const done=S.done[today()];
-  body=`<div class="row">${done?`<button class="b1" id="go">Jeszcze jedna sesja</button>`:`<button class="b2" id="go">Zacznij dzisiejszą sesję</button>`}<span class="muted">${done?'Dzisiejsza sesja zaliczona. Możesz dalej się uczyć — kolejny temat z planu.':'Seria rośnie, gdy ukończysz sesję albo uczysz się min. 20 minut.'}</span></div>`;
+  body=`<div class="row">${done?`<button class="b1" id="go">Jeszcze jedna sesja</button>`:`<button class="b2" id="go">Zacznij dzisiejszą sesję</button>`}<span class="muted">${done?'Dzisiejsza sesja zaliczona. Możesz dalej się uczyć — kolejny temat z planu.':'Seria rośnie, gdy ukończysz sesję albo uczysz się min. 40 minut.'}</span></div>`;
  } else body=`<div id="run" class="stage"></div>`;
  v.innerHTML=`<div class="hero"><div><span class="chip">Dzień ${S.start==null?1:today()-S.start+1} · ${esc(fmt(today()))}</span><h1>${lbl}</h1><p class="muted">${streak()?`Seria: ${streak()} ${streak()===1?'dzień':'dni'} z rzędu. Nie przerywaj jej!`:'Zacznij serię — wystarczy jedna sesja dziennie.'} Opanowane fiszki: ${mastered()} z ${ALL.length}.</p></div>${ring}</div>${steps}${body}`;
  drawRing();
@@ -1424,8 +1424,8 @@ function renderPlan(){
  const end=p.length?p[p.length-1].day:today();
  const name=x=>x.k==='t'?`${x.t.id} ${esc(x.t.n)}`:x.k==='pw'?'Powtórka tygodnia':`Test działu: ${esc(K[x.d].n)}`;
  const tag=x=>x.k==='t'?esc(K[x.t.d].n):x.k==='pw'?'powtórki':'sprawdzian';
- v.innerHTML=`<div class="grid2"><div><h1 style="font-size:clamp(30px,5vw,44px)">Twój plan: 30 minut dziennie</h1>
- <p>Każdy dzień to jedna sesja w trzech krokach: <b>5 min</b> rozgrzewki z powtórkami, <b>15–20 min</b> nowego tematu (najpierw szczegółowa notatka, potem fiszki), <b>10 min</b> mini-testu. Co siódmy dzień jest dniem powtórek bez nowego materiału, a po każdym dziale robisz test działu.</p>
+ v.innerHTML=`<div class="grid2"><div><h1 style="font-size:clamp(30px,5vw,44px)">Twój plan: godzina dziennie</h1>
+ <p>Każdy dzień to jedna sesja w trzech krokach: <b>10 min</b> rozgrzewki z powtórkami, <b>30–35 min</b> nowego tematu (najpierw dokładne czytanie szczegółowej notatki, potem fiszki), <b>15 min</b> testu. Co siódmy dzień jest dniem powtórek bez nowego materiału, a po każdym dziale robisz test działu.</p>
  <p class="muted">Powtórki w odstępach: fiszka, którą znasz, wraca po 1, 2, 4, 8, 16 i 32 dniach. Taką, której nie znasz, zobaczysz jeszcze tego samego dnia. Gdy opuścisz dzień, plan po prostu przesuwa się dalej.</p></div>
  <div class="panel"><div class="muted">Przewidywany koniec materiału</div><div class="big">${esc(fromDay(end).toLocaleDateString('pl-PL',{day:'numeric',month:'long'}))}</div><p class="muted">${p.length} dni nauki przed Tobą · przerobione tematy: ${doneT.length} z ${T.length}</p><div class="bar"><i style="width:${doneT.length/T.length*100}%"></i></div><p class="muted" style="margin:18px 0 0;font-size:14px">Przerobione tematy w działach</p>${dzRows()}<div class="row" style="gap:8px;margin-top:16px">${[['t','nowe tematy'],['pw','powtórki'],['dz','testy działów']].map(([k,n])=>`<span class="chip">${p.filter(x=>x.k===k).length} · ${n}</span>`).join('')}</div></div></div>
  <h2 style="margin:28px 0 8px">Kolejne dni</h2><ul class="plan">${p.map((x,i)=>`<li class="${i===0?'today':''}" style="--k:${x.k==='t'?K[x.t.d].kol:x.k==='dz'?K[x.d].kol:'var(--line)'}"><b>${i===0?'Dziś':esc(fmt(x.day))}</b><span>${name(x)}</span><span class="chip">${tag(x)}</span></li>`).join('')||'<li><span></span><span>Cały materiał przerobiony. Codziennie rób powtórki, żeby nie zapomnieć.</span></li>'}</ul>
@@ -1442,7 +1442,7 @@ function renderPostepy(){
  v.innerHTML=`<div class="grid2">
  <div class="panel"><div class="muted">Poziom</div><div class="big">${LV[l]}</div><p class="muted">${S.xp} XP${nx?` · do poziomu „${LV[l+1]}” brakuje ${nx-S.xp} XP`:' · najwyższy poziom!'}</p>${nx?`<div class="bar"><i style="width:${(S.xp-LX[l])/(nx-LX[l])*100}%"></i></div>`:''}<div class="lvl">${LV.map((n,i)=>`<span class="${i<=l?'on':''}">${n}</span>`).join('')}</div><p class="muted" style="margin:20px 0 0;font-size:14px">Przerobione tematy w działach</p>${dzRows()}</div>
  <div class="panel"><div class="row" style="gap:28px"><div><div class="muted">Seria</div><div class="big">${streak()}</div></div><div><div class="muted">Najdłuższa</div><div class="big">${Math.max(bestStreak(),streak())}</div></div><div><div class="muted">Ostatnie 7 dni</div><div class="big">${week}<small style="font-size:18px"> min</small></div></div></div>
- <p class="muted" style="margin-bottom:8px">Ostatnie 8 tygodni (im ciemniej, tym bliżej 30 minut)</p><div class="heat">${cells.join('')}</div></div></div>
+ <p class="muted" style="margin-bottom:8px">Ostatnie 8 tygodni (im ciemniej, tym bliżej godziny)</p><div class="heat">${cells.join('')}</div></div></div>
  <h2 style="margin:28px 0 10px">Fiszki</h2><div class="panel"><div class="row" style="gap:28px"><div><div class="muted">Poznane</div><div class="big">${seen()}</div></div><div><div class="muted">Opanowane</div><div class="big">${mastered()}</div></div><div><div class="muted">Do powtórki dziś</div><div class="big">${due().length}</div></div><div><div class="muted">Wszystkie</div><div class="big">${ALL.length}</div></div></div></div>
  <h2 style="margin:28px 0 10px">Działy i testy maturalne</h2>${dzCards()}
  <h2 style="margin:28px 0 10px">Odznaki</h2><div class="badges">${badgeList().map(b=>`<div class="bd ${b[2]?'':'off'}">${medal(b[3])}<b>${esc(b[0])}</b><small>${esc(b[1])}</small></div>`).join('')}</div>
