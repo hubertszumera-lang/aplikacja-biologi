@@ -136,10 +136,77 @@ footer{color:var(--mute);font-size:14px;padding:20px 0;border-top:1px solid var(
 .list button.on{border-color:var(--pink);color:var(--pink)}
 @media(prefers-reduced-motion:reduce){.org{transition:none}}
 .mnav{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.mnav button{min-width:40px;padding:6px 0;font-weight:700}.mnav .cur{outline:3px solid var(--pur)}.mnav .ok{background:light-dark(#d7f2df,#1f4a2c)}.mnav .half{background:light-dark(#fff0c8,#4d4017)}.mnav .bad{background:light-dark(#fbdada,#4d1f22)}.mpart{margin:18px 0;padding-top:4px}.mq{font-weight:500}.mnr{color:var(--pur)}.note .mq b.mnr{background:none}.mpf{border-collapse:collapse;width:100%;margin:8px 0}.mpf td{border:1px solid var(--line);padding:8px 10px;vertical-align:middle}.mpf tr.good td{background:light-dark(#e3f6e8,#173a22)}.mpf tr.wrong td{background:light-dark(#fde4e4,#3d1a1d)}.mpb{min-width:44px;font-weight:800}.mpb.on{background:var(--pur);color:#fff;border-color:var(--pur)}.mfix{color:var(--ok);font-weight:700;font-size:14px}.mpf select{width:100%;font:inherit;padding:6px;border-radius:8px;border:1px solid var(--line);background:var(--card,inherit);color:inherit}.note textarea{width:100%;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;box-sizing:border-box}.opts button.sel{outline:3px solid var(--pur)}.msc{gap:8px;align-items:center}.mw{background:var(--soft);padding:4px 16px;border-radius:14px;max-width:none}
+
+/* ---- wygląd v2 ---- */
+main.wrap{padding-top:30px;padding-bottom:60px}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--pur),light-dark(#6a3596,#3a2160))}
+header .deco{position:absolute;right:-90px;top:-30px;width:420px;height:200px;opacity:.14;pointer-events:none}
+header .wrap{position:relative}
+.panel{box-shadow:0 1px 2px rgba(60,20,80,.05),0 8px 24px -12px rgba(60,20,80,.18)}
+.hero{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:26px 28px;position:relative;overflow:hidden;box-shadow:0 8px 28px -14px rgba(60,20,80,.25)}
+.hero::after{display:none;content:"";position:absolute;right:-60px;bottom:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,var(--soft) 0 55%,transparent 56%);z-index:0}
+.hero>*{position:relative;z-index:1}
+@media(max-width:700px){.hero{padding:18px}}
+.step{background:var(--panel);border:1px solid var(--line);display:flex;gap:12px;align-items:flex-start}
+.step .ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--soft);color:var(--pur)}
+.step .ic svg{width:24px;height:24px}
+.step.now{border:2px solid var(--pink)}.step.now .ic{background:var(--pink);color:#fff}
+.sec{margin:34px 0 12px;display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sec h2{font-size:26px}
+.dzc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px}
+.dc{text-align:left;font-weight:400;display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:20px;background:color-mix(in srgb,var(--k) 9%,var(--panel));border:1px solid color-mix(in srgb,var(--k) 25%,var(--line));min-height:0;width:100%}
+.dc:hover{border-color:var(--k)}
+.dc .hd{display:flex;align-items:center;gap:12px}
+.dc .ico{flex:none;width:48px;height:48px;border-radius:14px;background:var(--k);color:#fff;display:grid;place-items:center}
+.dc .ico svg{width:30px;height:30px}
+.dc b{font:700 18px/1.2 Outfit,sans-serif}
+.dc .bar i{background:var(--k)}
+.dc .nums{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.dc .nums strong{display:block;font:800 22px/1.1 Outfit,sans-serif;color:var(--ink)}
+.trio{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px}
+@media(max-width:760px){.trio{grid-template-columns:minmax(0,1fr)}}
+.pd{background:linear-gradient(135deg,#4b2a7a,#6a3596);color:#fff;border-radius:20px;padding:22px;position:relative;overflow:hidden}
+.pd .chip{background:rgba(255,255,255,.18);color:#fff}
+.pd h3{font-size:clamp(20px,2.6vw,26px);margin:12px 0}
+.pd .ans{background:rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;margin-top:10px}
+.pd button{background:#fff;color:#4b2a7a;border-color:#fff}
+.pd svg.bg{position:absolute;right:-20px;bottom:-30px;width:170px;opacity:.15}
+.wk{display:flex;align-items:flex-end;gap:8px;height:130px;margin-top:14px}
+.wk div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end;font-size:13px;color:var(--mute)}
+.wk i{display:block;width:100%;max-width:34px;border-radius:8px 8px 4px 4px;background:color-mix(in srgb,var(--pink) 30%,var(--line));min-height:6px}
+.wk i.full{background:var(--pink)}
+.wk div.t{color:var(--ink);font-weight:700}
+.quote{display:flex;gap:14px;align-items:center;margin-top:14px;padding:16px 20px;border-radius:18px;background:var(--soft)}
+.quote svg{flex:none;width:34px;height:34px;color:var(--pink)}
+.dz{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 8px 24px -16px rgba(60,20,80,.2)}
+.dz h2{font-size:clamp(22px,3vw,28px);flex-wrap:wrap}
+.dz h2 .ico{width:44px;height:44px;border-radius:13px;display:inline-grid;place-items:center;color:#fff;flex:none}
+.dz h2 .ico svg{width:28px;height:28px}
+.tp{background:var(--bg)}
+.tp:hover{border-color:var(--pink)}
+.tvw{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:22px;align-items:start;margin-top:14px}
+@media(max-width:980px){.tvw{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+.toc{position:sticky;top:16px;display:grid;gap:14px}
+.toc nav{display:grid;gap:2px;margin:8px 0 0;overflow:visible}
+.toc nav a{color:var(--ink);font:500 14px/1.35 Inter,sans-serif;padding:7px 10px;border-radius:10px;white-space:normal}
+.toc nav a:hover{background:var(--soft);color:var(--pur)}
+.toc .big{font-size:36px}
+.note{max-width:none}
+.note h3{scroll-margin-top:16px}
+.plan li{border-left:4px solid var(--k,transparent);padding-left:12px}
+.plan li.today{border-left-color:var(--pink)}
+.pr{display:grid;gap:12px;margin-top:14px}
+.pr div{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px}
+.pr .ico{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;color:#fff}
+.pr .ico svg{width:18px;height:18px}
+.pr .bar{grid-column:2/4;height:8px;margin-top:-6px}
+.bd:not(.off){background:var(--panel);border:1px solid var(--line)}
+footer{background:var(--soft);border-top:0}
+@media(max-width:520px){.hero{grid-template-columns:minmax(0,1fr) 96px;gap:10px}.ringbox,.ringbox svg{width:96px;height:96px}.ringbox b{font-size:26px}.ringbox span{font-size:11px;line-height:1.2}.hero h1{font-size:27px}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
+<header><svg class="deco" viewBox="0 0 420 200" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3"><circle cx="360" cy="70" r="70"/><circle cx="375" cy="60" r="24" fill="#fff" fill-opacity=".25"/><circle cx="250" cy="165" r="30"/><circle cx="254" cy="161" r="10" fill="#fff" fill-opacity=".3"/></svg><div class="wrap">
  <div class="top">
   <div class="brand">Biologia rozszerzona · klasa 1</div>
   <div class="stats" aria-label="Twoje postępy">
@@ -1162,6 +1229,34 @@ function finishSession(s){
 }
 const QUOTES=['Mitochondria pracują codziennie — dzisiejsza porcja też zrobiona.','Każda fiszka to nowe połączenie w Twoim mózgu. Dosłownie.','Powtórki w odstępach to najskuteczniejsza znana metoda zapamiętywania.','Pół godziny dziennie to ok. 180 godzin w roku. Matura to doceni.','Fotosynteza też działa krok po kroku.'];
 
+
+// ---------- wygląd v2: ikony i karty działów ----------
+const ICO=[
+ '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4h6M13 4v10l3 2 3-2V4"/><path d="M16 16v3"/><path d="M8 27h17M11 27c-3-2-4-5-3-8"/><path d="M8 19h9"/><circle cx="19" cy="22" r="3"/></svg>',
+ '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 6l6 0 3 5-3 5h-6l-3-5z"/><path d="M21 11h5M12 16l-3 5 3 5h5"/><circle cx="27" cy="11" r="1.8" fill="currentColor"/><circle cx="19" cy="26" r="1.8" fill="currentColor"/></svg>',
+ '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><ellipse cx="16" cy="16" rx="12" ry="10"/><circle cx="14" cy="15" r="4.5" fill="currentColor" fill-opacity=".35"/><circle cx="22" cy="20" r="1.5" fill="currentColor"/><circle cx="9" cy="21" r="1.2" fill="currentColor"/><circle cx="22" cy="10" r="1.2" fill="currentColor"/></svg>',
+ '<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26C6 13 14 6 27 5c0 13-7 21-21 21z"/><path d="M6 26L19 13M12 20h5M15 16v-4"/></svg>'];
+const SICO=['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 12a8 8 0 1 1 3 6.2"/><path d="M4 19v-5h5"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 5h6a3 3 0 0 1 2 1v14a3 3 0 0 0-2-1H4zM20 5h-6a3 3 0 0 0-2 1v14a3 3 0 0 1 2-1h6z"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg>'];
+const dzInfo=di=>{const d=K[di];return{pct:Math.round(d.t.reduce((a,t)=>a+topicPct(t),0)/d.t.length),done:d.t.filter(t=>S.topics[t.id]).length,n:d.t.length,mat:S.tests['m'+di]}};
+const dzCards=()=>`<div class="dzc">${K.map((d,di)=>{const x=dzInfo(di);return `<button class="dc" data-dz="${di}" style="--k:${d.kol}"><span class="hd"><span class="ico">${ICO[di]}</span><b>${di+1}. ${esc(d.n)}</b></span><span class="bar"><i style="width:${x.pct}%"></i></span><span class="nums"><span><strong>${x.done}/${x.n}</strong>tematy</span><span><strong>${x.pct}%</strong>fiszki</span><span><strong>${x.mat!=null?x.mat+'%':'–'}</strong>matura</span></span></button>`}).join('')}</div>`;
+const dzRows=()=>`<div class="pr">${K.map((d,di)=>{const x=dzInfo(di);return `<div><span class="ico" style="background:${d.kol}">${ICO[di]}</span><span>${esc(d.n)}</span><b>${x.done}/${x.n}</b><span class="bar"><i style="width:${x.done/x.n*100}%;background:${d.kol}"></i></span></div>`}).join('')}</div>`;
+function dzisExtra(){
+ const pool=ALL.filter(id=>S.cards[id]);const src=pool.length>=5?pool:ids(nextTopic()||T[0]);
+ const c=C[src[(today()*7)%src.length]];
+ const wk=Array.from({length:7},(_,i)=>today()-6+i),mx=Math.max(GOAL,...wk.map(mins));
+ const dn=d=>fromDay(d).toLocaleDateString('pl-PL',{weekday:'short'}).replace('.','');
+ return `<div class="sec"><h2>Twoje działy</h2><span class="muted">kliknij, żeby otworzyć dział</span></div>${dzCards()}
+ <div class="sec"><h2>Na rozgrzewkę</h2></div><div class="trio">
+ <div class="pd"><svg class="bg" viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2">${ICO[2].replace(/^<svg[^>]*>|<\/svg>$/g,'')}</svg><span class="chip">Pojęcie dnia · ${esc(TB[c.t].id)} ${esc(TB[c.t].n)}</span><h3>${esc(c.q)}</h3><div id="pda" class="ans" hidden>${esc(c.a)}</div><button id="pdb" style="margin-top:12px">Pokaż odpowiedź</button></div>
+ <div class="panel"><div class="row" style="justify-content:space-between"><b>Ostatnie 7 dni</b><span class="muted">${wk.reduce((a,d)=>a+mins(d),0)} min</span></div>
+ <div class="wk">${wk.map(d=>{const m=mins(d);return `<div class="${d===today()?'t':''}"><span>${m||''}</span><i class="${m>=GOAL?'full':''}" style="height:${Math.max(4,m/mx*100)}%"></i>${esc(dn(d))}</div>`}).join('')}</div>
+ <p class="muted" style="margin:10px 0 0;font-size:14px">Cel: ${GOAL} minut dziennie. Pełny słupek = cel osiągnięty.</p></div></div>
+ <div class="quote"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 7H6a2 2 0 0 0-2 2v4h4v4H6M20 7h-4a2 2 0 0 0-2 2v4h4v4h-2"/><path d="M4 9a2 2 0 0 1 2-2h4v6H4zM14 9a2 2 0 0 1 2-2h4v6h-6z"/></svg><span>${esc(QUOTES[today()%QUOTES.length])}</span></div>`;
+}
+function bindExtra(v){
+ v.querySelectorAll('[data-dz]').forEach(b=>b.onclick=()=>{open=null;location.hash='#dzialy';setTimeout(()=>{const el=document.querySelectorAll('#v-dzialy .dz')[+b.dataset.dz];if(el)el.scrollIntoView({behavior:'smooth'})},60)});
+ const pb=$('pdb');if(pb)pb.onclick=()=>{const a=$('pda');a.hidden=!a.hidden;pb.textContent=a.hidden?'Pokaż odpowiedź':'Ukryj odpowiedź'};
+}
 function renderDzis(){
  const v=$('v-dzis'),s=curSess(),m=mins(today());
  const k=s?{k:s.kind,t:TB[s.topic],d:s.dz}:todayKind();
@@ -1171,9 +1266,9 @@ function renderDzis(){
  const ring=`<div class="ringbox"><svg id="ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="86" fill="none" stroke="var(--line)" stroke-width="16"/><circle id="ringc" cx="100" cy="100" r="86" fill="none" stroke="var(--pink)" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 600"/></svg><div><b id="ringm">${m}</b><span class="muted">z ${GOAL} min dziś</span></div></div>`;
  const stepState=i=>!s?'':s.step>i?'done':s.step===i?'now':'';
  const steps=`<div class="steps">
-  <div class="step ${stepState(0)}"><span class="chip">ok. 5 min</span><h3>1. Rozgrzewka</h3><small>${dueN?`${Math.min(dueN,k.k==='t'?20:40)} fiszek do powtórki`:'Brak zaległych powtórek'}</small></div>
-  <div class="step ${stepState(1)}"><span class="chip">${k.k==='t'?'ok. 15–20 min':'ok. 15 min'}</span><h3>2. ${k.k==='t'?'Nowy temat':k.k==='end'?'Powtórki':'Utrwalanie'}</h3><small>${k.k==='t'?'Notatka z tematu, potem fiszki':'Bez nowego materiału'}</small></div>
-  <div class="step ${stepState(2)}"><span class="chip">ok. 10 min</span><h3>3. Mini-test</h3><small>${k.k==='dz'?'15 pytań z działu, zaliczenie od 60%':'Min. 20 pytań z tematu'}</small></div></div>`;
+  <div class="step ${stepState(0)}"><span class="ic">${SICO[0]}</span><div><span class="chip">ok. 5 min</span><h3>1. Rozgrzewka</h3><small>${dueN?`${Math.min(dueN,k.k==='t'?20:40)} fiszek do powtórki`:'Brak zaległych powtórek'}</small></div></div>
+  <div class="step ${stepState(1)}"><span class="ic">${SICO[1]}</span><div><span class="chip">${k.k==='t'?'ok. 15–20 min':'ok. 15 min'}</span><h3>2. ${k.k==='t'?'Nowy temat':k.k==='end'?'Powtórki':'Utrwalanie'}</h3><small>${k.k==='t'?'Notatka z tematu, potem fiszki':'Bez nowego materiału'}</small></div></div>
+  <div class="step ${stepState(2)}"><span class="ic">${SICO[2]}</span><div><span class="chip">ok. 10 min</span><h3>3. Mini-test</h3><small>${k.k==='dz'?'15 pytań z działu, zaliczenie od 60%':'Min. 20 pytań z tematu'}</small></div></div></div>`;
  let body='';
  if(!s){
   const done=S.done[today()];
@@ -1181,6 +1276,7 @@ function renderDzis(){
  } else body=`<div id="run" class="stage"></div>`;
  v.innerHTML=`<div class="hero"><div><span class="chip">Dzień ${S.start==null?1:today()-S.start+1} · ${esc(fmt(today()))}</span><h1>${lbl}</h1><p class="muted">${streak()?`Seria: ${streak()} ${streak()===1?'dzień':'dni'} z rzędu. Nie przerywaj jej!`:'Zacznij serię — wystarczy jedna sesja dziennie.'} Opanowane fiszki: ${mastered()} z ${ALL.length}.</p></div>${ring}</div>${steps}${body}`;
  drawRing();
+ if(!s||s.step>=3){v.insertAdjacentHTML('beforeend',dzisExtra());bindExtra(v)}
  if(!s){$('go').onclick=()=>{newSession();renderDzis()};timerOn(false);return}
  timerOn(s.step<3);
  runSession(s);
@@ -1241,7 +1337,7 @@ function renderDzialy(){
  if(open&&open.t){return topicView(v)}
  v.innerHTML=`<h1 style="font-size:clamp(30px,5vw,44px);margin-bottom:6px">Działy i tematy</h1><p class="muted" style="margin-top:0">${T.length} tematów, ${ALL.length} fiszek. Pasek pokazuje, jak dobrze znasz fiszki tematu.</p>`+
  K.map((d,di)=>{const p=Math.round(d.t.reduce((s,t)=>s+topicPct(t),0)/d.t.length);
- return `<div class="dz"><h2><i style="background:${d.kol}"></i>${di+1}. ${esc(d.n)} <span class="chip">${p}%</span>${S.tests['dz'+di]?'<span class="chip">test zaliczony</span>':''}</h2><div class="row" style="margin:2px 0 14px"><button class="b1" data-m="${di}">Test maturalny (${(MAT()[di]||[]).length} zadań)</button>${S.tests['m'+di]!=null?`<span class="muted">najlepszy wynik: ${S.tests['m'+di]}%</span>`:(S.mat&&S.mat[di]&&S.mat[di].n===(MAT()[di]||[]).length?'<span class="muted">w trakcie – kontynuuj</span>':'')}</div><div class="tl">${d.t.map(t=>`<button class="tp" data-t="${t.id}"><b>${t.id} ${esc(t.n)}</b><span class="muted">s. ${esc(t.p)} · ${t.c.length} fiszek · ${S.topics[t.id]?'przerobiony':'do nauki'}${t.w?' · treść wstępna':''}</span><div class="bar"><i style="width:${topicPct(t)}%;background:${d.kol}"></i></div></button>`).join('')}</div></div>`}).join('');
+ return `<div class="dz"><h2><span class="ico" style="background:${d.kol}">${ICO[di]}</span>${di+1}. ${esc(d.n)} <span class="chip">${p}%</span>${S.tests['dz'+di]?'<span class="chip">test zaliczony</span>':''}</h2><div class="row" style="margin:2px 0 14px"><button class="b1" data-m="${di}">Test maturalny (${(MAT()[di]||[]).length} zadań)</button>${S.tests['m'+di]!=null?`<span class="muted">najlepszy wynik: ${S.tests['m'+di]}%</span>`:(S.mat&&S.mat[di]&&S.mat[di].n===(MAT()[di]||[]).length?'<span class="muted">w trakcie – kontynuuj</span>':'')}</div><div class="tl">${d.t.map(t=>`<button class="tp" data-t="${t.id}"><b>${t.id} ${esc(t.n)}</b><span class="muted">s. ${esc(t.p)} · ${t.c.length} fiszek · ${S.topics[t.id]?'przerobiony':'do nauki'}${t.w?' · treść wstępna':''}</span><div class="bar"><i style="width:${topicPct(t)}%;background:${d.kol}"></i></div></button>`).join('')}</div></div>`}).join('');
  v.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{open={t:b.dataset.t,mode:'sum'};renderDzialy();scrollTo(0,0)});
  v.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{open={m:+b.dataset.m};renderDzialy();scrollTo(0,0)});
 }
@@ -1250,6 +1346,12 @@ function topicView(v){
  v.innerHTML=`<button id="bk">← Wszystkie działy</button><div class="panel" style="margin-top:14px"><span class="chip">${esc(K[t.d].n)}</span><h2 style="font-size:clamp(26px,4vw,38px);margin:8px 0">${t.id} ${esc(t.n)}</h2><p class="muted">Podręcznik s. ${esc(t.p)}${t.w?' · treść wstępna, uzupełnię ją z kolejnej części podręcznika':''}</p>
  ${NOTE(t)?'<p><a href="#tv-go" id="jump">Przejdź do fiszek i testu ↓</a></p>':''}${noteHTML(t)}
  <div class="row" id="tv-go" style="margin-top:18px"><button class="b1" id="lf">Ucz się fiszek (${t.c.length})</button><button id="lt">Test tematu</button><button id="ll">Lista fiszek</button></div></div><div id="tv" style="margin-top:18px"></div>`;
+ {const main=v.querySelector('.panel'),tvd=$('tv'),hs=[...main.querySelectorAll('.note h3')];hs.forEach((h,i)=>h.id='h'+i);
+  const pc=topicPct(t),k=K[t.d];
+  const side=document.createElement('aside');side.className='toc';
+  side.innerHTML=`<div class="panel" style="padding:18px"><div class="row" style="gap:10px"><span class="ico" style="width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;background:${k.kol}">${ICO[t.d]}</span><b style="font:700 16px/1.2 Outfit,sans-serif">${t.d+1}. ${esc(k.n)}</b></div><div class="row" style="gap:22px;margin-top:12px"><div><div class="big">${pc}%</div><small class="muted">fiszek znasz</small></div><div><div class="big">${S.tests['t'+t.id]??'–'}${S.tests['t'+t.id]!=null?'%':''}</div><small class="muted">test tematu</small></div></div><div class="bar" style="margin-top:10px"><i style="width:${pc}%;background:${k.kol}"></i></div></div>${hs.length?`<div class="panel" style="padding:16px"><b>W tej notatce</b><nav>${hs.map((h,i)=>`<a href="#h${i}" data-h="${i}">${esc(h.textContent)}</a>`).join('')}<a href="#tv-go" data-h="go" style="color:var(--pink);font-weight:600">Fiszki i test ↓</a></nav></div>`:''}`;
+  const w=document.createElement('div');w.className='tvw';main.replaceWith(w);const col=document.createElement('div');col.append(main,tvd);main.style.marginTop='0';w.append(col,side);
+  side.querySelectorAll('[data-h]').forEach(a=>a.onclick=e=>{e.preventDefault();(a.dataset.h==='go'?$('tv-go'):$('h'+a.dataset.h)).scrollIntoView({behavior:'smooth'})});}
  if($('jump'))$('jump').onclick=e=>{e.preventDefault();$('tv-go').scrollIntoView({behavior:'smooth'})};
  $('bk').onclick=()=>{open=null;keyH=null;timerOn(!!curSess()&&curSess().step<3&&location.hash==='#dzis');renderDzialy()};
  const tv=$('tv');
@@ -1325,8 +1427,8 @@ function renderPlan(){
  v.innerHTML=`<div class="grid2"><div><h1 style="font-size:clamp(30px,5vw,44px)">Twój plan: 30 minut dziennie</h1>
  <p>Każdy dzień to jedna sesja w trzech krokach: <b>5 min</b> rozgrzewki z powtórkami, <b>15–20 min</b> nowego tematu (najpierw szczegółowa notatka, potem fiszki), <b>10 min</b> mini-testu. Co siódmy dzień jest dniem powtórek bez nowego materiału, a po każdym dziale robisz test działu.</p>
  <p class="muted">Powtórki w odstępach: fiszka, którą znasz, wraca po 1, 2, 4, 8, 16 i 32 dniach. Taką, której nie znasz, zobaczysz jeszcze tego samego dnia. Gdy opuścisz dzień, plan po prostu przesuwa się dalej.</p></div>
- <div class="panel"><div class="muted">Przewidywany koniec materiału</div><div class="big">${esc(fromDay(end).toLocaleDateString('pl-PL',{day:'numeric',month:'long'}))}</div><p class="muted">${p.length} dni nauki przed Tobą · przerobione tematy: ${doneT.length} z ${T.length}</p><div class="bar"><i style="width:${doneT.length/T.length*100}%"></i></div></div></div>
- <h2 style="margin:28px 0 8px">Kolejne dni</h2><ul class="plan">${p.map((x,i)=>`<li class="${i===0?'today':''}"><b>${i===0?'Dziś':esc(fmt(x.day))}</b><span>${name(x)}</span><span class="chip">${tag(x)}</span></li>`).join('')||'<li><span></span><span>Cały materiał przerobiony. Codziennie rób powtórki, żeby nie zapomnieć.</span></li>'}</ul>
+ <div class="panel"><div class="muted">Przewidywany koniec materiału</div><div class="big">${esc(fromDay(end).toLocaleDateString('pl-PL',{day:'numeric',month:'long'}))}</div><p class="muted">${p.length} dni nauki przed Tobą · przerobione tematy: ${doneT.length} z ${T.length}</p><div class="bar"><i style="width:${doneT.length/T.length*100}%"></i></div><p class="muted" style="margin:18px 0 0;font-size:14px">Przerobione tematy w działach</p>${dzRows()}<div class="row" style="gap:8px;margin-top:16px">${[['t','nowe tematy'],['pw','powtórki'],['dz','testy działów']].map(([k,n])=>`<span class="chip">${p.filter(x=>x.k===k).length} · ${n}</span>`).join('')}</div></div></div>
+ <h2 style="margin:28px 0 8px">Kolejne dni</h2><ul class="plan">${p.map((x,i)=>`<li class="${i===0?'today':''}" style="--k:${x.k==='t'?K[x.t.d].kol:x.k==='dz'?K[x.d].kol:'var(--line)'}"><b>${i===0?'Dziś':esc(fmt(x.day))}</b><span>${name(x)}</span><span class="chip">${tag(x)}</span></li>`).join('')||'<li><span></span><span>Cały materiał przerobiony. Codziennie rób powtórki, żeby nie zapomnieć.</span></li>'}</ul>
  ${doneT.length?`<h2 style="margin:28px 0 8px">Przerobione</h2><ul class="plan">${doneT.map(t=>`<li class="past"><b>${esc(fmt(S.topics[t.id]))}</b><span>${t.id} ${esc(t.n)}</span><span class="chip">test ${S.tests['t'+t.id]??'–'}%</span></li>`).join('')}</ul>`:''}`;
 }
 
@@ -1338,12 +1440,14 @@ function renderPostepy(){
  const cells=[];for(let d=t0;d<t0+56;d++){const m=mins(d);const a=d>today()?0:Math.min(1,m/GOAL);cells.push(`<i title="${esc(fmt(d))}: ${m} min" style="${a?`background:color-mix(in srgb,var(--pink) ${20+a*80}%,var(--line))`:''}${d===today()?';outline:2px solid var(--pur)':''}"></i>`)}
  const week=Array.from({length:7},(_,i)=>mins(today()-i)).reduce((a,b)=>a+b,0);
  v.innerHTML=`<div class="grid2">
- <div class="panel"><div class="muted">Poziom</div><div class="big">${LV[l]}</div><p class="muted">${S.xp} XP${nx?` · do poziomu „${LV[l+1]}” brakuje ${nx-S.xp} XP`:' · najwyższy poziom!'}</p>${nx?`<div class="bar"><i style="width:${(S.xp-LX[l])/(nx-LX[l])*100}%"></i></div>`:''}<div class="lvl">${LV.map((n,i)=>`<span class="${i<=l?'on':''}">${n}</span>`).join('')}</div></div>
+ <div class="panel"><div class="muted">Poziom</div><div class="big">${LV[l]}</div><p class="muted">${S.xp} XP${nx?` · do poziomu „${LV[l+1]}” brakuje ${nx-S.xp} XP`:' · najwyższy poziom!'}</p>${nx?`<div class="bar"><i style="width:${(S.xp-LX[l])/(nx-LX[l])*100}%"></i></div>`:''}<div class="lvl">${LV.map((n,i)=>`<span class="${i<=l?'on':''}">${n}</span>`).join('')}</div><p class="muted" style="margin:20px 0 0;font-size:14px">Przerobione tematy w działach</p>${dzRows()}</div>
  <div class="panel"><div class="row" style="gap:28px"><div><div class="muted">Seria</div><div class="big">${streak()}</div></div><div><div class="muted">Najdłuższa</div><div class="big">${Math.max(bestStreak(),streak())}</div></div><div><div class="muted">Ostatnie 7 dni</div><div class="big">${week}<small style="font-size:18px"> min</small></div></div></div>
  <p class="muted" style="margin-bottom:8px">Ostatnie 8 tygodni (im ciemniej, tym bliżej 30 minut)</p><div class="heat">${cells.join('')}</div></div></div>
  <h2 style="margin:28px 0 10px">Fiszki</h2><div class="panel"><div class="row" style="gap:28px"><div><div class="muted">Poznane</div><div class="big">${seen()}</div></div><div><div class="muted">Opanowane</div><div class="big">${mastered()}</div></div><div><div class="muted">Do powtórki dziś</div><div class="big">${due().length}</div></div><div><div class="muted">Wszystkie</div><div class="big">${ALL.length}</div></div></div></div>
+ <h2 style="margin:28px 0 10px">Działy i testy maturalne</h2>${dzCards()}
  <h2 style="margin:28px 0 10px">Odznaki</h2><div class="badges">${badgeList().map(b=>`<div class="bd ${b[2]?'':'off'}">${medal(b[3])}<b>${esc(b[0])}</b><small>${esc(b[1])}</small></div>`).join('')}</div>
  <details style="margin-top:28px"><summary class="muted">Zacznij od nowa</summary><p class="muted">Usuwa cały postęp: XP, serię, fiszki i plan.</p><button id="rs" style="border-color:var(--bad);color:var(--bad)">Usuń postęp</button> <span id="rs2"></span></details>`;
+ bindExtra(v);
  $('rs').onclick=()=>{$('rs2').innerHTML='<button id="rsy" class="b2">Tak, usuń wszystko</button>';$('rsy').onclick=()=>{S=blank();save(true);hdr();toast('Postęp wyzerowany');location.hash='#dzis'}};
 }
 
