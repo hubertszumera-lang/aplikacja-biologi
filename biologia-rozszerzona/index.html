@@ -1431,14 +1431,14 @@ function runSession(s){
  const el=$('run');if(!el)return;
  if(s.step===0){
   if(s.ri>=s.rev.length){startStep2(s);save();return renderDzis()}
-  return flash(el,s.rev[s.ri],s,'Rozgrzewka',s.ri,s.rev.length,r=>{rateCard(s.rev[s.ri],r);if(r===0)s.rev.push(s.rev[s.ri]);s.ri++;s.flip=false;save();runSession(s);hdr()});
+  return flash(el,s.rev[s.ri],s,'Rozgrzewka',s.ri,s.rev.length,r=>{ocen(s,s.rev,'ri',r);save();runSession(s);hdr()},mozna(s,'ri')&&(()=>{cofnij(s,s.rev,'ri');save();runSession(s);hdr()}));
  }
  if(s.step===1){
   const t=TB[s.topic];
   if(!s.read){el.innerHTML=`<div class="panel"><span class="chip">${esc(K[t.d].n)}</span><h2 style="font-size:30px;margin:8px 0">${esc(t.id)} ${esc(t.n)}</h2><p class="muted">Podręcznik s. ${esc(t.p)}${t.w?' · treść wstępna (uzupełnię z kolejnej części podręcznika)':''}. Najpierw przeczytaj uważnie notatkę z całego tematu, dopiero potem przejdziesz do fiszek i testu.</p>${noteHTML(t)}<div class="row"><button class="b1" id="rd">Przeczytałem notatkę — przejdź do fiszek (${ids(t).length})</button></div></div>`;
    $('rd').onclick=()=>{s.read=true;save();runSession(s)};return}
   if(s.li>=s.learn.length){makeTest(s);save();return renderDzis()}
-  return flash(el,s.learn[s.li],s,'Nowe fiszki',s.li,s.learn.length,r=>{rateCard(s.learn[s.li],r);if(r===0)s.learn.push(s.learn[s.li]);s.li++;s.flip=false;save();runSession(s);hdr()});
+  return flash(el,s.learn[s.li],s,'Nowe fiszki',s.li,s.learn.length,r=>{ocen(s,s.learn,'li',r);save();runSession(s);hdr()},mozna(s,'li')&&(()=>{cofnij(s,s.learn,'li');save();runSession(s);hdr()}));
  }
  if(s.step===2)return quiz(el,s.test,()=>{finishSession(s);renderDzis();hdr()},()=>save());
  if(s.step===3){
@@ -1451,23 +1451,38 @@ function runSession(s){
   $('again').onclick=()=>{S.sess=null;newSession();renderDzis()};
  }
 }
-function flash(el,id,st,title,i,n,cb){
+// Ocena fiszki i jej cofnięcie. st.hist pamięta stan sprzed oceny (k = licznik kolejki, c = karta, n = długość kolejki, x = zdobyte XP).
+function ocen(st,q,k,r){
+ const id=q[st[k]],h={k,c:S.cards[id]?{...S.cards[id]}:null,n:q.length},xp=S.xp;
+ rateCard(id,r);if(r===0)q.push(id);h.x=S.xp-xp;
+ (st.hist=st.hist||[]).push(h);st[k]++;st.flip=false;
+}
+const mozna=(st,k)=>!!st.hist?.length&&st.hist[st.hist.length-1].k===k;
+function cofnij(st,q,k){
+ if(!mozna(st,k))return;
+ const h=st.hist.pop();q.length=h.n;st[k]--;const id=q[st[k]];
+ if(h.c)S.cards[id]=h.c;else delete S.cards[id];
+ S.xp-=h.x;st.flip=true; // od razu widać odpowiedź i przyciski oceny
+}
+function flash(el,id,st,title,i,n,cb,undo){
  const c=C[id],t=TB[c.t];
  el.innerHTML=`<div class="card"><div class="row" style="justify-content:space-between;margin-bottom:8px"><span class="chip">${esc(title)} · ${esc(t.id)} ${esc(t.n)}</span><span class="muted">${i+1} / ${n}</span></div><div class="bar" style="margin-bottom:14px"><i style="width:${i/n*100}%"></i></div>
- <div class="flip ${st.flip?'back':''}" id="fl" tabindex="0" role="button" aria-label="Odwróć fiszkę"><div class="face f1"><h3>${esc(c.q)}</h3><div class="hint">Pomyśl o odpowiedzi, potem kliknij lub naciśnij spację. Ocena: klawisze 1, 2, 3</div></div><div class="face f2"><div>${esc(c.a)}</div></div></div>
- <div class="row rate" id="rt" ${st.flip?'':'hidden'}><button class="no" data-r="0">Nie wiem (1)</button><button class="mid" data-r="1">Trudne (2)</button><button class="yes" data-r="2">Wiem (3)</button></div></div>`;
+ <div class="flip ${st.flip?'back':''}" id="fl" tabindex="0" role="button" aria-label="Odwróć fiszkę"><div class="face f1"><h3>${esc(c.q)}</h3><div class="hint">Pomyśl o odpowiedzi, potem kliknij lub naciśnij spację. Ocena: klawisze 1, 2, 3${undo?', cofnięcie: strzałka w lewo':''}</div></div><div class="face f2"><div>${esc(c.a)}</div></div></div>
+ <div class="row rate" id="rt" ${st.flip?'':'hidden'}><button class="no" data-r="0">Nie wiem (1)</button><button class="mid" data-r="1">Trudne (2)</button><button class="yes" data-r="2">Wiem (3)</button></div>${undo?'<div class="row" style="justify-content:center;margin-top:12px"><button id="cf">← Cofnij poprzednią fiszkę</button></div>':''}</div>`;
  const fl=el.querySelector('#fl'),rt=el.querySelector('#rt');
  const flip=()=>{st.flip=!st.flip;fl.classList.toggle('back',st.flip);rt.hidden=!st.flip};
  fl.onclick=flip;
  rt.onclick=e=>{const b=e.target.closest('[data-r]');if(b)cb(+b.dataset.r)};
+ if(undo)el.querySelector('#cf').onclick=undo;
  keyEl=fl;keyH=e=>{
+  if(e.key==='ArrowLeft'){if(undo){e.preventDefault();undo()}return}
   if(e.key===' '||(e.key==='Enter'&&e.target===fl)){e.preventDefault();flip()}
   else if(st.flip&&['1','2','3'].includes(e.key)){e.preventDefault();cb(+e.key-1)}
  };
  fl.focus({preventScroll:true}); // spacja ma odwracać fiszkę, a nie naciskać ostatnio kliknięty przycisk
  el.scrollIntoView({block:'nearest'});
 }
-// Klawiatura: fiszki (spacja, 1–3) i testy (1–4, spacja/Enter = dalej). Działa tylko, gdy dany element jest widoczny.
+// Klawiatura: fiszki (spacja, 1–3, strzałka w lewo = cofnij) i testy (1–4, spacja/Enter = dalej). Działa tylko, gdy dany element jest widoczny.
 let keyH=null,keyEl=null;
 addEventListener('keydown',e=>{
  if(!keyH||!keyEl||!keyEl.isConnected||!keyEl.offsetParent||e.repeat&&e.key!==' '||e.ctrlKey||e.metaKey||e.altKey)return;
@@ -1526,7 +1541,7 @@ function topicView(v){
  if($('jump'))$('jump').onclick=e=>{e.preventDefault();$('tv-go').scrollIntoView({behavior:'smooth'})};
  $('bk').onclick=()=>{open=null;keyH=null;timerOn(!!curSess()&&curSess().step<3&&location.hash==='#dzis');renderDzialy()};
  const tv=$('tv');
- const learn=()=>{timerOn(true);const st={flip:false,q:shuffle(ids(t)),i:0};const go=()=>{if(st.i>=st.q.length){save();tv.innerHTML=`<div class="panel done-box"><h2>Temat powtórzony!</h2><p class="muted">Fiszki trafiły do powtórek w odstępach.</p></div>`;return}flash(tv,st.q[st.i],st,'Nauka tematu',st.i,st.q.length,r=>{rateCard(st.q[st.i],r);if(r===0)st.q.push(st.q[st.i]);st.i++;st.flip=false;save();hdr();go()})};go()};
+ const learn=()=>{timerOn(true);const st={flip:false,q:shuffle(ids(t)),i:0};const cof=()=>{cofnij(st,st.q,'i');save();hdr();go()};const go=()=>{if(st.i>=st.q.length){save();tv.innerHTML=`<div class="panel done-box"><h2>Temat powtórzony!</h2><p class="muted">Fiszki trafiły do powtórek w odstępach.</p><button id="cf">← Cofnij ostatnią fiszkę</button></div>`;const b=tv.querySelector('#cf');b.onclick=cof;keyEl=b;keyH=e=>{if(e.key==='ArrowLeft'){e.preventDefault();cof()}};return}flash(tv,st.q[st.i],st,'Nauka tematu',st.i,st.q.length,r=>{ocen(st,st.q,'i',r);save();hdr();go()},mozna(st,'i')&&cof)};go()};
  $('lf').onclick=learn;
  $('lt').onclick=()=>{timerOn(true);const s={kind:'t',topic:t.id};makeTest(s);quiz(tv,s.test,()=>{const ok=s.test.ans.filter((a,i)=>a===s.test.qs[i].id).length,p=Math.round(ok/s.test.qs.length*100);S.tests['t'+t.id]=Math.max(S.tests['t'+t.id]||0,p);if(p===100)S.tests.perfect=100;addXP(ok*5,'test tematu');save();hdr();tv.innerHTML=`<div class="panel done-box"><div class="big">${p}%</div><h2>${p>=80?'Bardzo dobrze!':'Przeczytaj notatkę i spróbuj jeszcze raz.'}</h2></div>`},()=>save())};
  $('ll').onclick=()=>{tv.innerHTML=`<div class="panel"><table style="width:100%;border-collapse:collapse">${ids(t).map(id=>[C[id].q,C[id].a]).map(c=>`<tr><td style="padding:10px 8px;border-bottom:1px solid var(--line);font-weight:600;width:38%;vertical-align:top">${esc(c[0])}</td><td style="padding:10px 8px;border-bottom:1px solid var(--line)">${esc(c[1])}</td></tr>`).join('')}</table></div>`};
