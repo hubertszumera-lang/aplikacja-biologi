@@ -1,0 +1,546 @@
+# 2.1
+? Pot parując, silnie chłodzi skórę. Która cecha wody za to odpowiada?
++ Wysokie ciepło parowania, bo trzeba rozerwać wiązania wodorowe
+- Wysokie ciepło właściwe, bo woda wolno zmienia temperaturę
+- Duże napięcie powierzchniowe, bo krople potu się rozpływają
+- Największa gęstość w 4°C, bo chłodna woda opada niżej
+! Parująca woda odbiera ciepło potrzebne do rozerwania wiązań wodorowych. Ciepło właściwe dotyczy ogrzewania, a nie parowania.
+? Dlaczego temperatura ciała człowieka nie zmienia się gwałtownie, gdy zmienia się temperatura otoczenia? Która cecha wody ma tu znaczenie?
++ Wysokie ciepło właściwe
+- Wysokie ciepło parowania
+- Mała gęstość lodu
+- Kohezja cząsteczek
+! Do zmiany temperatury wody potrzeba dużo energii, a woda stanowi większość masy ciała.
+? Woda w naczyniach drewna tworzy ciągły słup, który się nie przerywa. Jaka właściwość to zapewnia?
++ Kohezja, czyli wzajemne przyciąganie cząsteczek wody
+- Adhezja, czyli wzajemne przyciąganie cząsteczek wody
+- Kohezja, czyli przyciąganie wody do ścian naczyń
+- Hydratacja, czyli otaczanie jonów przez cząsteczki wody
+! Kohezja to spójność wody (woda–woda), a adhezja to przyleganie do ścian naczyń. Tych pojęć nie wolno zamieniać.
+? Które wiązania występują między cząsteczkami wody, a które wewnątrz cząsteczki?
++ Między: wodorowe; wewnątrz: kowalencyjne spolaryzowane
+- Między: kowalencyjne spolaryzowane; wewnątrz: wodorowe
+- Między: jonowe; wewnątrz: kowalencyjne spolaryzowane
+- Między: wodorowe; wewnątrz: jonowe
+! Tlen i wodór w cząsteczce dzielą elektrony, a sąsiednie cząsteczki przyciągają się słabszymi wiązaniami wodorowymi.
+? U osoby z niedoborem jodu wzrasta stężenie TSH. Dlaczego?
++ Mało hormonów tarczycy słabiej hamuje wydzielanie TSH
+- Jod jest składnikiem TSH i jego brak pobudza przysadkę
+- Nadmiar hormonów tarczycy pobudza wydzielanie TSH
+- Tarczyca wydziela więcej TSH, by pobrać więcej jodu
+! Hormony tarczycy zawierają jod i hamują przysadkę na zasadzie ujemnego sprzężenia zwrotnego. TSH wydziela przysadka.
+? Roślina ma żółknące starsze liście, a żyłki pozostają zielone. Którego pierwiastka wchodzącego w skład chlorofilu może brakować?
++ Magnezu
+- Żelaza
+- Wapnia
+- Potasu
+! Magnez jest składnikiem chlorofilu. Żelazo jest potrzebne do jego syntezy, ale nie wchodzi w jego skład.
+? Niedobór żelaza powoduje osłabienie i zmęczenie. Jaki jest związek przyczynowy?
++ Mniej hemoglobiny, gorszy transport tlenu, mniej ATP w komórkach
+- Mniej hemoglobiny, gorszy transport glukozy, mniej ATP w komórkach
+- Mniej mioglobiny, gorszy transport CO₂, zakwaszenie krwi
+- Mniej osocza, spadek ciśnienia krwi, wolniejsza praca serca
+! Żelazo hemu wiąże O₂. Bez wystarczającej ilości tlenu oddychanie tlenowe dostarcza mniej ATP.
+? Zimą staw zamarza tylko z wierzchu. Dlaczego?
++ Lód ma mniejszą gęstość niż woda, a woda o 4°C opada na dno
+- Lód ma większą gęstość niż woda, a woda o 0°C opada na dno
+- Woda przy dnie jest ogrzewana ciepłem wydzielanym przez ryby
+- Lód ma wysokie ciepło właściwe i ogrzewa wodę pod spodem
+! Woda ma największą gęstość w 4°C. Warstwa lodu dodatkowo izoluje wodę pod spodem.
+? W której reakcji woda jest substratem?
++ Hydroliza skrobi
+- Synteza białka z aminokwasów
+- Utlenianie końcowe w łańcuchu oddechowym
+- Tworzenie wiązania glikozydowego
+! Hydroliza to rozkład z udziałem wody. W pozostałych reakcjach woda jest produktem.
+? Dlaczego oleju nie da się rozpuścić w wodzie, a glukozę tak?
++ Glukoza jest polarna i tworzy z wodą wiązania wodorowe
+- Glukoza jest lżejsza od oleju i łatwiej się miesza z wodą
+- Glukoza jest niepolarna, więc nie odpycha cząsteczek wody
+- Glukoza rozpada się w wodzie na jony dodatnie i ujemne
+! Grupy –OH glukozy oddziałują z wodą. Glukoza nie dysocjuje na jony.
+? Który zestaw zawiera pierwiastki występujące we wszystkich kwasach nukleinowych?
++ C, H, O, N, P
+- C, H, O, N, S
+- C, H, O, P, S
+- C, H, O, N, Mg
+! W kwasach nukleinowych jest fosfor z reszt fosforanowych. Siarka występuje w białkach, w cysteinie i metioninie.
+? Hoduje się bakterie na pożywce z radioaktywną siarką ³⁵S. Które cząsteczki będą wyznakowane?
++ Białka
+- DNA
+- Glikogen
+- RNA
+! Siarka wchodzi w skład cysteiny i metioniny. DNA i RNA można znakować fosforem ³²P.
+? Znaczne obniżenie stężenia Ca²⁺ w osoczu może wydłużyć czas krzepnięcia krwi. Dlaczego?
++ Jony wapnia uczestniczą w tworzeniu skrzepu
+- Jony wapnia są składnikiem hemoglobiny krwi
+- Jony wapnia rozpuszczają powstające skrzepy
+- Jony wapnia rozszerzają uszkodzone naczynia
+! Ca²⁺ jest czynnikiem krzepnięcia. Uczestniczy też w skurczu mięśni i przekazywaniu sygnałów.
+? Nartnik utrzymuje się na powierzchni stawu. Detergent wlany do wody sprawia, że owad tonie. Dlaczego?
++ Detergent osłabia przyciąganie między cząsteczkami wody
+- Detergent zwiększa gęstość wody przy powierzchni
+- Detergent zwiększa kohezję cząsteczek wody
+- Detergent zmienia wodę w cząsteczki niepolarne
+! Napięcie powierzchniowe wynika z kohezji, a detergent je obniża.
+? Jony HCO₃⁻ we krwi wiążą nadmiar jonów H⁺. Jakie to ma znaczenie?
++ Utrzymują stałe pH krwi, potrzebne do działania białek
+- Zwiększają ilość tlenu przenoszonego przez osocze
+- Zakwaszają krew, co przyspiesza działanie enzymów
+- Zapobiegają krzepnięciu krwi w naczyniach żylnych
+! To działanie buforowe. Zmiana pH zaburza strukturę i aktywność białek.
+# 2.2
+? Dlaczego w komórkach roślin magazynowana jest skrobia, a nie glukoza?
++ Skrobia jest nierozpuszczalna i nie zwiększa stężenia osmotycznego
+- Skrobia jest lepiej rozpuszczalna i łatwiej ją przetransportować
+- Skrobia zawiera w jednej reszcie więcej energii niż glukoza
+- Skrobia, w odróżnieniu od glukozy, nie może być rozłożona
+! Duże stężenie glukozy powodowałoby osmotyczny napływ wody do komórki.
+? Celuloza i skrobia są zbudowane z glukozy. Dlaczego amylaza rozkłada tylko skrobię?
++ Wiązania α i β mają inny układ przestrzenny, a enzym jest swoisty
+- Celuloza zawiera wiązania peptydowe, których amylaza nie rozkłada
+- Cząsteczki celulozy są za małe, by zmieścić się w centrum aktywnym
+- Celuloza jest zbudowana z fruktozy, a skrobia z samej glukozy
+! Centrum aktywne amylazy pasuje do wiązań 1,4-α. Celuloza ma wiązania 1,4-β-glikozydowe.
+? W jakiej postaci asymilaty są transportowane we floemie i dlaczego?
++ Sacharozy, bo jest rozpuszczalna i mało reaktywna
+- Skrobi, bo jest rozpuszczalna i mało reaktywna
+- Glukozy, bo jest nierozpuszczalna i stabilna
+- Skrobi, bo jej cząsteczki zajmują mało miejsca
+! Skrobia nie rozpuszcza się w wodzie, więc nie może płynąć w rurkach sitowych. Podobne zadanie było na maturze w 2022 roku.
+? Jaki związek między budową glikogenu a jego funkcją jest poprawny?
++ Rozgałęzienia dają wiele końców, z których szybko uwalnia się glukoza
+- Rozgałęzienia zwiększają wytrzymałość włókien na rozciąganie
+- Brak rozgałęzień pozwala łańcuchom układać się w mikrofibryle
+- Wiązania β-glikozydowe chronią go przed działaniem enzymów
+! Szybkie uwalnianie glukozy jest ważne np. w pracujących mięśniach. Pozostałe opisy pasują do celulozy.
+? Która cecha celulozy decyduje o wytrzymałości ściany komórkowej?
++ Proste łańcuchy połączone wiązaniami wodorowymi w mikrofibryle
+- Silnie rozgałęzione łańcuchy połączone mostkami disiarczkowymi
+- Proste łańcuchy zwinięte w helisę i otoczone cząsteczkami wody
+- Krótkie łańcuchy połączone wiązaniami jonowymi z pektynami
+! Równoległe, nierozgałęzione łańcuchy tworzą między sobą bardzo dużo wiązań wodorowych.
+? Do soku z niedojrzałego i dojrzałego banana dodano płynu Lugola. Granatowy był tylko sok z niedojrzałego. Co z tego wynika?
++ Podczas dojrzewania zawartość skrobi maleje
+- Podczas dojrzewania zawartość glukozy maleje
+- Podczas dojrzewania powstaje więcej skrobi
+- Dojrzały banan nie zawiera żadnych cukrów
+! Płyn Lugola wykrywa tylko skrobię. Nie mówi nic o glukozie, choć wiemy, że powstaje ona z rozkładu skrobi.
+? Polisacharyd ma azot w cząsteczce i buduje ścianę komórkową grzybów. Co to jest?
++ Chityna
+- Celuloza
+- Mureina
+- Glikogen
+! Monomerem chityny jest N-acetyloglukozamina. Mureina buduje ściany bakterii i zawiera także peptydy.
+? Z 50 cząsteczek glukozy powstaje jeden nierozgałęziony łańcuch. Ile cząsteczek wody się wydziela?
++ 49
+- 50
+- 51
+- 100
+! Między 50 monomerami powstaje 49 wiązań, a każdemu towarzyszy uwolnienie jednej cząsteczki wody.
+? Czym różnią się ryboza i deoksyryboza?
++ Deoksyryboza ma o jeden atom tlenu mniej (przy węglu 2′)
+- Deoksyryboza ma o jeden atom węgla mniej (brak węgla 2′)
+- Deoksyryboza zawiera azot, a ryboza zawiera fosfor
+- Deoksyryboza jest heksozą, a ryboza jest pentozą
+! Obie są pentozami. W deoksyrybozie przy węglu 2′ zamiast grupy –OH jest atom wodoru.
+? Krowa odżywia się trawą, choć nie wytwarza enzymów trawiących celulozę. Jak to możliwe?
++ Celulozę rozkładają mikroorganizmy żyjące w jej żołądku
+- Celulozę rozkłada kwas solny wydzielany w jej żołądku
+- Celuloza jest wchłaniana w całości w jej jelicie cienkim
+- Celulozę rozkłada amylaza obecna w dużej ilości śliny
+! To przykład mutualizmu: mikroorganizmy mają celulazy, a krowa zapewnia im warunki i pokarm.
+? Osoba z niedoborem laktazy pije mleko i ma biegunkę. Jaki jest mechanizm?
++ Niestrawiona laktoza zwiększa stężenie osmotyczne i zatrzymuje wodę w jelicie
+- Niestrawiona laktoza przenika do krwi i zwiększa wydalanie wody przez nerki
+- Nadmiar glukozy z laktozy hamuje wchłanianie wody w jelicie grubym
+- Laktoza niszczy białka błon komórkowych nabłonka jelita cienkiego
+! Laktoza pozostaje w świetle jelita. Dodatkowo bakterie fermentują ją z wydzieleniem gazów.
+? Które zestawienie polisacharydu, funkcji i organizmu jest poprawne?
++ Glikogen, zapasowa, grzyby
+- Skrobia, zapasowa, grzyby
+- Chityna, zapasowa, stawonogi
+- Celuloza, budulcowa, stawonogi
+! Grzyby, tak jak zwierzęta, magazynują glikogen. Chityna pełni funkcję budulcową.
+? Cukier składa się z glukozy i galaktozy. Jest to:
++ laktoza, cukier mleka
+- maltoza, produkt trawienia skrobi
+- sacharoza, cukier transportowy roślin
+- celobioza, fragment celulozy
+! Sacharoza to glukoza i fruktoza, a maltoza i celobioza to dwie glukozy.
+? Glukoza, fruktoza i galaktoza mają wzór C₆H₁₂O₆. Jak nazywa się taka zależność?
++ To izomery, bo różnią się budową cząsteczki
+- To polimery, bo różnią się liczbą monomerów
+- To izotopy, bo różnią się liczbą neutronów
+- To ta sama substancja, bo mają ten sam skład
+! Izomery mają ten sam wzór sumaryczny, ale inny układ atomów i dlatego inne właściwości.
+? Kawałek chleba długo żuty staje się słodki. Co zachodzi w jamie ustnej?
++ Hydroliza wiązań 1,4-α-glikozydowych skrobi
+- Hydroliza wiązań 1,4-β-glikozydowych skrobi
+- Kondensacja glukozy do słodkiej maltozy
+- Rozpuszczanie skrobi bez rozrywania wiązań
+! Amylaza ślinowa rozkłada skrobię m.in. do maltozy, która ma słodki smak.
+# 2.3
+? Olej roślinny jest płynny w temperaturze pokojowej. Dlaczego?
++ Wiązania podwójne zaginają łańcuchy, więc cząsteczki słabiej do siebie przylegają
+- Wiązania podwójne prostują łańcuchy, więc cząsteczki mocniej do siebie przylegają
+- Oleje zawierają zamiast glicerolu wodę, która obniża temperaturę topnienia
+- Oleje mają krótsze cząsteczki, bo zawierają tylko jeden kwas tłuszczowy
+! Kwasy nienasycone mają zgięte łańcuchy i nie układają się ciasno. Tłuszcze stałe zawierają głównie kwasy nasycone.
+? Dlaczego fosfolipidy w wodzie samorzutnie tworzą dwuwarstwę?
++ Hydrofobowe ogony unikają wody, a hydrofilowe głowy się do niej zwracają
+- Hydrofilowe ogony zwracają się do wody, a hydrofobowe głowy jej unikają
+- Między ogonami powstają wiązania kowalencyjne, które łączą obie warstwy
+- Głowy obu warstw łączą się ze sobą wiązaniami wodorowymi wewnątrz błony
+! O układzie decyduje amfipatyczność. Ogony kierują się do środka, z dala od wody po obu stronach.
+? Ptaki migrujące gromadzą przed lotem tłuszcz, a nie glikogen. Dlaczego to korzystne?
++ Z 1 g tłuszczu uzyskuje się więcej energii, a zapas nie wiąże wody
+- Z 1 g tłuszczu uzyskuje się mniej energii, ale uwalnia się ona szybciej
+- Tłuszcz może być rozkładany bez udziału tlenu podczas długiego lotu
+- Tłuszcz rozpuszcza się w osoczu i jest równomiernie rozłożony w ciele
+! Tłuszcz daje ponad dwa razy więcej energii na gram, dlatego zapas jest lżejszy. Jego spalanie wymaga tlenu.
+? Które związki powstaną po całkowitej hydrolizie triglicerydu?
++ Glicerol i trzy cząsteczki kwasów tłuszczowych
+- Glicerol, dwa kwasy tłuszczowe i fosforan
+- Trzy cząsteczki glicerolu i kwas tłuszczowy
+- Glicerol i trzy cząsteczki aminokwasów
+! Triglicerydy mają trzy wiązania estrowe. Reszta fosforanowa występuje w fosfolipidach.
+? Wielbłąd może długo nie pić, korzystając m.in. z tłuszczu w garbach. Skąd bierze wodę?
++ Woda powstaje podczas tlenowego utleniania tłuszczów
+- Woda jest magazynowana między cząsteczkami tłuszczu
+- Woda uwalnia się podczas hydrolizy tłuszczu do glicerolu
+- Woda powstaje podczas syntezy tłuszczu z kwasów
+! To woda metaboliczna z łańcucha oddechowego. Hydroliza wodę zużywa.
+? Cholesterol nie rozpuszcza się w wodzie. Jak jest transportowany we krwi?
++ W lipoproteinach, np. LDL i HDL
+- W hemoglobinie erytrocytów
+- W postaci wolnych cząsteczek w osoczu
+- W postaci jonów związanych z wodą
+! Białkowo-lipidowa otoczka lipoproteiny jest na zewnątrz hydrofilowa.
+? Która funkcja cholesterolu jest nieprawidłowa?
++ Jest głównym źródłem energii w mięśniach
+- Jest składnikiem błon komórek zwierzęcych
+- Jest substratem do syntezy hormonów płciowych
+- Jest substratem do syntezy soli żółciowych
+! Cholesterolu nie wykorzystuje się jako źródła energii. Tę funkcję pełnią triglicerydy i cukry.
+? Usunięto warstwę kutykuli z liści. Jaki będzie najbardziej bezpośredni skutek?
++ Zwiększenie utraty wody przez powierzchnię liści
+- Zahamowanie wymiany gazowej przez aparaty szparkowe
+- Zmniejszenie ilości światła docierającego do miękiszu
+- Zahamowanie transportu cukrów z liści do korzeni
+! Kutykula zawiera hydrofobową kutynę i woski, które ograniczają parowanie.
+? Ssaki morskie mają grubą warstwę tkanki tłuszczowej. Która para funkcji jest z tym związana?
++ Termoizolacja i zmniejszenie ciężaru właściwego ciała
+- Termoizolacja i zwiększenie ciężaru właściwego ciała
+- Przewodzenie ciepła i magazynowanie zapasów tlenu
+- Przewodzenie ciepła i filtrowanie zasolonej wody
+! Tłuszcz źle przewodzi ciepło i ma mniejszą gęstość niż woda, co ułatwia unoszenie się.
+? Czym różni się fosfolipid od triglicerydu?
++ Zamiast jednego kwasu tłuszczowego ma polarną grupę z fosforanem
+- Zamiast glicerolu ma aminokwas połączony z trzema fosforanami
+- Ma trzy kwasy tłuszczowe i dodatkowo przyłączoną glukozę
+- Ma tylko nasycone kwasy tłuszczowe i dlatego jest stały
+! Polarna głowa sprawia, że fosfolipid jest amfipatyczny, a trigliceryd jest hydrofobowy.
+? U ryb żyjących w bardzo zimnej wodzie w błonach jest dużo nienasyconych kwasów tłuszczowych. Co to daje?
++ Błony zachowują płynność w niskiej temperaturze
+- Błony stają się sztywniejsze i mniej przepuszczalne
+- Błony wytwarzają ciepło ogrzewające komórki ryb
+- Błony nie przepuszczają cząsteczek zimnej wody
+! Zagięte łańcuchy utrudniają ciasne ułożenie lipidów, więc błona nie sztywnieje.
+? Karotenoidy w chloroplastach pełnią dwie funkcje. Które?
++ Pochłaniają światło i chronią chlorofil przed utlenianiem
+- Pochłaniają światło i wiążą CO₂ w cyklu Calvina
+- Rozkładają wodę i przenoszą elektrony na NADP⁺
+- Magazynują energię i budują błony tylakoidów
+! Karotenoidy są barwnikami pomocniczymi i przeciwutleniaczami.
+? Dodano Sudan III do mleka, wody i oleju. W których próbach pojawi się czerwone zabarwienie tłuszczu?
++ W mleku i oleju
+- Tylko w oleju
+- W mleku i wodzie
+- We wszystkich trzech
+! Mleko zawiera tłuszcz w postaci kropelek emulsji. Woda jest kontrolą negatywną.
+? Małe dziecko ma brunatną tkankę tłuszczową bogatą w mitochondria. Jaka jest jej główna funkcja?
++ Wytwarzanie ciepła
+- Magazynowanie glikogenu
+- Synteza hormonów płciowych
+- Amortyzacja narządów
+! Energia z utleniania tłuszczów rozprasza się tu jako ciepło. Magazynem i amortyzacją jest głównie tkanka żółta.
+? Które wiązanie łączy glicerol z kwasem tłuszczowym?
++ Estrowe
+- Peptydowe
+- Glikozydowe
+- Wodorowe
+! Powstaje między grupą –OH glicerolu i –COOH kwasu z wydzieleniem wody.
+# 2.4
+? W białku zerwano mostki disiarczkowe i wiązania wodorowe, ale nie peptydowe. Która struktura pozostała?
++ Tylko I-rzędowa
+- Tylko II-rzędowa
+- I- i II-rzędowa
+- II- i III-rzędowa
+! Strukturę I-rzędową utrzymują wiązania peptydowe. II-rzędowa wymaga wiązań wodorowych.
+? Białko składa się z jednego łańcucha polipeptydowego. Jaki jest najwyższy możliwy poziom jego struktury?
++ III-rzędowa, bo ma jedną podjednostkę
+- IV-rzędowa, bo zawiera α-helisy i β-harmonijki
+- II-rzędowa, bo łańcuch nie jest rozgałęziony
+- IV-rzędowa, bo stabilizują je mostki disiarczkowe
+! Struktura IV-rzędowa wymaga co najmniej dwóch łańcuchów. Podobne uzasadnienie było na maturze w 2021 roku (prolaktyna).
+? Które wiązania stabilizują α-helisę?
++ Wodorowe między grupami C=O i N–H wiązań peptydowych
+- Wodorowe między łańcuchami bocznymi aminokwasów
+- Disiarczkowe między resztami dwóch cystein
+- Jonowe między łańcuchami bocznymi aminokwasów
+! Strukturę II-rzędową tworzą oddziaływania szkieletu łańcucha, a łańcuchy boczne stabilizują strukturę III-rzędową.
+? Dlaczego w białkach rozpuszczonych w cytozolu niepolarne aminokwasy leżą zwykle we wnętrzu cząsteczki?
++ Są hydrofobowe, więc białko zwija się tak, by unikały wody
+- Są hydrofilowe, więc przyciągają wodę do wnętrza białka
+- Tworzą wiązania peptydowe tylko wewnątrz cząsteczki
+- Są większe od polarnych i nie mieszczą się na powierzchni
+! Na powierzchni znajdują się głównie reszty polarne, które oddziałują z wodą.
+? Mutacja zamieniła kwas glutaminowy na walinę w hemoglobinie. Dlaczego zmieniły się właściwości białka?
++ Naładowana reszta została zastąpiona hydrofobową, co zmieniło oddziaływania
+- Hydrofobowa reszta została zastąpiona naładowaną, co zmieniło oddziaływania
+- Skrócił się łańcuch białka, więc hemoglobina nie ma już hemu
+- Zniknęło jedno wiązanie peptydowe, więc łańcuch rozpadł się na dwa
+! Zmiana struktury I-rzędowej wpłynęła na oddziaływania. Liczba aminokwasów się nie zmieniła.
+? Który aminokwas może tworzyć mostki disiarczkowe?
++ Cysteina
+- Metionina
+- Glicyna
+- Lizyna
+! Mostek powstaje między grupami –SH dwóch cystein. Metionina ma siarkę, ale nie ma grupy –SH.
+? Białka termofilnych bakterii mają zwykle więcej mostków disiarczkowych. Jakie to ma znaczenie?
++ Stabilizują kształt białek w wysokiej temperaturze
+- Przyspieszają rozkład zbędnych białek w komórce
+- Zwiększają rozpuszczalność białek w gorącej wodzie
+- Umożliwiają syntezę białek bez udziału rybosomów
+! Kowalencyjne mostki są trwalsze niż wiązania wodorowe, więc utrudniają denaturację.
+? Kolagen jest odporny na rozciąganie. Z czego to wynika?
++ Trzy łańcuchy skręcone razem i połączone w długie włókna
+- Kulisty kształt i duża liczba reszt hydrofilowych
+- Cztery podjednostki, z których każda zawiera hem
+- Pojedynczy łańcuch zwinięty w kulistą cząsteczkę
+! To białko fibrylarne o potrójnej helisie. Pozostałe opisy pasują do białek globularnych.
+? Peptyd: Ala–Gly–Ser zapisano od końca N. Gdzie przyłączy się kolejny aminokwas podczas translacji?
++ Do grupy karboksylowej seryny
+- Do grupy aminowej alaniny
+- Do grupy aminowej seryny
+- Do łańcucha bocznego glicyny
+! Łańcuch wydłuża się od końca N do końca C, a wolną grupę –COOH ma ostatni aminokwas.
+? Ile wiązań peptydowych jest w białku z dwóch łańcuchów, po 21 i 30 aminokwasów?
++ 49
+- 50
+- 51
+- 52
+! W każdym łańcuchu wiązań jest o jedno mniej niż aminokwasów: 20 + 29 = 49.
+? Czym różni się hemoglobina od mioglobiny?
++ Ma cztery podjednostki i transportuje tlen we krwi
+- Ma jedną podjednostkę i magazynuje tlen w mięśniach
+- Nie zawiera żelaza i transportuje głównie CO₂
+- Zawiera magnez i występuje swobodnie w osoczu
+! Opis z jedną podjednostką i magazynowaniem dotyczy mioglobiny. Oba białka zawierają hem z żelazem.
+? U osoby z niedoborem białek w diecie powstają obrzęki. Dlaczego?
++ Mało albumin w osoczu, więc woda słabiej wraca do naczyń
+- Mało albumin w osoczu, więc wzrasta objętość krwi w żyłach
+- Mało przeciwciał w osoczu, więc rozwija się zakażenie tkanek
+- Mało hemoglobiny w osoczu, więc tkanki magazynują wodę
+! Albuminy odpowiadają za ciśnienie onkotyczne osocza, które zatrzymuje wodę w naczyniach.
+? Histony mają dużo lizyny i argininy. Dlaczego łatwo wiążą się z DNA?
++ Mają ładunek dodatni, a reszty fosforanowe DNA ujemny
+- Mają ładunek ujemny, a reszty fosforanowe DNA dodatni
+- Są hydrofobowe i wnikają między zasady azotowe DNA
+- Tworzą z DNA trwałe wiązania peptydowe i estrowe
+! Zasadowe aminokwasy są w pH komórki naładowane dodatnio i oddziałują jonowo z DNA.
+? Przeciwciała, hemoglobina i kolagen to białka. Co decyduje, że pełnią tak różne funkcje?
++ Inna sekwencja aminokwasów, a więc i kształt
+- Inny rodzaj wiązań łączących aminokwasy w łańcuch
+- Inny zestaw pierwiastków tworzących aminokwasy
+- Inny kierunek syntezy łańcucha na rybosomach
+! Wiązania peptydowe i kierunek syntezy są we wszystkich białkach takie same.
+? Trwała ondulacja włosów polega na zerwaniu i odtworzeniu wiązań w keratynie. Które to wiązania?
++ Disiarczkowe
+- Peptydowe
+- Glikozydowe
+- Estrowe
+! Keratyna ma dużo cysteiny. Zerwanie wiązań peptydowych zniszczyłoby włos.
+# 2.5
+? Białko jaja ścięło się po dodaniu etanolu i nie rozpuściło się po dodaniu wody. Co zaszło?
++ Denaturacja nieodwracalna
+- Wysalanie odwracalne
+- Hydroliza wiązań peptydowych
+- Renaturacja po dodaniu wody
+! Wysolone białko rozpuściłoby się ponownie. Do hydrolizy potrzebne są np. enzymy proteolityczne.
+? Po ogrzaniu enzym stracił aktywność, choć jego sekwencja się nie zmieniła. Dlaczego?
++ Zmienił się kształt centrum aktywnego
+- Rozpadły się wiązania peptydowe enzymu
+- Enzym zużył się w czasie reakcji
+- Zmniejszyła się energia cząsteczek substratu
+! Funkcja zależy od struktury przestrzennej, a ona zostaje zniszczona podczas denaturacji.
+? Który czynnik wywołuje wysalanie, a nie denaturację?
++ Stężony roztwór chlorku sodu
+- Roztwór azotanu(V) ołowiu(II)
+- Stężony roztwór kwasu solnego
+- Gorąca woda o temperaturze 90°C
+! Sole metali lekkich odbierają białku otoczkę wodną. Sole metali ciężkich, np. ołowiu, denaturują białka.
+? Reakcja biuretowa dała kolor fioletowy. Co na pewno zawiera próbka?
++ Związki z co najmniej dwoma wiązaniami peptydowymi
+- Wolne aminokwasy w dużym stężeniu
+- Białka o zachowanej strukturze III-rzędowej
+- Białka zawierające aminokwasy z siarką
+! Reakcja dotyczy wiązań peptydowych, więc zachodzi też z białkiem zdenaturowanym.
+? Czy zdenaturowane przez gotowanie białko da dodatni wynik próby biuretowej?
++ Tak, bo wiązania peptydowe są zachowane
+- Tak, bo gotowanie tworzy nowe wiązania peptydowe
+- Nie, bo zniszczona jest struktura przestrzenna
+- Nie, bo gotowanie rozkłada białko do aminokwasów
+! Denaturacja nie narusza struktury I-rzędowej, a właśnie wiązania peptydowe daje się tu wykryć.
+? Rybonukleazę zdenaturowano, a po usunięciu czynnika odzyskała aktywność. Czego to dowodzi?
++ Sekwencja aminokwasów wyznacza przestrzenny kształt białka
+- Denaturacja zmienia sekwencję aminokwasów w białku
+- Każda denaturacja białka jest procesem odwracalnym
+- Aktywność enzymu nie zależy od jego kształtu
+! Informacja o prawidłowym zwinięciu jest w strukturze I-rzędowej. Zadanie o rybonukleazie było na maturze w 2025 roku.
+? Świeży ananas rozpuszcza galaretkę z żelatyny, a ananas z puszki nie. Dlaczego?
++ Podgrzewanie przed puszkowaniem zdenaturowało enzym z owocu
+- Podgrzewanie przed puszkowaniem zwiększyło aktywność enzymu
+- W puszce jest cukier, który utwardza żelatynę w galaretce
+- W świeżym ananasie jest kwas, który denaturuje żelatynę
+! Świeży owoc zawiera proteazę, która hydrolizuje wiązania peptydowe kolagenu. Po obróbce cieplnej jest nieaktywna.
+? Enzym z kiwi (proteinaza) upłynnia galaretkę. Na czym polega jego działanie?
++ Hydrolizuje wiązania peptydowe w łańcuchach kolagenu
+- Rozplata potrójną helisę bez rozrywania łańcuchów
+- Zrywa wiązania wodorowe między wodą a kolagenem
+- Denaturuje kolagen przez silne obniżenie pH galaretki
+! CKE wskazała „rozplatanie kolagenu” jako typowy błąd: proteinaza niszczy strukturę I-rzędową.
+? Do czterech probówek z białkiem dodano: wodę, NaCl, etanol i HCl. Po rozcieńczeniu wodą osad zniknął tylko w jednej. W której?
++ Z NaCl
+- Z etanolem
+- Z HCl
+- Z wodą
+! Wysalanie jest odwracalne. W próbie z wodą osad w ogóle się nie pojawił, to kontrola.
+? Dlaczego gorączka 42°C zagraża życiu?
++ Część białek, w tym enzymów, traci właściwy kształt
+- Białka ulegają hydrolizie do wolnych aminokwasów
+- Enzymy przyspieszają bez ograniczeń i zużywają ATP
+- Woda zawarta w komórkach zaczyna intensywnie parować
+! Denaturacja zaburza metabolizm. Do hydrolizy wiązań peptydowych taka temperatura nie wystarcza.
+? Etanol o stężeniu 70% odkaża skórę. Na jakiej zasadzie?
++ Denaturuje białka i uszkadza błony drobnoustrojów
+- Wysala białka drobnoustrojów w sposób odwracalny
+- Hydrolizuje DNA drobnoustrojów do nukleotydów
+- Odżywia bakterie, które wypierają gatunki chorobotwórcze
+! Etanol niszczy strukturę białek i rozpuszcza lipidy błon.
+? Mięso marynuje się w soku z cytryny. Białka ścinają się, choć go nie podgrzano. Dlaczego?
++ Niskie pH zmienia ładunki reszt i zrywa wiązania stabilizujące białko
+- Niskie pH hydrolizuje od razu wszystkie wiązania peptydowe białka
+- Kwas cytrynowy podnosi temperaturę mięsa powyżej 60°C
+- Cukry z cytryny wiążą wodę i całkowicie usuwają ją z białek
+! Zmiana pH zaburza wiązania jonowe i wodorowe, czyli wywołuje denaturację chemiczną.
+? Uczeń bada, w jakiej temperaturze ścina się białko jaja. Co powinien utrzymać bez zmian?
++ Stężenie białka i czas ogrzewania w każdej probówce
+- Temperaturę łaźni wodnej w każdej z probówek
+- Wygląd białka w każdej probówce po ogrzaniu
+- Tylko rodzaj szkła, z którego zrobiono probówki
+! Temperatura jest zmienną niezależną, a wygląd białka zależną. Pozostałe warunki muszą być jednakowe.
+? Które wiązania nie ulegają zerwaniu podczas denaturacji cieplnej?
++ Peptydowe
+- Wodorowe
+- Jonowe
+- Oddziaływania hydrofobowe
+! Dlatego zdenaturowane białko zachowuje strukturę I-rzędową.
+? Gotowane jajko jest łatwiej strawne niż surowe. Dlaczego?
++ Rozwinięty łańcuch jest łatwiej dostępny dla proteaz
+- Gotowanie rozkłada białko do wolnych aminokwasów
+- Gotowanie aktywuje enzymy trawienne zawarte w jajku
+- Rozwinięty łańcuch jest wchłaniany w całości przez jelito
+! Denaturacja odsłania wiązania peptydowe. Trawienie do aminokwasów przeprowadzają dopiero enzymy.
+# 2.6
+? W dwuniciowym DNA adenina stanowi 30%. Ile jest cytozyny?
++ 20%
+- 30%
+- 40%
+- 70%
+! A = T = 30%, razem 60%. Pozostałe 40% dzieli się równo między G i C.
+? W kwasie nukleinowym wirusa jest 25% A, 33% U, 24% G i 18% C. Co to za cząsteczka?
++ Jednoniciowy RNA
+- Dwuniciowy RNA
+- Jednoniciowy DNA
+- Dwuniciowy DNA
+! Uracyl wskazuje na RNA, a A ≠ U i G ≠ C na brak komplementarnej drugiej nici.
+? Które wiązania pękają, gdy podczas PCR podgrzewa się DNA do 95°C?
++ Wodorowe między zasadami dwóch nici
+- Fosfodiestrowe w obrębie każdej nici
+- N-glikozydowe między cukrem a zasadą
+- Wodorowe między cukrem a fosforanem
+! Nici się rozdzielają, ale każda z nich pozostaje nienaruszona dzięki kowalencyjnym wiązaniom fosfodiestrowym.
+? Fragment X ma 60% par GC, a Y 35%. Oba mają tę samą długość. Który ma wyższą temperaturę rozdzielenia nici i dlaczego?
++ X, bo pary GC łączą trzy wiązania wodorowe
+- X, bo pary GC łączą wiązania kowalencyjne
+- Y, bo pary AT łączą trzy wiązania wodorowe
+- Y, bo pary AT są lżejsze i ciaśniej ułożone
+! Pary AT mają dwa wiązania wodorowe. Zależność tę trzeba było wykazać na maturze w 2024 roku.
+? Podaj nić komplementarną do 5′-GATTAC-3′, zapisaną od końca 5′.
++ 5′-GTAATC-3′
+- 5′-CTAATG-3′
+- 5′-GATTAC-3′
+- 5′-GUAAUC-3′
+! Nić komplementarna to 3′-CTAATG-5′, a po odwróceniu 5′-GTAATC-3′. Nici są antyrównoległe.
+? Po dwóch rundach replikacji DNA z ¹⁵N w pożywce z ¹⁴N, ile cząsteczek zawiera jeszcze ¹⁵N?
++ 2 z 4, każda w jednej nici
+- 1 z 4, w obu niciach
+- 4 z 4, każda w jednej nici
+- 0 z 4, bo stare nici zanikają
+! Replikacja jest semikonserwatywna. Dwie stare nici trafiają do dwóch różnych cząsteczek.
+? Która cecha odróżnia DNA od RNA?
++ Obecność tyminy i deoksyrybozy
+- Obecność uracylu i deoksyrybozy
+- Obecność guaniny i cytozyny
+- Obecność reszt fosforanowych
+! Guanina, cytozyna i reszty fosforanowe występują w obu kwasach.
+? Jaką rolę pełni antykodon tRNA?
++ Łączy się z komplementarnym kodonem mRNA
+- Przyłącza aminokwas na końcu 3′ cząsteczki
+- Łączy się z komplementarnym odcinkiem DNA
+- Tworzy wiązanie peptydowe w rybosomie
+! Aminokwas przyłącza się do ramienia akceptorowego. Obie funkcje tRNA sprawdzano na maturze w 2024 roku.
+? Cząsteczka tRNA ma odcinki dwuniciowe. Jak powstają?
++ Pary zasad tworzą się w obrębie jednej nici
+- Łączą się ze sobą dwie różne nici RNA
+- Nić RNA łączy się z nicią matrycową DNA
+- Nić RNA łączy się z białkiem rybosomu
+! Nić zawija się i jej fragmenty o przeciwnej orientacji parują ze sobą.
+? Dlaczego naprzeciw puryny w DNA jest zawsze pirymidyna?
++ Zapewnia to stałą odległość między nićmi
+- Zapewnia to jednakowy ładunek obu nici
+- Dwie puryny mają taki sam ładunek i się odpychają
+- Dwie pirymidyny tworzyłyby zbyt silne wiązania
+! Puryna jest dwupierścieniowa, a pirymidyna jednopierścieniowa, więc każda para ma podobną szerokość.
+? Białko ma 120 aminokwasów. Ile nukleotydów mRNA koduje te aminokwasy (bez kodonu stop)?
++ 360
+- 120
+- 240
+- 40
+! Jeden aminokwas koduje kodon z trzech nukleotydów: 120 × 3 = 360.
+? Dlaczego ATP zaliczamy do nukleotydów?
++ Zawiera zasadę azotową, pentozę i reszty fosforanowe
+- Zawiera zasadę azotową, heksozę i reszty fosforanowe
+- Jest zbudowany z trzech połączonych nukleotydów
+- Jest fragmentem cząsteczki DNA uwalnianym w jądrze
+! ATP to adenina, ryboza i trzy reszty fosforanowe.
+? Lek uniemożliwia powstawanie wiązań fosfodiestrowych. Który proces zostanie zahamowany bezpośrednio?
++ Replikacja DNA
+- Trawienie białek
+- Synteza glikogenu
+- Synteza tłuszczów
+! Wiązania fosfodiestrowe łączą nukleotydy w nici DNA i RNA.
+? Nić DNA ma sekwencję 3′-TACGGA-5′ i jest matrycą. Jaki powstanie mRNA?
++ 5′-AUGCCU-3′
+- 5′-ATGCCT-3′
+- 5′-UACGGA-3′
+- 3′-AUGCCU-5′
+! mRNA jest komplementarny i antyrównoległy do matrycy, a zamiast tyminy ma uracyl.
+? Odcinek DNA zawiera 12 par nukleotydów, w tym 5 par G–C. Ile wiązań wodorowych łączy nici?
++ 29
+- 24
+- 31
+- 36
+! 5 × 3 + 7 × 2 = 15 + 14 = 29.

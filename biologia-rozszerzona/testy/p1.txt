@@ -1,0 +1,364 @@
+# 1.1
+? Uczeń sprawdza, czy stężenie NaCl wpływa na kiełkowanie rzeżuchy. Przygotował szalki z roztworami 0,5%, 1% i 2%. Czego brakuje w tym doświadczeniu?
++ Szalki z wodą bez NaCl, traktowanej jak pozostałe
+- Szalki z NaCl 2%, umieszczonej w ciemności
+- Szalki z innym gatunkiem rośliny w NaCl 1%
+- Szalki z NaCl 1%, ale z mniejszą liczbą nasion
+! Próba kontrolna może różnić się od badawczych tylko badanym czynnikiem, czyli tu stężeniem NaCl (0%).
+? Które sformułowanie jest poprawnym problemem badawczym?
++ Czy temperatura wpływa na aktywność katalazy z bulwy ziemniaka?
+- Temperatura zwiększa aktywność katalazy z bulwy ziemniaka.
+- Badanie aktywności katalazy w bulwie ziemniaka.
+- Czy w bulwie ziemniaka występuje aktywna katalaza i jak działa?
+! Problem ma formę pytania lub równoważnika zdania i zawiera czynnik, przedmiot oraz obiekt badań. Zdanie oznajmujące to hipoteza.
+? Badano wpływ nawozu azotowego na masę pędów pszenicy. Co jest zmienną zależną?
++ Masa pędów pszenicy
+- Dawka nawozu azotowego
+- Rodzaj gleby w doniczkach
+- Odmiana użytej pszenicy
+! Zmienna zależna to ta, którą się mierzy. Dawkę nawozu ustala badacz (niezależna), a glebę i odmianę utrzymuje się bez zmian.
+? W doświadczeniu enzym działał w 20°C i 40°C, a szybszy był w 40°C. Który wniosek jest uprawniony?
++ W 40°C enzym jest aktywniejszy niż w 20°C
+- Optymalna temperatura działania enzymu to 40°C
+- Im wyższa temperatura, tym enzym jest aktywniejszy
+- W temperaturze powyżej 40°C enzym ulega denaturacji
+! Dwa pomiary nie pozwalają wyznaczyć optimum ani opisać zachowania poza badanym zakresem. CKE wskazuje to jako częsty błąd zdających.
+? Wyniki doświadczenia nie potwierdziły hipotezy. Co powinien zrobić badacz?
++ Odrzucić hipotezę i sformułować wniosek zgodny z wynikami
+- Usunąć wyniki sprzeczne z hipotezą i powtórzyć obliczenia
+- Zmienić problem badawczy tak, by pasował do hipotezy
+- Uznać doświadczenie za nieudane i nie formułować wniosku
+! Hipoteza może okazać się fałszywa, a taki wynik też jest wartościowy. Nie wolno dopasowywać danych.
+? Po co w każdej szalce umieszcza się 50 nasion, a nie jedno?
++ Aby ograniczyć wpływ zmienności osobniczej na wynik
+- Aby każda szalka była próbą kontrolną dla pozostałych
+- Aby zwiększyć siłę działania badanego czynnika
+- Aby wyeliminować konieczność stosowania kontroli
+! Pojedyncze nasiono może nie wykiełkować z przypadkowych przyczyn. Duża próba zmniejsza znaczenie takich przypadków.
+? Wykrywasz skrobię w soku z owocu płynem Lugola. Która próba jest kontrolą pozytywną?
++ Kleik skrobiowy z płynem Lugola
+- Woda destylowana z płynem Lugola
+- Sok z owocu bez płynu Lugola
+- Kleik skrobiowy z wodą destylowaną
+! Kontrola pozytywna na pewno daje spodziewany efekt, więc potwierdza, że odczynnik działa.
+? Która sytuacja jest obserwacją, a nie doświadczeniem?
++ Liczenie gatunków ptaków w parku o różnych porach roku
+- Podlewanie fasoli wodą o różnej zawartości magnezu
+- Porównanie wzrostu bakterii z antybiotykiem i bez niego
+- Mierzenie tętna przed podaniem kofeiny i po jej podaniu
+! W obserwacji badacz nie zmienia żadnego czynnika. W pozostałych przykładach celowo go zmienia.
+? Dwie grupy roślin rosły: pierwsza w świetle i w 25°C, druga w ciemności i w 15°C. Pierwsza urosła wyższa. Dlaczego nie można stwierdzić, że zadziałało światło?
++ Grupy różniły się dwoma czynnikami jednocześnie
+- Nie zmierzono natężenia światła w obu grupach
+- Rośliny w ciemności nie przeprowadzają oddychania
+- Wzrost roślin nie jest zmienną, którą da się zmierzyć
+! Próby muszą różnić się tylko jednym czynnikiem, inaczej nie wiadomo, który wywołał efekt.
+? Która hipoteza odpowiada problemowi „Wpływ pH na aktywność pepsyny”?
++ Pepsyna jest najaktywniejsza w środowisku kwaśnym
+- Czy pepsyna jest najaktywniejsza w środowisku kwaśnym?
+- Pepsyna rozkłada białka do krótszych peptydów
+- Aktywność pepsyny zależy od temperatury i stężenia białka
+! Hipoteza jest zdaniem oznajmującym i musi dotyczyć tego samego czynnika (pH) i przedmiotu (aktywność pepsyny).
+? Badano, czy ekstrakt z czosnku hamuje wzrost bakterii. Ekstrakt przygotowano w etanolu. Jaka powinna być próba kontrolna?
++ Bakterie z dodatkiem samego etanolu
+- Bakterie z dodatkiem wody destylowanej
+- Bakterie z ekstraktem w większym stężeniu
+- Podłoże z ekstraktem, ale bez bakterii
+! Etanol sam może hamować wzrost bakterii. Kontrola z rozpuszczalnikiem pozwala wykluczyć, że to on zadziałał.
+? Co jest zmienną kontrolowaną w badaniu wpływu światła na liczbę pęcherzyków O₂ wydzielanych przez moczarkę?
++ Temperatura wody w naczyniu z rośliną
+- Odległość lampy od naczynia z rośliną
+- Liczba pęcherzyków wydzielonych w minutę
+- Natężenie światła docierającego do rośliny
+! Temperaturę trzeba utrzymać na stałym poziomie. Odległość lampy wyznacza natężenie światła, czyli zmienną niezależną.
+? Drożdże w cukrze wydzielały CO₂. W drugiej kolbie były drożdże wcześniej zagotowane i ostudzone. Czemu służyła druga kolba?
++ Wykazaniu, że gaz jest skutkiem aktywności żywych komórek
+- Sprawdzeniu, czy drożdże lepiej fermentują po podgrzaniu
+- Wykazaniu, że do fermentacji potrzebny jest dostęp tlenu
+- Określeniu optymalnej temperatury fermentacji drożdży
+! Zagotowane drożdże mają zdenaturowane enzymy. Brak gazu w tej kolbie dowodzi, że powstaje on w procesie życiowym.
+? Który wniosek z badania rzeżuchy jest poprawnie sformułowany?
++ Roztwór NaCl o stężeniu 2% hamuje kiełkowanie rzeżuchy
+- W szalce z 2% NaCl wykiełkowały 3 nasiona z 50
+- NaCl szkodzi kiełkowaniu nasion wszystkich roślin
+- Nasiona nie lubią soli, dlatego nie chciały kiełkować
+! Wniosek uogólnia wynik, ale nie wykracza poza badany obiekt. Sama liczba nasion to wynik, a nie wniosek.
+? Naukowcy badali, czy jasne ćmy są częściej zjadane na ciemnej korze. Która procedura najlepiej weryfikuje tę hipotezę?
++ Wyłożenie równej liczby jasnych i ciemnych ciem na ciemnej korze i porównanie ubytku
+- Wyłożenie jasnych ciem na ciemnej korze i ciemnych ciem na korze jasnej
+- Policzenie jasnych i ciemnych ciem żyjących w lesie o ciemnej korze drzew
+- Wyłożenie samych jasnych ciem na ciemnej korze i policzenie, ile z nich zjadły ptaki
+! Trzeba zmieniać tylko barwę ćmy, a liczebność i tło zachować jednakowe. Bez ciem ciemnych nie ma punktu odniesienia.
+# 1.2
+? Obraz komórki ma 8 mm przy powiększeniu 400×. Jaka jest rzeczywista długość komórki?
++ 20 µm
+- 2 µm
+- 50 µm
+- 200 µm
+! 8 mm : 400 = 0,02 mm = 20 µm. Pamiętaj, że 1 mm = 1000 µm.
+? Na mikrofotografii podziałka oznaczająca 10 µm ma długość 2 cm, a komórka 7 cm. Jaka jest rzeczywista długość komórki?
++ 35 µm
+- 14 µm
+- 70 µm
+- 3,5 µm
+! 7 cm : 2 cm = 3,5 podziałki, a 3,5 × 10 µm = 35 µm.
+? Na podstawie podziałki 5 µm o długości 25 mm oblicz powiększenie zdjęcia.
++ 5000×
+- 500×
+- 125×
+- 50 000×
+! 25 mm = 25 000 µm, a 25 000 : 5 = 5000.
+? Chcesz obejrzeć przestrzenny kształt ziaren pyłku i rzeźbę ich powierzchni. Który mikroskop wybierzesz?
++ Skaningowy mikroskop elektronowy (SEM)
+- Transmisyjny mikroskop elektronowy (TEM)
+- Mikroskop optyczny z olejkiem imersyjnym
+- Mikroskop optyczny z barwieniem jodyną
+! SEM daje trójwymiarowy obraz powierzchni. TEM pokazuje przekroje przez wnętrze komórki.
+? Na zdjęciu widać dwie błony mitochondrium i grzebienie. Jakim mikroskopem je wykonano?
++ Transmisyjnym elektronowym
+- Skaningowym elektronowym
+- Optycznym o powiększeniu 400×
+- Optycznym o powiększeniu 1000×
+! Błony mają grubość kilku nanometrów, poniżej zdolności rozdzielczej mikroskopu optycznego. Wnętrze organellum pokazuje TEM.
+? Uczeń chce obserwować ruch cytoplazmy w komórkach moczarki. Dlaczego musi użyć mikroskopu optycznego?
++ Tylko w nim można oglądać żywe komórki
+- Tylko on wystarczająco powiększa chloroplasty
+- Tylko on nie wymaga przygotowania preparatu
+- Tylko on daje obraz o dużej rozdzielczości
+! W mikroskopie elektronowym preparat jest utrwalony i umieszczony w próżni, więc komórki są martwe.
+? Dlaczego mikroskop elektronowy ma większą zdolność rozdzielczą niż optyczny?
++ Wiązka elektronów ma mniejszą długość fali niż światło
+- Wiązka elektronów silniej oświetla cały preparat
+- Soczewki szklane są w nim ustawione bliżej preparatu
+- Preparat jest w nim zawsze barwiony kilkoma barwnikami
+! Im mniejsza długość fali, tym bliżej siebie leżące punkty można rozróżnić.
+? Przygotowujesz preparat świeży ze skórki cebuli, żeby zobaczyć jądra komórkowe. Co warto zrobić?
++ Zabarwić preparat, np. płynem Lugola
+- Dodać kroplę stężonego roztworu soli
+- Położyć grubszy fragment łuski cebuli
+- Zacząć od obiektywu o największym powiększeniu
+! Jądra są prawie przezroczyste, a barwnik zwiększa kontrast. Roztwór soli wywołałby plazmolizę.
+? Po zmianie obiektywu z 10× na 40× obraz pociemniał i widać mniej komórek. Dlaczego?
++ Zmniejszyło się pole widzenia i dociera mniej światła
+- Zmniejszyła się zdolność rozdzielcza i ostrość obrazu
+- Preparat wysechł, więc część komórek się obkurczyła
+- Większe powiększenie okularu przesłoniło część pola
+! Silniejszy obiektyw obejmuje mniejszy fragment preparatu, więc trzeba zwiększyć ilość światła.
+? Okular ma 10×, a obiektyw 40×. Pole widzenia ma średnicę 0,4 mm i mieści w jednym rzędzie 8 komórek. Jaka jest przybliżona długość komórki?
++ 50 µm
+- 20 µm
+- 80 µm
+- 125 µm
+! 0,4 mm = 400 µm, a 400 : 8 = 50 µm. Powiększenie nie jest tu potrzebne do obliczeń.
+? Której struktury nie da się zobaczyć w mikroskopie optycznym?
++ Rybosomu
+- Chloroplastu
+- Jądra komórkowego
+- Wakuoli komórki roślinnej
+! Rybosom ma ok. 20–30 nm, a granica rozdzielczości mikroskopu optycznego to ok. 200 nm.
+? Uczeń ogląda chloroplasty. Z której rośliny i dlaczego najłatwiej zrobić preparat bez krojenia?
++ Z listka mchu, bo ma zwykle jedną warstwę komórek
+- Z bulwy ziemniaka, bo ma duże komórki miękiszu
+- Z korzenia cebuli, bo intensywnie dzielą się w nim komórki
+- Ze skórki łuski cebuli, bo tworzy cienką błonkę
+! Światło musi przejść przez cienki preparat. Bulwa, korzeń i łuska cebuli nie zawierają typowo chloroplastów.
+? Na preparacie z miąższu pomidora widać w komórkach pomarańczowoczerwone struktury. Co to jest?
++ Chromoplasty z karotenoidami
+- Chloroplasty z chlorofilem
+- Amyloplasty ze skrobią
+- Wakuole z antocyjanami
+! Barwa miąższu pomidora pochodzi od likopenu, czyli karotenoidu w chromoplastach.
+? Dwie osoby zmierzyły tę samą komórkę na zdjęciu: 30 mm przy powiększeniu 600×. Która odpowiedź jest poprawna?
++ 0,05 mm, czyli 50 µm
+- 0,05 mm, czyli 500 µm
+- 0,5 mm, czyli 50 µm
+- 0,02 mm, czyli 20 µm
+! 30 : 600 = 0,05 mm, a 0,05 × 1000 = 50 µm.
+? Które stwierdzenie o obrazie w typowym szkolnym mikroskopie optycznym jest prawdziwe?
++ Jest odwrócony, więc przesuwa się przeciwnie do preparatu
+- Jest prosty, więc przesuwa się zgodnie z ruchem preparatu
+- Jest trójwymiarowy, bo światło odbija się od powierzchni
+- Jest czarno-biały, bo barwy powstają dopiero po obróbce
+! Obraz jest odwrócony, dlatego preparat przesuwa się w stronę przeciwną, niż podpowiada intuicja.
+# 1.3
+? Średnia wysokość roślin w grupie A wynosi 20 cm ± 1 cm, a w grupie B 20 cm ± 6 cm (odchylenie standardowe). Co z tego wynika?
++ Rośliny w grupie B są bardziej zróżnicowane pod względem wysokości
+- Rośliny w grupie B są przeciętnie wyższe niż rośliny w grupie A
+- W grupie B zmierzono sześć razy więcej roślin niż w grupie A
+- Pomiary w grupie B wykonano mniej dokładną linijką niż w A
+! Odchylenie standardowe mówi o rozrzucie wartości wokół średniej, a średnie są tu równe.
+? Masy pięciu myszy to: 20, 21, 19, 22 i 58 g. Który parametr najlepiej opisuje typową mysz?
++ Mediana, bo nie zależy od wartości skrajnej
+- Średnia, bo uwzględnia wszystkie pomiary
+- Zakres zmienności, bo pokazuje obie granice
+- Maksimum, bo wskazuje największą możliwą masę
+! Mediana wynosi 21 g, a średnia aż 28 g, bo zawyża ją jeden nietypowy osobnik.
+? Podaj medianę zbioru: 12, 3, 7, 9, 5, 8.
++ 7,5
+- 7
+- 8
+- 7,33
+! Po uporządkowaniu 3, 5, 7, 8, 9, 12 mediana to (7 + 8) : 2 = 7,5. Wartość 7,33 to średnia.
+? Mierzono liczbę pęcherzyków O₂ przy różnym natężeniu światła. Jak narysować wykres?
++ Natężenie światła na osi X, liczba pęcherzyków na osi Y
+- Liczba pęcherzyków na osi X, natężenie światła na osi Y
+- Numer pomiaru na osi X, natężenie światła na osi Y
+- Czas pomiaru na osi X, natężenie światła na osi Y
+! Na osi X zaznacza się zmienną niezależną, a na osi Y zależną.
+? Który wykres wybrać, by porównać liczbę gatunków mchów w czterech typach lasu?
++ Kolumnowy, bo typy lasu to odrębne kategorie
+- Liniowy, bo liczba gatunków jest wartością liczbową
+- Liniowy, bo punkty pokażą trend między lasami
+- Kołowy, bo każdy las stanowi część jednej całości
+! Między typami lasu nie ma wartości pośrednich, więc łączenie punktów linią nie ma sensu.
+? Oś Y wykresu zaczyna się od 95%, a słupki pokazują 96% i 98%. Dlaczego taki wykres może wprowadzać w błąd?
++ Różnica wydaje się dużo większa, niż jest naprawdę
+- Różnica wydaje się mniejsza, niż jest naprawdę
+- Wartości na osi Y nie odpowiadają danym z tabeli
+- Wykres kolumnowy nie może przedstawiać procentów
+! Słupki mają wysokość 1 i 3 jednostek, więc drugi wygląda na trzy razy większy, choć różnica to 2 punkty procentowe.
+? W próbie kontrolnej wykiełkowało 40 z 50 nasion, a w badawczej 12 z 20. Jak poprawnie porównać wyniki?
++ 80% w kontrolnej i 60% w badawczej
+- 40 nasion w kontrolnej i 12 w badawczej
+- 28 nasion różnicy na korzyść kontrolnej
+- 60% w kontrolnej i 40% w badawczej
+! Próby miały różną liczebność, dlatego porównuje się udział procentowy, a nie liczby nasion.
+? Populacja bakterii wzrosła z 200 do 500 komórek. O ile procent wzrosła?
++ O 150%
+- O 250%
+- O 60%
+- O 300%
+! Przyrost 300 : 200 = 1,5, czyli 150%. Końcowa liczba stanowi 250% początkowej, to częsta pułapka.
+? Na wykresie aktywność enzymu rośnie do 37°C, a potem maleje. Który opis jest poprawny?
++ Do 37°C aktywność rośnie wraz z temperaturą, a powyżej 37°C maleje
+- Wraz ze wzrostem temperatury aktywność enzymu stale rośnie
+- Aktywność enzymu jest wprost proporcjonalna do temperatury
+- Powyżej 37°C aktywność enzymu nie zależy od temperatury
+! Opis zależności musi obejmować cały zakres danych, łącznie z miejscem zmiany kierunku.
+? Uczeń zmierzył trzykrotnie: 4,1; 4,3; 9,8. Co jest najrozsądniejsze?
++ Powtórzyć pomiar i sprawdzić, skąd wzięła się wartość 9,8
+- Usunąć wartość 9,8 bez wyjaśnienia i policzyć średnią
+- Zamienić wartość 9,8 na 4,2, bo jest średnią pozostałych
+- Policzyć średnią i uznać, że badana cecha wynosi 6,1
+! Wartość odstająca może być błędem lub ważną obserwacją. Danych nie wolno zmieniać ani usuwać bez uzasadnienia.
+? Które dane najlepiej pokazuje wykres kołowy?
++ Udział procentowy pierwiastków w masie ciała człowieka
+- Zmiany masy ciała człowieka od urodzenia do 18. roku życia
+- Średnie tętno człowieka przed wysiłkiem i po wysiłku
+- Zależność tętna człowieka od temperatury otoczenia
+! Wykres kołowy przedstawia części jednej całości, które razem dają 100%.
+? Słupki błędów (odchylenia) dwóch średnich w dużym stopniu się pokrywają. Jaki wniosek jest ostrożny i poprawny?
++ Wyniki nie dają mocnej podstawy do stwierdzenia różnicy
+- Obie średnie na pewno są dokładnie takie same
+- Doświadczenie jest błędne i nie wolno go opisywać
+- Badany czynnik na pewno wpływa na mierzoną cechę
+! Duży rozrzut względem różnicy średnich oznacza, że różnica może być przypadkowa. Nie dowodzi to jednak równości.
+? W ciągu 5 minut moczarka wydzieliła 60 pęcherzyków O₂, a przy silniejszym świetle 90 w ciągu 6 minut. Ile razy wzrosła intensywność?
++ 1,25 raza
+- 1,5 raza
+- 1,2 raza
+- 1,8 raza
+! 60 : 5 = 12 na minutę, 90 : 6 = 15 na minutę, a 15 : 12 = 1,25. Najpierw trzeba ujednolicić czas.
+? Do czego służy średnia ważona, a nie zwykła arytmetyczna?
++ Do łączenia wyników z grup o różnej liczebności
+- Do usuwania wartości skrajnych z zestawu danych
+- Do wyznaczania wartości występującej najczęściej
+- Do obliczania rozrzutu wyników wokół średniej
+! Wagą jest np. liczebność grupy, dzięki czemu duża grupa ma większy wpływ na wynik.
+? Czego nie można odczytać z tabeli, w której podano tylko średnie z dwóch grup?
++ Jak bardzo osobniki w grupie różniły się od siebie
+- Która z grup miała większą średnią wartość cechy
+- O ile różniły się od siebie średnie obu grup
+- Ile razy jedna średnia była większa od drugiej
+! Do oceny zróżnicowania potrzebna jest miara rozrzutu, np. odchylenie standardowe.
+# 1.4
+? Które zdanie jest faktem, a nie opinią?
++ Insulina obniża stężenie glukozy we krwi
+- Insulina to najważniejszy hormon człowieka
+- Leczenie insuliną jest zbyt uciążliwe dla dzieci
+- Odkrycie insuliny było piękniejsze niż odkrycie DNA
+! Fakt można sprawdzić pomiarem. Słowa „najważniejszy”, „zbyt” i „piękniejsze” są wartościujące.
+? Latem rośnie sprzedaż lodów i liczba utonięć. Jaka interpretacja jest poprawna?
++ Oba zjawiska zależą od trzeciego czynnika, np. temperatury
+- Jedzenie lodów zwiększa ryzyko utonięcia w czasie kąpieli
+- Utonięcia są przyczyną większej sprzedaży lodów latem
+- Zjawiska na pewno nie mają ze sobą żadnego związku
+! Współwystępowanie nie oznacza przyczyny. Upał sprzyja i kąpielom, i kupowaniu lodów.
+? W badaniu leku ani pacjenci, ani lekarze nie wiedzą, kto dostaje placebo. Co się dzięki temu ogranicza?
++ Wpływ oczekiwań pacjentów i badaczy na wyniki
+- Zmienność genetyczną pacjentów w obu grupach
+- Działania niepożądane badanego leku u pacjentów
+- Potrzebę porównywania dwóch grup pacjentów
+! Podwójnie ślepa próba usuwa wpływ nastawienia na samopoczucie pacjenta i ocenę lekarza.
+? Reklama: „8 na 10 badanych poczuło poprawę po suplemencie”. Czego najbardziej brakuje, by ocenić skuteczność?
++ Wyniku grupy, która otrzymywała placebo
+- Nazwiska osoby, która wymyśliła suplement
+- Informacji o cenie suplementu w aptekach
+- Opinii osób, które poczuły dużą poprawę
+! Bez grupy kontrolnej nie wiadomo, ile osób poczułoby poprawę bez działania składnika.
+? Które źródło jest najbardziej wiarygodne przy ocenie skuteczności szczepionki?
++ Przegląd wielu badań w recenzowanym czasopiśmie
+- Wywiad z lekarzem w popularnym programie telewizyjnym
+- Strona producenta z opiniami zadowolonych klientów
+- Pojedynczy opis przypadku powikłań u jednego dziecka
+! Przegląd wielu badań ogranicza wpływ przypadku i błędów pojedynczego badania.
+? „Mój dziadek palił i dożył 95 lat, więc palenie nie szkodzi”. Jaki to błąd?
++ Wnioskowanie z pojedynczego przypadku
+- Pomylenie przyczyny ze skutkiem zjawiska
+- Zastosowanie zbyt licznej grupy badanej
+- Brak recenzji naukowej w źródle danych
+! To dowód anegdotyczny. O ryzyku można wnioskować tylko z porównania dużych grup.
+? Badanie finansowane przez producenta soku wykazało, że sok poprawia pamięć. Jak do tego podejść?
++ Sprawdzić metodykę i to, czy wyniki potwierdzili inni badacze
+- Odrzucić wyniki, bo badania firm są zawsze fałszywe
+- Przyjąć wyniki, bo producent najlepiej zna swój sok
+- Przyjąć wyniki, jeśli popiera je wielu użytkowników
+! Konflikt interesów wymaga ostrożności, ale nie przesądza o fałszu. Decydują metodyka i powtarzalność.
+? Badanie wykazało, że osoby pijące kawę rzadziej chorują na chorobę X. Co pozwoliłoby wykazać, że to kawa jest przyczyną?
++ Doświadczenie z losowym podziałem na grupy z kawą i bez kawy
+- Zapytanie jeszcze większej liczby osób o to, ile piją kawy
+- Obliczenie średniej liczby filiżanek wypijanych przez chorych
+- Sprawdzenie, czy w innym kraju też pije się dużo kawy
+! Losowy podział wyrównuje inne różnice między ludźmi, np. wiek i styl życia. Samo zwiększenie ankiety tego nie zrobi.
+? Dlaczego publikacja w czasopiśmie recenzowanym jest wiarygodniejsza niż wpis na blogu?
++ Metodykę i wnioski ocenili wcześniej niezależni specjaliści
+- Recenzenci powtarzają każde doświadczenie przed publikacją
+- Czasopisma publikują tylko wyniki, które są ostateczne
+- Autorzy artykułów naukowych nie popełniają błędów
+! Recenzja to ocena pracy przez ekspertów. Nie gwarantuje prawdziwości, ale zmniejsza ryzyko błędów.
+? W badaniu wzięło udział 6 osób. Co jest jego główną słabością?
++ Wynik może być skutkiem przypadku
+- Wynik na pewno jest nieprawdziwy
+- Nie można obliczyć średniej z sześciu osób
+- W takiej grupie nie da się zastosować placebo
+! Mała próba nie pozwala odróżnić działania czynnika od zmienności osobniczej.
+? Które zdanie jest opinią, mimo że zawiera liczbę?
++ Aż 30% chorych to o wiele za dużo
+- W badanej grupie zachorowało 30% osób
+- Liczba chorych wzrosła z 20% do 30%
+- Średni wiek badanych osób to 30 lat
+! Liczba jest faktem, ale „aż” i „o wiele za dużo” to ocena autora.
+? Nagłówek: „Naukowcy: czekolada odchudza!”. W artykule opisano badanie na myszach. Co jest nadużyciem?
++ Przeniesienie wyniku z myszy wprost na ludzi
+- Prowadzenie badań żywieniowych na myszach
+- Podanie w artykule informacji o obiekcie badań
+- Opisanie wyników badań w języku popularnym
+! Wynik dotyczy badanego obiektu. Uogólnienie na człowieka wymaga dodatkowych badań.
+? Dwa artykuły podają sprzeczne wyniki o wpływie witaminy C na przeziębienie. Co zrobić najpierw?
++ Porównać liczebność grup, kontrole i metodykę obu badań
+- Uznać za prawdziwy artykuł, który opublikowano wcześniej
+- Uznać za prawdziwy artykuł zgodny z tym, co już wiemy
+- Obliczyć średnią z wyników podanych w obu artykułach
+! O wartości wyniku decyduje jakość badania. Wybór zgodny z oczekiwaniami to błąd szukania potwierdzenia.
+? Która informacja odróżnia wiedzę naukową od potocznej?
++ Została uzyskana w sposób, który można powtórzyć i sprawdzić
+- Jest znana i powtarzana przez wiele pokoleń ludzi
+- Jest zgodna z codziennym doświadczeniem większości osób
+- Została podana przez osobę, która ma duży autorytet
+! Kluczowe są sprawdzalność i powtarzalność, a nie popularność czy autorytet.
+? W grupie z lekiem poprawę odczuło 45% osób, a w grupie z placebo 43%. Co z tego wynika?
++ Badanie nie dostarcza przekonującego dowodu na działanie leku
+- Lek działa u 45% osób, a u pozostałych jest nieskuteczny
+- Placebo zawierało substancję o podobnym działaniu do leku
+- Lek działa u 2% osób, a u 98% wywołuje pogorszenie
+! O działaniu leku świadczy różnica względem placebo, a tu jest ona niewielka i może być przypadkowa.

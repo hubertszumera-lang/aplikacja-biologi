@@ -1,0 +1,819 @@
+# 4.1
+? Synteza białek jest procesem anabolicznym. Co to oznacza?
++ Powstaje związek złożony, a proces wymaga energii
+- Powstaje związek złożony, a proces uwalnia energię
+- Rozkładany jest związek złożony i uwalnia się energia
+- Rozkładany jest związek złożony kosztem energii
+! Energii dostarczają nośniki, np. ATP, wytwarzany w procesach katabolicznych.
+? Jak powiązane są katabolizm i anabolizm?
++ Energia z katabolizmu, zawarta w ATP, napędza anabolizm
+- Energia z anabolizmu, zawarta w ATP, napędza katabolizm
+- Zachodzą na przemian, nigdy w tym samym czasie
+- Zachodzą w różnych organizmach i są niezależne
+! ATP łączy oba kierunki przemian. Zachodzą one równocześnie w każdej komórce.
+? Podczas pracy mięsień zużywa dużo ATP, a jego stężenie prawie nie spada. Dlaczego?
++ ATP jest stale odtwarzany z ADP i fosforanu
+- ATP jest dostarczany do mięśnia z krwią z wątroby
+- ATP jest zgromadzony w mięśniu w wielkim zapasie
+- ATP po hydrolizie samorzutnie wraca do swojej postaci
+! ATP krąży w cyklu ATP–ADP. Odtwarzanie wymaga energii, a zapas wystarcza na kilka sekund.
+? Które przemiany są reakcjami redukcji?
++ NAD⁺ → NADH + H⁺ oraz NADP⁺ → NADPH + H⁺
+- NADH + H⁺ → NAD⁺ oraz FADH₂ → FAD
+- ATP → ADP + Pi oraz ADP + Pi → ATP
+- NADH + H⁺ → NAD⁺ oraz NADP⁺ → NADPH + H⁺
+! Redukcja to przyjęcie elektronów. Przemiany ATP i ADP nie są reakcjami redoks.
+? Czym różnią się role NADPH i NADH?
++ NADPH dostarcza elektronów w cyklu Calvina, a NADH łańcuchowi oddechowemu
+- NADPH dostarcza elektronów łańcuchowi oddechowemu, a NADH w cyklu Calvina
+- NADPH jest utleniaczem w fotosyntezie, a NADH utleniaczem w oddychaniu
+- NADPH powstaje w glikolizie, a NADH w fazie zależnej od światła
+! Obie zredukowane formy oddają elektrony, czyli są reduktorami.
+? W mitochondrium uszkodzono błonę wewnętrzną tak, że swobodnie przepuszcza H⁺. Co się stanie?
++ Zaniknie gradient protonowy i synteza ATP ustanie
+- Wzrośnie gradient protonowy i synteza ATP przyspieszy
+- Zaniknie gradient tlenu i zatrzyma się glikoliza
+- Synteza ATP się nie zmieni, bo zależy tylko od ADP
+! Syntaza ATP potrzebuje różnicy stężeń H⁺. Energia rozproszy się jako ciepło.
+? Tylakoidy umieszczono w buforze o pH 4, a potem w ciemności przeniesiono do pH 8 z ADP i Pi. Powstał ATP. Czego to dowodzi?
++ Do syntezy ATP wystarcza gradient protonowy
+- Do syntezy ATP konieczne jest pochłonięcie światła
+- W ciemności chlorofil oddaje zgromadzone elektrony
+- ATP powstaje w tylakoidach bez udziału enzymu
+! Światło jest potrzebne do wytworzenia gradientu, a nie bezpośrednio do działania syntazy. Podobne zadanie jest w zbiorze CKE.
+? W którym procesie zachodzi fosforylacja substratowa?
++ W glikolizie i cyklu Krebsa
+- W glikolizie i łańcuchu oddechowym
+- W fazie zależnej od światła
+- Wyłącznie w cyklu Calvina
+! Fosforan przenoszony jest z substratu na ADP. W łańcuchu oddechowym i tylakoidach działa chemiosmoza.
+? Która para procesów składa się z procesu anabolicznego i katabolicznego (w tej kolejności)?
++ Glukoneogeneza i glikoliza
+- Glikoliza i glikogenoliza
+- Glikogenoliza i synteza białka
+- Fotosynteza i synteza skrobi
+! Glukoneogeneza tworzy glukozę, a glikoliza ją rozkłada.
+? Dlaczego organizmy nie magazynują energii długotrwale w ATP?
++ ATP jest nietrwały i ma małą zawartość energii na gram
+- ATP jest zbyt trwały i trudno go zhydrolizować
+- ATP jest hydrofobowy i niszczy błony komórkowe
+- ATP może powstawać tylko w obecności światła
+! Rolę magazynów pełnią tłuszcze i polisacharydy. ATP służy do bieżącego przenoszenia energii.
+? Cykl metaboliczny różni się od szlaku liniowego tym, że:
++ odtwarza się w nim związek wyjściowy
+- zachodzi w nim tylko jedna reakcja
+- nie uczestniczą w nim żadne enzymy
+- zawsze prowadzi do wytworzenia glukozy
+! W cyklu Krebsa odtwarza się szczawiooctan, a w cyklu Calvina RuBP.
+? Który proces zużywa ATP bezpośrednio?
++ Działanie pompy sodowo-potasowej
+- Dyfuzja CO₂ z krwi do pęcherzyków płucnych
+- Osmotyczne wchłanianie wody w jelicie
+- Hydroliza skrobi przez amylazę w ślinie
+! Trawienie, dyfuzja i osmoza nie wymagają ATP.
+? Wydajność oddychania tlenowego wynosi ok. 40%. Co dzieje się z resztą energii glukozy?
++ Rozprasza się w postaci ciepła
+- Zostaje zmagazynowana w tlenie
+- Zostaje w cząsteczkach CO₂ i wody
+- Zostaje zużyta na syntezę NAD⁺
+! U zwierząt stałocieplnych to ciepło pomaga utrzymać temperaturę ciała.
+? Które stwierdzenie o ATP jest prawdziwe?
++ Hydroliza ATP do ADP uwalnia energię
+- Synteza ATP z ADP uwalnia energię
+- ATP zawiera deoksyrybozę i tyminę
+- ATP powstaje tylko w mitochondriach
+! ATP zawiera rybozę i adeninę, a powstaje też w cytozolu i chloroplastach.
+? Reduktor w reakcji utleniania i redukcji:
++ oddaje elektrony i sam się utlenia
+- oddaje elektrony i sam się redukuje
+- przyjmuje elektrony i sam się utlenia
+- przyjmuje elektrony i sam się redukuje
+! Przyjmowanie elektronów i redukcja to cechy utleniacza, np. tlenu w łańcuchu oddechowym.
+# 4.2
+? W jaki sposób enzym przyspiesza reakcję?
++ Obniża jej energię aktywacji
+- Dostarcza substratom energii cieplnej
+- Zwiększa energię uwalnianą w reakcji
+- Przesuwa stan równowagi w stronę produktów
+! Enzym nie zmienia bilansu energetycznego ani stanu równowagi. Szybciej się tylko do niego dochodzi.
+? Dlaczego laktaza nie rozkłada sacharozy?
++ Kształt sacharozy nie pasuje do centrum aktywnego laktazy
+- Sacharoza ma zbyt dużą energię aktywacji dla każdego enzymu
+- Sacharoza nie zawiera wiązań, które można zhydrolizować
+- Laktaza działa wyłącznie wewnątrz mitochondriów
+! To swoistość substratowa, która wynika z budowy centrum aktywnego.
+? Enzym stracił aktywność po usunięciu jonów Mg²⁺, a odzyskał ją po ich dodaniu. Czym są jony Mg²⁺?
++ Kofaktorem
+- Substratem
+- Inhibitorem
+- Apoenzymem
+! Apoenzym to część białkowa. Dopiero z kofaktorem tworzy aktywny holoenzym.
+? Dlaczego długotrwały niedobór witamin z grupy B zaburza metabolizm wielu narządów?
++ Powstają z nich koenzymy potrzebne wielu enzymom
+- Są głównym źródłem energii dla większości komórek
+- Są budulcem centrów aktywnych wszystkich enzymów
+- Hydrolizują ATP w czasie syntezy białek
+! Przykład: z witaminy B₃ powstaje NAD⁺, a z B₂ FAD. Witaminy nie są źródłem energii.
+? Model indukcyjnego dopasowania zakłada, że:
++ centrum aktywne zmienia kształt po związaniu substratu
+- centrum aktywne ma sztywny i niezmienny kształt
+- substrat wiąże się z enzymem poza centrum aktywnym
+- enzym zmienia się trwale i zużywa w każdej reakcji
+! Sztywny kształt zakłada starszy model zamka i klucza.
+? Do reakcji dodano dwa razy więcej enzymu przy nadmiarze substratu. Co się zmieni?
++ Reakcja będzie szybsza, a ilość produktu końcowego taka sama
+- Reakcja będzie szybsza, a produktu końcowego powstanie więcej
+- Szybkość się nie zmieni, a produktu końcowego powstanie więcej
+- Reakcja będzie wolniejsza, bo cząsteczki enzymu konkurują
+! Ilość produktu zależy od ilości substratu. Enzym się nie zużywa i nie jest substratem.
+? Mutacja zmieniła jeden aminokwas w centrum aktywnym. Dlaczego aktywność enzymu gwałtownie spadła?
++ Substrat słabiej wiąże się ze zmienionym centrum
+- Enzym nie może już przyłączać się do rybosomu
+- Wzrosła energia uwalniana w tej reakcji
+- Skrócił się łańcuch polipeptydowy enzymu
+! Łańcuchy boczne aminokwasów centrum aktywnego decydują o wiązaniu i przemianie substratu.
+? Zamiast argininy w białko enzymu wbudowała się kanawanina o mniejszej zasadowości. Jaki jest mechanizm utraty aktywności?
++ Zmieniły się oddziaływania i kształt białka, w tym centrum aktywnego
+- Zerwały się wiązania peptydowe i enzym rozpadł się na aminokwasy
+- Kanawanina zajęła miejsce substratu i zahamowała enzym odwracalnie
+- Zmienił się kod genetyczny i komórka przestała tworzyć enzym
+! Zmiana struktury I-rzędowej wpływa na III-rzędową. Zadanie o kanawaninie było na maturze w 2021 roku.
+? Grzyb wydziela enzymy trawienne na zewnątrz strzępek. Jaka jest z tego korzyść?
++ Duże cząsteczki zostają rozłożone do małych, które można wchłonąć
+- Małe cząsteczki łączą się w duże, które łatwiej się wchłaniają
+- Enzymy ogrzewają podłoże, dzięki czemu strzępki szybciej rosną
+- Enzymy dostarczają strzępkom ATP potrzebnego do wchłaniania
+! Polimery, np. skrobia i celuloza, nie przechodzą przez błonę komórkową.
+? Ureaza rozkłada mocznik na amoniak i CO₂ z udziałem wody. Jaki to typ enzymu?
++ Hydrolaza
+- Ligaza
+- Transferaza
+- Oksydoreduktaza
+! Hydrolazy rozrywają wiązania z udziałem wody. Do tej klasy należą też enzymy trawienne.
+? Który enzym trzustkowy i jego substrat są poprawnie zestawione?
++ Lipaza trzustkowa: tłuszcze
+- Trypsyna: skrobia
+- Amylaza trzustkowa: białka
+- Lipaza trzustkowa: sacharoza
+! Trypsyna trawi białka, a amylaza skrobię. Enzymy te trafiają do dwunastnicy.
+? Na schemacie związek A łączy się z enzymem i powstają B i C, a enzym pozostaje niezmieniony. Jaka to reakcja?
++ Kataboliczna, bo ze złożonego związku powstają prostsze
+- Anaboliczna, bo z jednego związku powstają dwa nowe
+- Anaboliczna, bo enzym nie zużywa się w tej reakcji
+- Kataboliczna, bo enzym dostarcza energii do rozkładu
+! O typie przemiany decyduje porównanie złożoności substratów i produktów.
+? Dlaczego niewielka ilość katalazy rozkłada bardzo dużo H₂O₂?
++ Po reakcji enzym wraca do pierwotnej postaci i działa ponownie
+- Katalaza namnaża się w obecności dużej ilości substratu
+- Katalaza zamienia się w tlen, który rozkłada resztę H₂O₂
+- H₂O₂ rozkłada się samorzutnie, a enzym jest niepotrzebny
+! Enzymy nie zużywają się w katalizowanej reakcji.
+? Restryktazy i ligazy to narzędzia inżynierii genetycznej. Co robią?
++ Restryktazy tną DNA w określonych miejscach, a ligazy łączą fragmenty
+- Restryktazy łączą fragmenty DNA, a ligazy tną je w określonych miejscach
+- Restryktazy kopiują DNA, a ligazy rozdzielają dwie komplementarne nici
+- Restryktazy tną białka, a ligazy łączą aminokwasy w nowe łańcuchy
+! Ligaza tworzy wiązania fosfodiestrowe. Kopiowaniem DNA zajmuje się polimeraza.
+? Wykres energii reakcji z enzymem i bez niego. Co jest takie samo na obu krzywych?
++ Różnica energii substratów i produktów
+- Wysokość szczytu energii aktywacji
+- Czas potrzebny do zakończenia reakcji
+- Liczba kompleksów enzym–substrat
+! Enzym obniża tylko szczyt krzywej, a energia początkowa i końcowa się nie zmieniają.
+# 4.3
+? Aktywność enzymu jest bardzo mała zarówno w 4°C, jak i w 90°C. Czym różnią się przyczyny?
++ W 4°C cząsteczki rzadko się zderzają, a w 90°C enzym jest zdenaturowany
+- W 4°C enzym jest zdenaturowany, a w 90°C cząsteczki rzadko się zderzają
+- W obu temperaturach enzym jest zdenaturowany, ale w innym stopniu
+- W obu temperaturach enzym jest nieuszkodzony, ale brakuje substratu
+! Po ogrzaniu próby z 4°C aktywność wróci, a po ochłodzeniu próby z 90°C nie.
+? Inhibitor ma kształt podobny do substratu. Jak przywrócić szybkość reakcji?
++ Zwiększyć stężenie substratu
+- Zwiększyć stężenie inhibitora
+- Zmniejszyć stężenie enzymu
+- Ogrzać mieszaninę do 90°C
+! To inhibicja kompetycyjna. Substrat w nadmiarze wygrywa konkurencję o centrum aktywne.
+? Mimo dużego nadmiaru substratu szybkość reakcji z inhibitorem pozostaje mniejsza niż bez niego. Jaki to inhibitor?
++ Niekompetycyjny, bo wiąże się poza centrum aktywnym
+- Kompetycyjny, bo wiąże się w centrum aktywnym
+- Kompetycyjny, bo ma kształt podobny do substratu
+- Niekompetycyjny, bo substrat wypiera go z enzymu
+! Substrat nie konkuruje z takim inhibitorem, więc jego nadmiar nie pomaga.
+? Przy rosnącym stężeniu substratu wykres szybkości reakcji się wypłaszcza. Dlaczego?
++ Wszystkie centra aktywne są zajęte
+- Enzym ulega wtedy denaturacji
+- Substrat zostaje całkowicie zużyty
+- Produkt zamienia się w substrat
+! Enzym jest wysycony. Dalszy wzrost szybkości jest możliwy po dodaniu enzymu.
+? Pepsyna trafia z żołądka do dwunastnicy i przestaje działać. Dlaczego?
++ Treść dwunastnicy ma za wysokie pH
+- Treść dwunastnicy ma za niskie pH
+- W dwunastnicy jest za wysoka temperatura
+- W dwunastnicy nie ma już żadnych białek
+! Pepsyna działa najlepiej w pH ok. 2, a w dwunastnicy wodorowęglany zobojętniają treść.
+? Trzustka wydziela trypsynogen, a nie trypsynę. Jaka jest z tego korzyść?
++ Enzym nie trawi białek komórek trzustki
+- Enzym szybciej dociera do żołądka
+- Enzym może trawić także tłuszcze i cukry
+- Enzym nie wymaga aktywacji w jelicie
+! Aktywacja zachodzi dopiero w świetle jelita. Przedwczesna wywołuje zapalenie trzustki.
+? Produkt końcowy szlaku hamuje pierwszy enzym tego szlaku. Co dzieje się, gdy produktu ubywa?
++ Enzym zostaje odblokowany i produkt znów powstaje
+- Enzym zostaje silniej zahamowany i szlak ustaje
+- Enzym zmienia swoistość i tworzy inny produkt
+- Enzym się rozkłada i szlak zaczyna się od końca
+! Ujemne sprzężenie zwrotne utrzymuje stałe stężenie produktu i oszczędza substraty.
+? Uczeń wyznacza optymalne pH katalazy. Które warunki powinien utrzymać stałe?
++ Temperaturę oraz stężenia H₂O₂ i enzymu
+- pH oraz stężenia H₂O₂ i enzymu
+- Temperaturę oraz pH w każdej próbie
+- Objętość wydzielonego tlenu i temperaturę
+! pH jest zmienną niezależną, a objętość tlenu zależną.
+? Zmierzono aktywność enzymu w 20, 30, 40 i 50°C. Najwyższa była w 40°C. Jak dokładniej wyznaczyć optimum?
++ Wykonać pomiary co 1–2°C między 30 a 50°C
+- Wykonać jeszcze raz pomiar w temperaturze 40°C
+- Wykonać pomiary w temperaturach 10 i 60°C
+- Obliczyć średnią ze wszystkich czterech pomiarów
+! Optimum może leżeć np. w 37 lub 43°C, więc trzeba zagęścić pomiary wokół maksimum.
+? Penicylina wiąże się trwale z enzymem budującym mureinę. Jaki to typ inhibicji?
++ Nieodwracalna
+- Odwracalna kompetycyjna
+- Ujemne sprzężenie zwrotne
+- Aktywacja allosteryczna
+! Enzym zostaje trwale wyłączony. Zwiększenie ilości substratu nie przywróci jego aktywności.
+? Cyjanek hamuje oksydazę cytochromową. Dlaczego jest silną trucizną?
++ Ustaje łańcuch oddechowy i komórkom brakuje ATP
+- Ustaje glikoliza i komórkom brakuje pirogronianu
+- Krew traci hemoglobinę i nie przenosi glukozy
+- Enzymy trawienne niszczą ścianę żołądka od środka
+! Elektrony nie trafiają na tlen, więc nie powstaje gradient protonowy.
+? Zatrucie metanolem leczy się podaniem etanolu, który wiąże się z tym samym enzymem. Dlaczego to pomaga?
++ Etanol zajmuje centrum aktywne i powstaje mniej toksycznych produktów
+- Etanol niszczy enzym i metanol nie może się wchłonąć z jelita
+- Etanol przyspiesza przemianę metanolu w nieszkodliwą glukozę
+- Etanol reaguje z metanolem i tworzy nierozpuszczalny osad
+! To konkurencja o centrum aktywne. Toksyczne są produkty utleniania metanolu.
+? Na wykresie enzym A ma maksimum aktywności w pH 2, a B w pH 8. Który to trypsyna?
++ B, bo działa w zasadowej treści jelita
+- A, bo działa w kwaśnej treści żołądka
+- B, bo działa w kwaśnej treści żołądka
+- A, bo działa w zasadowej treści jelita
+! Uzasadnienie musi wiązać optimum pH z miejscem działania enzymu.
+? Dlaczego mrożenie konserwuje żywność, ale jej nie wyjaławia?
++ Enzymy drobnoustrojów zwalniają, ale nie ulegają trwałemu zniszczeniu
+- Enzymy drobnoustrojów denaturują, ale odtwarzają się po rozmrożeniu
+- Drobnoustroje tracą DNA, ale nadal rozkładają zapasowe tłuszcze
+- Drobnoustroje giną, ale ich enzymy działają szybciej w lodzie
+! Po rozmrożeniu wiele drobnoustrojów wraca do aktywności, dlatego produkt trzeba szybko zjeść.
+? Która obserwacja świadczy o denaturacji enzymu, a nie o jego spowolnieniu?
++ Po powrocie do 37°C enzym nadal nie działa
+- Po powrocie do 37°C enzym działa normalnie
+- W 10°C enzym działa wolniej niż w 37°C
+- Po dodaniu substratu enzym działa szybciej
+! Niska temperatura hamuje odwracalnie, a denaturacja cieplna zwykle trwale.
+# 4.4
+? Roślinie podano wodę z izotopem ¹⁸O. W którym produkcie się pojawi?
++ W wydzielanym tlenie
+- W wytworzonej glukozie
+- W cząsteczkach CO₂
+- W cząsteczkach NADPH
+! Tlen powstaje w fotolizie wody. Tlen w glukozie pochodzi z CO₂.
+? Roślinie podano ¹⁴CO₂, a po godzinie radioaktywność wykryto we floemie. Dlaczego?
++ Węgiel z CO₂ wbudował się w cukry transportowane z liści
+- CO₂ rozpuścił się w wodzie i popłynął w rurkach sitowych
+- Węgiel z CO₂ został zamieniony w tlen i przeszedł do floemu
+- CO₂ połączył się z chlorofilem, który wędruje do korzeni
+! W cyklu Calvina powstają związki organiczne, a z nich sacharoza transportowana we floemie.
+? Atrazyna blokuje przepływ elektronów z fotosystemu II. Co przestanie powstawać bezpośrednio?
++ NADPH i ATP w tylakoidach
+- CO₂ i woda w stromie
+- ATP w mitochondriach
+- Chlorofil w tylakoidach
+! Bez przepływu elektronów nie powstaje gradient protonowy ani nie redukuje się NADP⁺. Mitochondria mają inny łańcuch (matura 2022).
+? Dlaczego cykl Calvina ustaje po pewnym czasie w ciemności, choć nie wymaga światła bezpośrednio?
++ Brakuje ATP i NADPH z fazy zależnej od światła
+- Brakuje CO₂, który powstaje w fazie zależnej od światła
+- Rubisco rozkłada się po kilku minutach bez światła
+- Brakuje tlenu, który utlenia cukry w stromie
+! ATP i NADPH to siła asymilacyjna, potrzebna do redukcji PGA i odtwarzania RuBP.
+? Dlaczego synteza ATP w chloroplaście wymaga transportu elektronów?
++ Towarzyszy mu pompowanie H⁺, które tworzy gradient dla syntazy
+- Elektrony łączą się z ADP i fosforanem, tworząc nowe wiązanie
+- Elektrony zmniejszają stężenie H⁺ wewnątrz tylakoidu do zera
+- Elektrony napędzają rozkład glukozy, której energia tworzy ATP
+! Energia elektronów zamienia się najpierw w gradient protonowy, a dopiero potem w energię ATP.
+? Gdzie jest najniższe pH w oświetlonym chloroplaście?
++ We wnętrzu tylakoidu
+- W stromie
+- Między błonami otoczki
+- W granach skrobi
+! Gromadzą się tam protony z fotolizy wody i pompowane przez łańcuch przenośników.
+? Co się stanie ze stężeniem PGA i RuBP tuż po odcięciu dopływu CO₂ przy świetle?
++ PGA zmaleje, a RuBP wzrośnie
+- PGA wzrośnie, a RuBP zmaleje
+- Oba związki wzrosną
+- Oba związki zmaleją
+! RuBP nie jest zużywany w karboksylacji, więc się gromadzi, a PGA nie powstaje.
+? Bakterie tlenowe zgromadziły się przy fragmentach glonu w świetle czerwonym i niebieskim. Jaki jest wniosek?
++ W tych barwach światła fotosynteza jest najintensywniejsza
+- W tych barwach światła bakterie rozmnażają się najszybciej
+- W tych barwach światła glon zużywa najwięcej tlenu
+- W tych barwach światła chlorofil nie pochłania energii
+! Bakterie są wskaźnikiem tlenu. Doświadczenie Engelmanna występuje w zbiorze zadań CKE.
+? Doświadczenie Engelmanna powtórzono, oświetlając glon tylko światłem zielonym. Czego się spodziewasz?
++ Bakterie będą rozproszone, bo powstaje mało tlenu
+- Bakterie skupią się przy glonie, bo powstaje dużo tlenu
+- Bakterie zginą, bo światło zielone niszczy ich DNA
+- Bakterie skupią się przy glonie, bo wydziela on CO₂
+! Chlorofile słabo pochłaniają światło zielone, więc fotosynteza jest słaba.
+? Do czego służy NADPH w cyklu Calvina?
++ Do redukcji PGA do PGAL
+- Do przyłączenia CO₂ do RuBP
+- Do uwalniania tlenu z wody
+- Do syntezy ATP w stromie
+! CO₂ przyłącza rubisco w etapie karboksylacji, a NADPH dostarcza elektronów w etapie redukcji.
+? Okrzemki natleniają wodę. Jakie wyjaśnienie jest pełne?
++ Mają chloroplasty, w których fotoliza wody uwalnia tlen
+- Mają mitochondria, w których oddychanie uwalnia tlen
+- Mają chloroplasty, w których rozkład CO₂ uwalnia tlen
+- Mają pancerzyki, które pochłaniają CO₂ i oddają tlen
+! CKE oczekuje powiązania budowy komórki z procesem. Tlen nie pochodzi z CO₂.
+? Które substraty i produkty fazy zależnej od światła podano poprawnie?
++ Substraty: H₂O, NADP⁺, ADP, Pi; produkty: O₂, NADPH, ATP
+- Substraty: H₂O, NADPH, ATP; produkty: O₂, NADP⁺, ADP, Pi
+- Substraty: CO₂, NADP⁺, ADP, Pi; produkty: O₂, NADPH, ATP
+- Substraty: CO₂, NADPH, ATP; produkty: cukry, NADP⁺, ADP, Pi
+! Ostatni zestaw opisuje fazę niezależną od światła.
+? Bakterie purpurowe używają H₂S zamiast wody. Co będzie produktem ubocznym zamiast tlenu?
++ Siarka
+- Wodór
+- Dwutlenek węgla
+- Amoniak
+! H₂S jest dawcą elektronów i utlenia się do siarki. To fotosynteza anoksygeniczna.
+? Skąd fotosystem II odzyskuje elektrony po ich oddaniu?
++ Z fotolizy wody
+- Z cząsteczki NADPH
+- Z cyklu Calvina
+- Z fotosystemu I
+! Elektrony płyną z wody przez PS II i PS I na NADP⁺.
+? Z PGAL powstaje w chloroplaście skrobia asymilacyjna. Dlaczego rano jest jej mniej niż wieczorem?
++ Nocą jest rozkładana, a cukry trafiają do innych organów
+- Nocą zamienia się w chlorofil potrzebny o świcie
+- Nocą jest wydzielana do gleby przez korzenie rośliny
+- Nocą zużywają ją fotosystemy do fotolizy wody
+! W dzień tempo fotosyntezy przewyższa eksport cukrów, a nocą zapas zasila oddychanie i transport.
+# 4.5
+? Mimo zwiększania natężenia światła fotosynteza już nie przyspiesza. Co najlepiej zrobić, by przyspieszyła?
++ Zwiększyć stężenie CO₂
+- Zwiększyć dalej natężenie światła
+- Zmniejszyć ilość wody w podłożu
+- Obniżyć temperaturę do 5°C
+! Światło przestało być czynnikiem ograniczającym. Zapewne jest nim CO₂ lub temperatura.
+? W świetlnym punkcie kompensacyjnym roślina nie wydziela tlenu do otoczenia. Dlaczego?
++ Tyle samo tlenu powstaje w fotosyntezie, ile zużywa oddychanie
+- Fotosynteza w ogóle nie zachodzi, więc tlen nie powstaje
+- Oddychanie w ogóle nie zachodzi, więc tlen się gromadzi
+- Tlen jest zużywany w cyklu Calvina do wytwarzania cukrów
+! Oba procesy zachodzą, ale z jednakową intensywnością.
+? Podczas upału szparki się zamykają. Dlaczego fotosynteza słabnie?
++ Do liścia dopływa mniej CO₂
+- Do liścia dociera mniej światła
+- Z liścia wyparowuje więcej wody
+- W liściu brakuje O₂ do fotolizy
+! Zamknięcie szparek ogranicza utratę wody kosztem wymiany gazowej.
+? Dlaczego rośliny cieniolubne mają dużo chlorofilu b i barwników antenowych?
++ Aby skuteczniej wykorzystywać słabe światło
+- Aby chronić się przed nadmiarem światła
+- Aby ograniczyć transpirację przez kutykulę
+- Aby odbijać światło niebieskie i czerwone
+! Więcej barwników pomocniczych zwiększa zakres i ilość pochłanianego światła.
+? Uczeń przysuwał lampę do moczarki i liczył pęcherzyki. Dlaczego powinien postawić między nimi naczynie z wodą?
++ Woda pochłania ciepło, więc zmienia się tylko światło
+- Woda skupia światło, więc wynik jest wyraźniejszy
+- Woda dostarcza CO₂, więc fotosynteza przyspiesza
+- Woda pochłania tlen, więc pęcherzyki są większe
+! Bez tego zmieniałyby się naraz dwa czynniki: światło i temperatura.
+? Liście klonu z korony i z cienia różnią się grubością miękiszu palisadowego. Jaki problem badawczy do tego pasuje?
++ Wpływ natężenia światła na budowę liści klonu
+- Liście klonu w cieniu są cieńsze niż w świetle
+- Czy klon przeprowadza fotosyntezę w cieniu?
+- Wpływ grubości liścia na natężenie światła
+! Światło jest czynnikiem, a budowa liścia przedmiotem badań. Drugie zdanie to hipoteza lub wniosek.
+? Liście słoneczne mają grubszy miękisz palisadowy niż cieniste. Jaka jest z tego korzyść?
++ Więcej chloroplastów wykorzystuje silne światło
+- Więcej przestworów ułatwia pobieranie wody
+- Mniej chloroplastów chroni liść przed światłem
+- Mniej komórek ułatwia przenikanie światła w głąb
+! Światło dociera głębiej, więc opłaca się więcej warstw komórek asymilacyjnych.
+? W jakim celu do wody z moczarką dodaje się NaHCO₃?
++ Aby CO₂ nie ograniczał fotosyntezy
+- Aby pH wody zahamowało oddychanie
+- Aby zwiększyć ilość tlenu w wodzie
+- Aby zabarwić powstające pęcherzyki
+! Wodorowęglan jest źródłem CO₂ dla roślin wodnych.
+? Przy bardzo silnym świetle chloroplasty ustawiają się wzdłuż ścian równoległych do promieni. Dlaczego?
++ Chroni to barwniki przed uszkodzeniem
+- Zwiększa to ilość pochłanianego światła
+- Ułatwia to pobieranie CO₂ ze szparek
+- Przyspiesza to przemianę w amyloplasty
+! Chloroplasty wzajemnie się wtedy zacieniają. W słabym świetle ustawiają się prostopadle do promieni.
+? Doświadczenie: roślina A w pożywce pełnej, roślina B w pożywce bez magnezu. Co wykaże porównanie?
++ Wpływ niedoboru magnezu na roślinę
+- Wpływ nadmiaru azotu na roślinę
+- Optymalne stężenie magnezu dla rośliny
+- Wpływ wszystkich soli na roślinę
+! Próby różnią się tylko magnezem. Optimum wymagałoby kilku stężeń.
+? W szczelnym słoju z rośliną w ciemności po dobie sprawdzono skład powietrza. Co się zmieniło?
++ Przybyło CO₂, a ubyło O₂
+- Przybyło O₂, a ubyło CO₂
+- Przybyło O₂ i CO₂
+- Nic się nie zmieniło
+! W ciemności zachodzi oddychanie, a nie zachodzi fotosynteza.
+? Temperatura wzrosła z 25°C do 45°C, a fotosynteza prawie ustała. Co jest główną przyczyną?
++ Spadek aktywności enzymów cyklu Calvina
+- Zbyt szybkie zderzenia CO₂ z chlorofilem
+- Zanik światła czerwonego w temperaturze 45°C
+- Zamiana chloroplastów w mitochondria
+! Enzymy, np. rubisco, tracą aktywność. Dodatkowo zamykają się szparki.
+? Roślinę owiewano powietrzem bez CO₂ przy świetle. Czym różni się jej liść po próbie z płynem Lugola?
++ Nie barwi się na granatowo, bo nie powstała skrobia
+- Barwi się silniej, bo skrobia nie została zużyta
+- Barwi się na czerwono, bo zawiera tylko glukozę
+- Nie barwi się, bo brak CO₂ zniszczył chlorofil
+! CO₂ jest źródłem węgla do syntezy cukrów. Liść trzeba wcześniej pozbawić skrobi w ciemności i odbarwić.
+? Przy niskim natężeniu światła dwie rośliny, w 15°C i 25°C, fotosyntetyzują tak samo. Dlaczego?
++ Czynnikiem ograniczającym jest światło
+- Czynnikiem ograniczającym jest temperatura
+- Temperatura nie wpływa na enzymy roślin
+- Rośliny w 15°C otrzymują więcej światła
+! Zgodnie z prawem minimum zmiana innego czynnika niż ograniczający nie przynosi efektu.
+? Od czego bezpośrednio zależy utrzymanie otwartych szparek w liściu?
++ Od turgoru komórek szparkowych
+- Od ilości skrobi w korzeniach
+- Od stężenia tlenu w chloroplastach
+- Od liczby naczyń w łodydze
+! Przy niedoborze wody komórki tracą turgor i szparka się zamyka.
+# 4.6
+? Czym chemosynteza różni się od fotosyntezy?
++ Źródłem energii jest utlenianie związków nieorganicznych
+- Źródłem węgla są związki organiczne, a nie CO₂
+- Produktami są związki nieorganiczne, a nie organiczne
+- Zachodzi w chloroplastach, ale bez udziału światła
+! W obu procesach źródłem węgla jest CO₂ i powstają związki organiczne.
+? Przy kominach hydrotermalnych bez światła żyje bogaty ekosystem. Co jest jego podstawą?
++ Bakterie chemosyntetyzujące utleniające H₂S
+- Glony fotosyntetyzujące w świetle lawy
+- Bakterie rozkładające wyłącznie martwe ryby
+- Zwierzęta pobierające energię z ciepła wody
+! Bakterie są producentami, więc zastępują tam rośliny.
+? Wyjałowiono glebę i dodano amoniak. Azotany(V) nie powstały. Dlaczego?
++ Zginęły bakterie nitryfikacyjne
+- Zginęły bakterie denitryfikacyjne
+- Zabrakło roślin utleniających amoniak
+- Zabrakło światła do utleniania amoniaku
+! Nitrosomonas i Nitrobacter utleniają amoniak kolejno do azotanów(III) i azotanów(V).
+? Dlaczego zalanie gleby wodą hamuje nitryfikację?
++ Brakuje tlenu potrzebnego do utleniania amoniaku
+- Brakuje azotu cząsteczkowego do utleniania amoniaku
+- Woda rozkłada amoniak na wodór i azot
+- Bakterie nitryfikacyjne giną w kontakcie z wodą
+! Nitryfikacja jest procesem tlenowym. W warunkach beztlenowych nasila się denitryfikacja.
+? Bakteria rośnie w ciemności, pobiera CO₂ i utlenia NH₃. Jaki to sposób odżywiania?
++ Chemoautotrofia
+- Fotoautotrofia
+- Heterotrofia saprobiontyczna
+- Heterotrofia pasożytnicza
+! CO₂ jako źródło węgla wskazuje na autotrofię, a utlenianie NH₃ na energię chemiczną.
+? Dlaczego Nitrobacter zależy od Nitrosomonas?
++ Nitrosomonas dostarcza mu azotanów(III)
+- Nitrosomonas dostarcza mu azotanów(V)
+- Nitrosomonas dostarcza mu glukozy i ATP
+- Nitrosomonas pobiera od niego amoniak
+! Azotany(III), produkt pierwszego etapu, są substratem drugiego.
+? Jakie znaczenie dla roślin ma nitryfikacja?
++ Dostarcza azotanów(V), które rośliny łatwo pobierają
+- Dostarcza azotu cząsteczkowego, który rośliny wiążą
+- Usuwa z gleby azotany(V), które są toksyczne
+- Dostarcza glukozy, którą pobierają korzenie roślin
+! Azot służy roślinom do syntezy m.in. aminokwasów, nukleotydów i chlorofilu.
+? Do czego bakterie chemosyntetyzujące zużywają ATP i NADPH powstałe dzięki utlenianiu?
++ Do wbudowania CO₂ w związki organiczne
+- Do rozkładu wody na tlen i wodór
+- Do uwalniania CO₂ ze związków organicznych
+- Do utleniania związków nieorganicznych
+! To druga faza chemosyntezy, analogiczna do cyklu Calvina w fotosyntezie.
+? Co mają wspólnego wszystkie autotrofy?
++ Wytwarzają związki organiczne z CO₂
+- Wykorzystują energię światła słonecznego
+- Wydzielają tlen jako produkt uboczny
+- Mają chloroplasty z chlorofilem
+! Chemoautotrofy nie korzystają ze światła, a sinice nie mają chloroplastów.
+? Która grupa organizmów prowadzi chemosyntezę?
++ Niektóre bakterie
+- Niektóre grzyby
+- Rośliny pasożytnicze
+- Glony głębinowe
+! Chemosynteza występuje tylko u prokariontów.
+? Oczyszczalnia ścieków napowietrza zbiorniki z bakteriami nitryfikacyjnymi. Po co?
++ Aby bakterie utleniły toksyczny amoniak
+- Aby bakterie wytworzyły więcej amoniaku
+- Aby tlen zabił bakterie nitryfikacyjne
+- Aby powstał metan do ogrzewania zbiornika
+! Bakterie potrzebują O₂ do utleniania. Azotany usuwa się potem w procesie denitryfikacji.
+? Uczeń twierdzi: „Chemosynteza to katabolizm, bo utlenia się w niej H₂S”. Jak to ocenić?
++ Błędne: całościowo tworzy związki organiczne, więc jest anaboliczna
+- Poprawne: utlenianie jest zawsze jedynym etapem tego procesu
+- Błędne: H₂S nie jest utleniany, lecz redukowany do wodoru
+- Poprawne: jej końcowymi produktami są tylko CO₂ i woda
+! Utlenianie dostarcza energii, ale istotą procesu jest synteza związków organicznych.
+? Rurkoczułkowce nie mają przewodu pokarmowego, a w ich ciele żyją bakterie utleniające H₂S. Jaka to zależność?
++ Mutualizm: bakterie dają związki organiczne, a zwierzę substraty
+- Pasożytnictwo: bakterie pobierają związki organiczne od zwierzęcia
+- Drapieżnictwo: zwierzę zjada bakterie pływające przy kominach
+- Konkurencja: oba organizmy walczą o ten sam H₂S i tlen
+! Obie strony odnoszą korzyść. Zwierzę dostarcza H₂S, O₂ i CO₂.
+? Które zestawienie organizmu, źródła energii i źródła węgla jest poprawne?
++ Nitrobacter: utlenianie azotanów(III), CO₂
+- Nitrobacter: światło, CO₂
+- Sinica: utlenianie wody, związki organiczne
+- Drożdże: utlenianie amoniaku, CO₂
+! Sinice wykorzystują światło i CO₂, a drożdże są heterotrofami.
+? Dlaczego chemoautotrofy odgrywają małą rolę w produkcji biomasy na Ziemi, a dużą w obiegu pierwiastków?
++ Uzyskują mało energii, ale przekształcają związki azotu i siarki
+- Uzyskują dużo energii, ale zużywają cały tlen z atmosfery
+- Są bardzo rzadkie i występują tylko w kominach oceanicznych
+- Nie wytwarzają związków organicznych, tylko nieorganiczne
+! Bakterie nitryfikacyjne żyją powszechnie w glebie i wodzie.
+# 4.7
+? Skąd pochodzi CO₂, który wydychasz?
++ Z reakcji pomostowej i cyklu Krebsa
+- Z glikolizy i łańcucha oddechowego
+- Z tlenu, który łączy się z węglem w płucach
+- Z rozkładu wody w mitochondriach
+! CO₂ uwalnia się w dekarboksylacjach w matriks. Tlen zamienia się w wodę.
+? Myszy podano powietrze z ¹⁸O₂. Gdzie najpierw pojawi się znakowany tlen?
++ W wodzie powstającej w mitochondriach
+- W CO₂ powstającym w cyklu Krebsa
+- W glukozie powstającej w wątrobie
+- W pirogronianie powstającym w cytozolu
+! Tlen jest ostatecznym akceptorem elektronów w łańcuchu oddechowym i redukuje się do wody.
+? Tlen nie bierze bezpośredniego udziału w cyklu Krebsa. Dlaczego cykl bez niego ustaje?
++ Nie odtwarzają się NAD⁺ i FAD
+- Nie powstaje pirogronian w cytozolu
+- Nie odtwarza się ADP i fosforan
+- Gromadzi się zbyt dużo CO₂ w matriks
+! Bez tlenu łańcuch oddechowy nie utlenia NADH i FADH₂.
+? Gdzie jest największe stężenie H⁺ w pracującym mitochondrium?
++ W przestrzeni międzybłonowej
+- W matriks
+- W grzebieniach, wewnątrz syntazy
+- W cytozolu przy błonie zewnętrznej
+! Kompleksy łańcucha oddechowego pompują H⁺ z matriks. Syntaza przepuszcza je z powrotem.
+? Dlaczego ADP i Pi muszą być transportowane do matriks?
++ Są substratami syntezy ATP zachodzącej po stronie matriks
+- Są substratami glikolizy zachodzącej po stronie matriks
+- Przenoszą elektrony na kompleksy łańcucha oddechowego
+- Tworzą gradient potrzebny do działania cyklu Krebsa
+! Część katalityczna syntazy ATP jest skierowana do matriks (matura 2021).
+? Substancja DNP sprawia, że błona wewnętrzna przepuszcza H⁺. Co obserwujemy u zatrutej osoby?
++ Wzrost temperatury ciała i spadek ilości ATP
+- Spadek temperatury ciała i wzrost ilości ATP
+- Spadek zużycia tlenu i wzrost ilości ATP
+- Wzrost masy ciała i spadek zużycia glukozy
+! Elektrony nadal płyną na tlen, ale energia gradientu rozprasza się jako ciepło.
+? Porównaj tempo oddychania myszy i słonia w przeliczeniu na gram ciała.
++ Mysz ma większe, bo szybciej traci ciepło
+- Słoń ma większe, bo ma więcej komórek
+- Mysz ma mniejsze, bo ma mniejsze płuca
+- Są równe, bo oba ssaki są stałocieplne
+! Małe zwierzęta mają większy stosunek powierzchni ciała do objętości.
+? Kiełkujące nasiona zamknięto w kolbie z NaOH, a kropla w kapilarze przesunęła się ku kolbie. Dlaczego?
++ Nasiona zużyły O₂, a NaOH pochłonął CO₂
+- Nasiona wydzieliły O₂, a NaOH pochłonął CO₂
+- Nasiona zużyły CO₂, a NaOH wydzielił O₂
+- NaOH pochłonął O₂, a nasiona wydzieliły azot
+! Objętość gazu zmalała. Bez NaOH wydzielany CO₂ zrównoważyłby zużyty O₂.
+? Jaka próba kontrolna pasuje do doświadczenia z oddychaniem kiełkujących nasion?
++ Nasiona ugotowane i ostudzone
+- Nasiona kiełkujące w większej ilości
+- Nasiona kiełkujące na świetle
+- Kolba z samymi zielonymi liśćmi
+! Ugotowane nasiona mają zdenaturowane enzymy i nie oddychają. Pozostałe warunki są takie same.
+? Gdzie powstaje najwięcej ATP w oddychaniu tlenowym?
++ Na wewnętrznej błonie mitochondrium
+- W matriks mitochondrium
+- W cytozolu komórki
+- Na zewnętrznej błonie mitochondrium
+! Fosforylacja oksydacyjna daje ok. 28 z 32 cząsteczek ATP.
+? Co wnika do mitochondrium jako bezpośredni produkt glikolizy?
++ Pirogronian
+- Glukoza
+- Mleczan
+- Cytrynian
+! W matriks pirogronian zamienia się w acetylo-CoA z uwolnieniem CO₂.
+? Jaką rolę pełnią NADH i FADH₂ w oddychaniu?
++ Przenoszą elektrony na łańcuch oddechowy
+- Przenoszą tlen z cytozolu do matriks
+- Przenoszą fosforan na cząsteczkę ADP
+- Przenoszą CO₂ z matriks do cytozolu
+! Energia tych elektronów służy do pompowania protonów.
+? Korzenie rośliny zalanej wodą pobierają mniej jonów. Jaki ciąg przyczyn jest poprawny?
++ Mniej O₂, mniej ATP, słabszy transport aktywny
+- Mniej O₂, więcej ATP, słabszy transport aktywny
+- Więcej CO₂, więcej ATP, silniejsza osmoza jonów
+- Mniej światła, mniej ATP, słabsza dyfuzja jonów
+! CKE punktuje pełny ciąg przyczynowo-skutkowy, a nie sam początek i koniec.
+? U osoby zatrutej tlenkiem węgla (CO wiąże się z hemoglobiną) spada synteza ATP. Dlaczego?
++ Do komórek dociera mniej tlenu
+- Do komórek dociera mniej glukozy
+- CO hamuje glikolizę w cytozolu
+- CO zastępuje CO₂ w cyklu Krebsa
+! Bez wystarczającej ilości tlenu łańcuch oddechowy zwalnia.
+? Które równanie poprawnie podsumowuje oddychanie tlenowe?
++ C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energia
+- 6 CO₂ + 6 H₂O + energia → C₆H₁₂O₆ + 6 O₂
+- C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂ + energia
+- C₆H₁₂O₆ + 6 CO₂ → 6 O₂ + 6 H₂O + energia
+! Drugie równanie to fotosynteza, a trzecie fermentacja alkoholowa.
+# 4.8
+? Po co komórka mięśniowa redukuje pirogronian do mleczanu, skoro nie daje to dodatkowego ATP?
++ Aby odtworzyć NAD⁺ potrzebny do glikolizy
+- Aby odtworzyć NADH potrzebny do glikolizy
+- Aby odtworzyć glukozę potrzebną do glikolizy
+- Aby usunąć z komórki nadmiar tlenu
+! Bez NAD⁺ glikoliza, jedyne źródło ATP w tych warunkach, zatrzymałaby się.
+? Drożdże przeniesiono z warunków tlenowych do beztlenowych. Jak zmieni się zużycie glukozy przy tym samym zapotrzebowaniu na ATP?
++ Wzrośnie, bo fermentacja daje mniej ATP z cząsteczki
+- Zmaleje, bo fermentacja daje więcej ATP z cząsteczki
+- Zmaleje, bo bez tlenu glikoliza nie zachodzi
+- Nie zmieni się, bo glikoliza zachodzi w obu warunkach
+! Fermentacja daje 2 ATP, a oddychanie tlenowe ok. 32 ATP z cząsteczki glukozy.
+? Co różni fermentację alkoholową od mleczanowej?
++ W alkoholowej wydziela się CO₂
+- W mleczanowej wydziela się CO₂
+- W alkoholowej powstaje więcej ATP
+- W mleczanowej zużywany jest tlen
+! W alkoholowej pirogronian ulega najpierw dekarboksylacji. Zysk ATP jest taki sam.
+? Ciasto drożdżowe wyrasta w cieple, a w lodówce prawie nie. Dlaczego?
++ Niska temperatura spowalnia enzymy drożdży
+- Niska temperatura denaturuje enzymy drożdży
+- W lodówce drożdże prowadzą fotosyntezę
+- W lodówce brakuje tlenu do fermentacji
+! Hamowanie jest odwracalne. Fermentacja nie potrzebuje tlenu.
+? Czym oddychanie beztlenowe bakterii różni się od fermentacji?
++ Ma łańcuch oddechowy z akceptorem innym niż tlen
+- Ma łańcuch oddechowy, w którym akceptorem jest tlen
+- Zachodzi bez glikolizy i bez udziału enzymów
+- Dostarcza mniej ATP niż fermentacja mleczanowa
+! Akceptorem elektronów jest np. azotan(V). Zysk energetyczny jest większy niż w fermentacji.
+? Bakteria rośnie tylko w dolnej części probówki z podłożem, z dala od powietrza. Jaki to organizm?
++ Beztlenowiec bezwzględny
+- Beztlenowiec względny
+- Tlenowiec bezwzględny
+- Fotoautotrof
+! Tlen jest dla niego toksyczny. Beztlenowiec względny rósłby w całej probówce.
+? Erytrocyty człowieka stale wytwarzają mleczan, nawet w spoczynku. Dlaczego?
++ Nie mają mitochondriów, więc prowadzą tylko fermentację
+- Nie mają dostępu do tlenu, więc prowadzą tylko fermentację
+- Mają dużo mitochondriów, których produktem jest mleczan
+- Rozkładają hemoglobinę, której produktem jest mleczan
+! Tlenu w erytrocytach jest dużo, ale nie jest on wykorzystywany do uzyskiwania energii.
+? Mleko ukwasza się po dodaniu bakterii mlekowych i gęstnieje. Dlaczego gęstnieje?
++ Kwas mlekowy obniża pH i ścina białka mleka
+- Kwas mlekowy podwyższa pH i rozkłada tłuszcze
+- Bakterie zużywają wodę zawartą w mleku
+- Bakterie tworzą skrobię, która zagęszcza mleko
+! Zmiana pH denaturuje kazeinę. Kwaśne środowisko hamuje też rozwój bakterii gnilnych.
+? W kolbie z drożdżami i glukozą na powierzchni jest warstwa oleju. Czemu służy?
++ Odcina dopływ tlenu
+- Zapewnia źródło energii
+- Zatrzymuje wydzielany CO₂
+- Podnosi temperaturę roztworu
+! Tlen umożliwiałby drożdżom oddychanie tlenowe. CO₂ uchodzi do rurki z wodą wapienną.
+? Woda wapienna zmętniała po przepuszczeniu gazu z kolby z drożdżami. O czym to świadczy?
++ Drożdże wydzieliły CO₂
+- Drożdże wydzieliły O₂
+- Drożdże wydzieliły etanol
+- Drożdże wytworzyły kwas mlekowy
+! Powstaje nierozpuszczalny CaCO₃. Wynik nie rozstrzyga, czy zachodziła fermentacja, czy oddychanie tlenowe.
+? Jaki jest ostateczny akceptor elektronów w fermentacji alkoholowej?
++ Aldehyd octowy
+- Tlen
+- Azotan(V)
+- Dwutlenek węgla
+! Aldehyd octowy przyjmuje elektrony z NADH i redukuje się do etanolu.
+? Które porównanie zysku energetycznego jest wyjaśnione poprawnie?
++ Fermentacja daje mniej ATP, bo mleczan i etanol zawierają jeszcze dużo energii
+- Fermentacja daje mniej ATP, bo glukoza nie jest wtedy w ogóle rozkładana
+- Fermentacja daje mniej ATP, bo większość energii glukozy przejmuje w niej tlen
+- Fermentacja daje więcej ATP, bo omija długi i energochłonny cykl Krebsa
+! Substrat jest utleniany niecałkowicie, więc uwalnia się tylko część energii.
+? Sprinter biegnie 100 m. Dlaczego w jego mięśniach wzrasta stężenie mleczanu?
++ Zapotrzebowanie na ATP przewyższa możliwości oddychania tlenowego
+- Zapotrzebowanie na ATP spada i nadmiar energii zamienia się w mleczan
+- Mitochondria pękają i uwalniają mleczan zgromadzony w matriks
+- Mięśnie pobierają mleczan z krwi jako główne źródło energii
+! Mięśnie zwiększają udział fermentacji mleczanowej, która szybko dostarcza ATP.
+? Dlaczego gospodarz przykrywa i ubija kiszoną kapustę?
++ Tworzy warunki beztlenowe, korzystne dla bakterii mlekowych
+- Tworzy warunki tlenowe, korzystne dla bakterii mlekowych
+- Zatrzymuje w kapuście światło potrzebne do fermentacji
+- Zapobiega wydzielaniu soku z komórek kapusty
+! Ogranicza to rozwój tlenowych pleśni. Sól wyciąga osmotycznie sok zawierający cukry.
+? W którym miejscu komórki drożdży zachodzi fermentacja alkoholowa?
++ W cytozolu
+- W matriks mitochondrium
+- W siateczce gładkiej
+- W wakuoli
+! Oba etapy, glikoliza i odtworzenie NAD⁺, zachodzą w cytozolu.
+# 4.9
+? Rano, przed śniadaniem, stężenie glukozy we krwi jest prawidłowe. Dzięki czemu?
++ Dzięki rozkładowi glikogenu w wątrobie
+- Dzięki rozkładowi glikogenu w mięśniach
+- Dzięki syntezie glikogenu w wątrobie
+- Dzięki rozkładowi celulozy w jelicie
+! Tylko wątroba uwalnia do krwi wolną glukozę z glikogenu.
+? Dlaczego glikogen mięśniowy nie podnosi stężenia glukozy we krwi?
++ Mięśnie nie wytwarzają wolnej glukozy, która mogłaby opuścić komórkę
+- Mięśnie nie mają enzymów, które rozkładają cząsteczki glikogenu
+- Glikogen mięśniowy zbudowany jest z fruktozy, a nie z glukozy
+- Glikogen mięśniowy jest od razu przekształcany w białka mięśni
+! Fosforan glukozy nie przechodzi przez błonę i zostaje zużyty w mięśniu.
+? Po dwóch dniach głodówki glikogen wątrobowy jest wyczerpany. Skąd mózg ma glukozę?
++ Z glukoneogenezy w wątrobie, np. z aminokwasów
+- Z glikogenogenezy w wątrobie, np. z aminokwasów
+- Z glikolizy zachodzącej w erytrocytach krwi
+- Z glikogenu mięśni uwalnianego wprost do krwi
+! Substratami są też glicerol i mleczan. Glikogenogeneza zużywa glukozę.
+? Co dzieje się w wątrobie po posiłku bogatym w skrobię?
++ Pod wpływem insuliny nasila się synteza glikogenu
+- Pod wpływem glukagonu nasila się synteza glikogenu
+- Pod wpływem insuliny nasila się rozkład glikogenu
+- Pod wpływem adrenaliny nasila się glukoneogeneza
+! Insulina obniża stężenie glukozy we krwi. Glukagon i adrenalina działają odwrotnie.
+? Mleczan z mięśni trafia do wątroby. Co się z nim dzieje i czego to wymaga?
++ Powstaje z niego glukoza, co zużywa ATP
+- Powstaje z niego glukoza, co dostarcza ATP
+- Powstaje z niego mocznik, co zużywa ATP
+- Powstaje z niego etanol, co dostarcza ATP
+! Glukoneogeneza jest anaboliczna, więc wymaga energii.
+? Osoba na diecie bardzo bogatej w cukry tyje, choć nie je tłuszczów. Jak to możliwe?
++ Acetylo-CoA z rozkładu glukozy służy do syntezy kwasów tłuszczowych
+- Glukoza odkłada się w tkance tłuszczowej bez żadnych przemian
+- Glicerol z rozkładu glukozy zamienia się w aminokwasy i białka
+- Nadmiar CO₂ z rozkładu glukozy jest wiązany w kwasy tłuszczowe
+! Acetylo-CoA łączy przemiany cukrów, tłuszczów i białek.
+? Aminokwasy zużywane jako źródło energii najpierw tracą grupę aminową. Co dzieje się z azotem u człowieka?
++ Powstaje z niego mocznik wydalany z moczem
+- Powstaje z niego azot wydychany przez płuca
+- Powstaje z niego glukoza zużywana przez mózg
+- Powstaje z niego glikogen magazynowany w mięśniach
+! Toksyczny amoniak jest w wątrobie przekształcany w mniej toksyczny mocznik.
+? W którym związku zbiegają się szlaki rozkładu cukrów i kwasów tłuszczowych?
++ W acetylo-CoA
+- W mleczanie
+- W glicerolu
+- W moczniku
+! Acetylo-CoA wchodzi następnie do cyklu Krebsa.
+? Kiełkujące nasiona słonecznika tracą tłuszcz, a zyskują cukry. Jakie to ma znaczenie?
++ Cukry dostarczają siewce energii i budulca, zanim zacznie fotosyntezę
+- Cukry chronią siewkę przed światłem, zanim wytworzy chlorofil
+- Tłuszcze są toksyczne, więc siewka musi je szybko usunąć
+- Tłuszcze zamieniają się w chlorofil potrzebny siewce
+! Sacharoza łatwo transportuje się do rosnących części, a z glukozy powstaje celuloza.
+? Jaki skutek ma brak insuliny dla komórek mięśni i krwi?
++ Mięśnie pobierają mniej glukozy, a jej stężenie we krwi rośnie
+- Mięśnie pobierają więcej glukozy, a jej stężenie we krwi spada
+- Mięśnie pobierają mniej glukozy, a jej stężenie we krwi spada
+- Mięśnie pobierają więcej glukozy, a jej stężenie we krwi rośnie
+! Insulina zwiększa liczbę transporterów GLUT4 w błonie komórek mięśni i tkanki tłuszczowej.
+? Hepatocyty pobierają glukozę dyfuzją ułatwioną i od razu ją fosforylują. Po co?
++ Utrzymują niskie stężenie wolnej glukozy, więc dalej napływa ona do komórki
+- Utrzymują wysokie stężenie wolnej glukozy, więc dalej napływa ona do komórki
+- Rozkładają glukozę do CO₂ i wody, więc od razu uzyskują z niej ATP
+- Zamieniają glukozę w białko, które nie może opuścić komórki wątroby
+! Fosforylacja to nie rozkład. Mylenie tych pojęć CKE wymienia wśród błędów matury 2025.
+? Dlaczego glikogen może być rozłożony szybciej niż nierozgałęziony polisacharyd o tej samej masie?
++ Enzym odłącza glukozę z wielu końców jednocześnie
+- Enzym odłącza glukozę tylko z jednego końca łańcucha
+- Wiązania w glikogenie są wodorowe, a nie kowalencyjne
+- Glikogen zawiera więcej energii w każdej reszcie glukozy
+! Budowa wiąże się tu z funkcją: szybkim dostarczaniem glukozy.
+? Dlaczego podczas długiego marszu organizm korzysta głównie z tłuszczów, a podczas sprintu z glukozy?
++ Z glukozy można uzyskać ATP szybko, także bez udziału tlenu
+- Z tłuszczów można uzyskać ATP szybko, także bez udziału tlenu
+- Zapas glukozy w ciele jest dużo większy niż zapas tłuszczów
+- Tłuszcze mogą być spalane jedynie w mózgu i erytrocytach
+! Utlenianie kwasów tłuszczowych zachodzi w mitochondriach i wymaga dużo tlenu.
+? Które procesy obniżają stężenie glukozy we krwi?
++ Glikogenogeneza i glikoliza
+- Glikogenoliza i glukoneogeneza
+- Glikogenogeneza i glukoneogeneza
+- Glikogenoliza i glikoliza
+! Synteza glikogenu i rozkład glukozy ją zużywają. Pozostałe dwa procesy jej dostarczają.
+? Pacjent nie ma enzymu fosforylazy glikogenowej w wątrobie. Czego można się spodziewać na czczo?
++ Niskiego stężenia glukozy i powiększonej wątroby
+- Wysokiego stężenia glukozy i powiększonej wątroby
+- Niskiego stężenia glukozy i zaniku glikogenu
+- Wysokiego stężenia glukozy i zaniku glikogenu
+! Glikogen powstaje, ale nie jest rozkładany, więc gromadzi się w wątrobie i nie zasila krwi.
