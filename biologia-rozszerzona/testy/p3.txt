@@ -1,0 +1,819 @@
+# 3.1
+? Komórka ma ścianę, rybosomy i kolisty DNA w cytozolu, a nie ma mitochondriów. Do jakiego organizmu należy?
++ Bakterii
+- Drożdży
+- Mchu
+- Pantofelka
+! Brak organelli błoniastych i kolisty DNA leżący w cytozolu wskazują na komórkę prokariotyczną.
+? Na mikrofotografii komórki widać ścianę komórkową, jądro i mitochondria, ale brak plastydów. Która dodatkowa cecha potwierdzi, że to grzyb?
++ Ściana zbudowana z chityny
+- Obecność rybosomów 80S w cytozolu
+- Obecność błony komórkowej z lipidami
+- Ściana zbudowana z mureiny
+! Rybosomy 80S i błonę mają wszystkie eukarionty. Mureina występuje u bakterii.
+? Dlaczego brak plastydów na zdjęciu nie dowodzi, że komórka nie pochodzi od rośliny?
++ Przekrój mógł je ominąć lub widoczna jest tylko część komórki
+- Plastydy są widoczne tylko w mikroskopie skaningowym
+- Plastydy komórek roślinnych zanikają podczas dnia
+- Komórki roślinne mają plastydy wyłącznie w korzeniach
+! Pojedynczy przekrój pokazuje tylko fragment komórki, a do rozpoznania lepiej wskazać cechę obecną.
+? Która struktura występuje w komórkach bakterii, grzybów, roślin i zwierząt?
++ Rybosom
+- Ściana komórkowa
+- Mitochondrium
+- Jądro komórkowe
+! Każda komórka syntetyzuje białka. Bakterie nie mają mitochondriów ani jądra, a zwierzęta ściany.
+? Sześcienna komórka zwiększyła bok dwukrotnie. Jak zmienił się stosunek jej powierzchni do objętości?
++ Zmalał dwukrotnie
+- Wzrósł dwukrotnie
+- Zmalał czterokrotnie
+- Wzrósł czterokrotnie
+! Powierzchnia rośnie 4 razy, a objętość 8 razy, więc stosunek maleje 2 razy.
+? Nabłonek jelita cienkiego ma mikrokosmki. Jaki jest ich związek z funkcją komórki?
++ Zwiększają powierzchnię błony, więc wchłanianie jest wydajniejsze
+- Poruszają się i przesuwają treść pokarmową wzdłuż jelita
+- Zmniejszają powierzchnię błony, więc komórka traci mniej wody
+- Wytwarzają ATP potrzebny do transportu aktywnego glukozy
+! Mikrokosmki to wypustki z filamentami aktynowymi. Ruchome są rzęski, a ATP powstaje głównie w mitochondriach.
+? Dojrzały erytrocyt człowieka nie ma mitochondriów. Jakie to ma znaczenie dla jego funkcji?
++ Nie zużywa przenoszonego tlenu do oddychania
+- Może przenosić tlen bez udziału hemoglobiny
+- Może dzielić się w naczyniach krwionośnych
+- Nie potrzebuje żadnego źródła energii
+! ATP uzyskuje z glikolizy i fermentacji mleczanowej, więc nadal potrzebuje glukozy.
+? Antybiotyk hamuje rybosomy 70S. Dlaczego niszczy bakterie, a w małym stopniu szkodzi komórkom człowieka?
++ W cytozolu człowieka są rybosomy 80S o innej budowie
+- W cytozolu człowieka nie ma w ogóle rybosomów
+- Komórki człowieka mają ścianę zatrzymującą antybiotyk
+- Komórki człowieka nie syntetyzują białek w cytozolu
+! Różnica budowy rybosomów umożliwia wybiórcze działanie. Skutki uboczne mogą wynikać z wpływu na mitochondria.
+? Kompartmentacja komórki eukariotycznej polega na:
++ podziale wnętrza błonami na przedziały o różnych warunkach
+- podziale komórki na dwie komórki potomne przez błonę
+- wyspecjalizowaniu komórek jednego organizmu w tkankach
+- oddzieleniu komórki od otoczenia za pomocą ściany
+! Dzięki temu równocześnie zachodzą procesy wymagające np. różnego pH, a ich enzymy się nie mieszają.
+? Które porównanie komórki roślinnej i zwierzęcej jest poprawne?
++ W obu są mitochondria, ale tylko roślinna może mieć chloroplasty
+- W roślinnej są chloroplasty, a mitochondria tylko w zwierzęcej
+- W obu jest ściana, ale tylko w roślinnej buduje ją celuloza
+- W obu są plastydy, ale tylko w roślinnej zawierają barwniki
+! Komórki roślinne także oddychają tlenowo, więc mają mitochondria. Pomijanie tego to częsty błąd.
+? Komórka trzustki wydziela duże ilości enzymów trawiennych. Czego będzie w niej wyjątkowo dużo?
++ Siateczki szorstkiej i struktur Golgiego
+- Siateczki gładkiej i kropli tłuszczu
+- Lizosomów i ziaren glikogenu
+- Filamentów aktynowych i miozynowych
+! Enzymy są białkami wydzielniczymi, więc powstają na siateczce szorstkiej, a sortuje je aparat Golgiego.
+? Jaki materiał zapasowy znajdziesz w komórkach pieczarki?
++ Glikogen
+- Skrobię
+- Celulozę
+- Chitynę
+! Grzyby i zwierzęta gromadzą glikogen. Chityna jest u grzybów budulcem ściany.
+? Bakterie nie mają mitochondriów, a wiele z nich oddycha tlenowo. Gdzie działa u nich łańcuch oddechowy?
++ W błonie komórkowej
+- W ścianie komórkowej
+- W nukleoidzie
+- W rybosomach
+! Błona komórkowa bakterii pełni rolę analogiczną do wewnętrznej błony mitochondrium.
+? Bakteria utraciła plazmid i stała się wrażliwa na antybiotyk, ale nadal żyje i się dzieli. Co z tego wynika?
++ Plazmid zawierał gen oporności, a nie geny niezbędne do życia
+- Plazmid zawierał wszystkie geny kodujące białka bakterii
+- Plazmid był miejscem syntezy białek rozkładających antybiotyk
+- Plazmid otaczał komórkę i chronił ją przed antybiotykiem
+! Podstawowe geny są w chromosomie bakteryjnym. Plazmidy niosą zwykle geny dodatkowe.
+? Która cecha NIE odróżnia komórki prokariotycznej od eukariotycznej?
++ Obecność DNA jako materiału genetycznego
+- Obecność otoczki jądrowej
+- Obecność organelli błoniastych
+- Rodzaj rybosomów w cytozolu
+! DNA mają wszystkie komórki, różny jest sposób jego organizacji i położenie.
+# 3.2
+? Błona komórkowa nie przepuszcza swobodnie jonów Na⁺. Dlaczego?
++ Jony są naładowane i nie przechodzą przez hydrofobowe wnętrze błony
+- Jony są zbyt duże w porównaniu z cząsteczkami glukozy i białek
+- Jony są niepolarne i zatrzymują się wśród hydrofilowych głów
+- Jony łączą się trwale z cholesterolem na powierzchni błony
+! Transport jonów wymaga białek: kanałów, nośników lub pomp.
+? Dlaczego fragment białka przechodzący przez błonę ma dużo aminokwasów niepolarnych?
++ Styka się z hydrofobowymi ogonami lipidów
+- Styka się z hydrofilowymi głowami lipidów
+- Musi rozpuszczać się w cytozolu komórki
+- Tworzy z lipidami trwałe wiązania peptydowe
+! Podobne oddziałuje z podobnym. Części wystające do środowiska wodnego są głównie polarne.
+? Jaka cecha budowy błony świadczy o jej asymetrii?
++ Łańcuchy cukrowe występują tylko po stronie zewnętrznej
+- Cząsteczki fosfolipidów przemieszczają się w swojej warstwie
+- Ogony fosfolipidów są skierowane do wnętrza błony
+- Cholesterol występuje w błonach komórek zwierzęcych
+! Glikokaliks znajduje się od strony zewnętrznej. Ułożenie ogonów jest w obu warstwach symetryczne.
+? Skąd bierze się asymetria składu lipidów błony, jeśli nowe fosfolipidy trafiają do jednej warstwy siateczki?
++ Enzymy przenoszą wybrane lipidy do drugiej warstwy
+- Lipidy swobodnie i szybko przeskakują między warstwami
+- Rybosomy syntetyzują lipidy osobno dla każdej warstwy
+- Cholesterol zamienia się w fosfolipidy drugiej warstwy
+! Samorzutne przejście hydrofilowej głowy przez środek błony jest rzadkie. O flipazach było zadanie w arkuszu ze stycznia 2026 roku.
+? Pęcherzyk Golgiego ma glikolipidy od strony swojego wnętrza. Gdzie znajdą się po zlaniu się pęcherzyka z błoną komórkową?
++ Na zewnętrznej powierzchni komórki
+- Na wewnętrznej powierzchni błony komórkowej
+- W cytozolu, jako wolne cząsteczki
+- W przestrzeni między warstwami lipidów
+! Podczas egzocytozy wnętrze pęcherzyka otwiera się na zewnątrz komórki.
+? Jaki skutek ma glikokaliks dla funkcjonowania erytrocytów?
++ Chroni je przed uszkodzeniem i zmniejsza tarcie w naczyniach
+- Umożliwia im syntezę hemoglobiny po utracie jądra komórkowego
+- Wytwarza energię potrzebną do przepływu przez włośniczki
+- Zwiększa płynność wnętrza błony przez rozdzielanie ogonów
+! Pełni też funkcję w rozpoznawaniu: zawiera antygeny grupowe krwi.
+? Komórkom zwierzęcym w hodowli obniżono temperaturę, a w błonach zwiększył się udział nienasyconych kwasów tłuszczowych. Jakie to ma znaczenie?
++ Zapobiega nadmiernemu zesztywnieniu błon
+- Zapobiega nadmiernemu rozluźnieniu błon
+- Umożliwia błonom magazynowanie ciepła
+- Ogranicza zużycie tlenu przez białka błon
+! Zagięcia łańcuchów utrudniają ich ciasne ułożenie, więc błona pozostaje płynna.
+? Usunięto enzymatycznie białka błonowe erytrocytów, a dwuwarstwa lipidowa pozostała. Transport której substancji zmieni się najmniej?
++ Tlenu
+- Glukozy
+- Jonów potasu
+- Jonów sodu
+! Tlen przenika przez dwuwarstwę dyfuzją prostą. Glukoza i jony potrzebują białek.
+? Które stwierdzenie o cholesterolu w błonach jest prawdziwe?
++ Leży między fosfolipidami i stabilizuje płynność błony zwierzęcej
+- Leży na powierzchni błony i pełni funkcję antygenu grupowego
+- Tworzy kanały, przez które do komórki wnika woda i jony
+- Jest głównym składnikiem błon bakterii i ścian roślinnych
+! W wysokiej temperaturze ogranicza ruch lipidów, a w niskiej zapobiega ich ciasnemu ułożeniu.
+? Zlano komórkę myszy i człowieka. Po godzinie białka błonowe obu gatunków były wymieszane. Co to potwierdza?
++ Płynność błony
+- Asymetrię błony
+- Półprzepuszczalność błony
+- Potrójną budowę błony
+! Białka przemieszczają się bocznie w dwuwarstwie, zgodnie z modelem płynnej mozaiki.
+? Hormon białkowy nie wnika do komórki, a mimo to zmienia jej metabolizm. Jak to możliwe?
++ Wiąże się z receptorem błonowym, który przekazuje sygnał do wnętrza
+- Przenika między fosfolipidami i łączy się z DNA w jądrze komórki
+- Rozkłada błonę komórkową i uwalnia zawarte w niej enzymy
+- Zostaje rozłożony na zewnątrz, a do komórki wnikają jego jony
+! Białka są duże i hydrofilowe, więc działają przez receptory na powierzchni komórki.
+? Hormon steroidowy działa na receptory wewnątrz komórki. Dlaczego może się do nich dostać?
++ Jest hydrofobowy i przenika przez dwuwarstwę lipidową
+- Jest hydrofilowy i przepływa przez kanały wodne
+- Jest białkiem i wnika przez endocytozę receptorową
+- Jest jonem i korzysta z pompy sodowo-potasowej
+! Steroidy są pochodnymi cholesterolu, a więc lipidami.
+? Osoba z grupą krwi 0 ma na erytrocytach:
++ brak antygenów A i B
+- antygeny A i B
+- przeciwciała anty-A i anty-B
+- brak glikokaliksu
+! Przeciwciała anty-A i anty-B znajdują się w osoczu, a nie na erytrocytach.
+? Rozpuszczalnik lipidów uszkodził komórki buraka, a woda wokół zabarwiła się na czerwono. Dlaczego?
++ Błony utraciły ciągłość i barwnik wypłynął z wakuoli
+- Ściana komórkowa się rozpuściła i uwolniła swój barwnik
+- Rozpuszczalnik przyspieszył syntezę barwnika w wakuoli
+- Barwnik wypłynął z chloroplastów przez otwarte szparki
+! Barwnik jest w soku komórkowym. Zatrzymują go tonoplast i błona komórkowa.
+? Akwaporyna w błonie nabłonka kanalika nerkowego przestała działać. Jaki jest skutek?
++ Mniej wody wraca do krwi i powstaje więcej moczu
+- Więcej wody wraca do krwi i powstaje mniej moczu
+- Mniej jonów sodu wnika do komórek i mocz jest gęstszy
+- Komórki zużywają więcej ATP na aktywny transport wody
+! Akwaporyny ułatwiają osmozę, czyli transport bierny. Podobne zadanie było w arkuszu ze stycznia 2026 roku.
+# 3.3
+? Glukoza wnika do hepatocytu przez białko GLUT2 zgodnie z gradientem stężeń. Jaki to transport?
++ Dyfuzja ułatwiona
+- Transport aktywny
+- Dyfuzja prosta
+- Endocytoza
+! Udział białka nie oznacza transportu aktywnego. Decyduje kierunek względem gradientu i zużycie energii.
+? Zatrucie zatrzymało syntezę ATP w komórce. Który proces ustanie najszybciej?
++ Wypompowywanie Na⁺ z komórki
+- Dyfuzja O₂ do wnętrza komórki
+- Osmotyczny przepływ wody
+- Wnikanie Na⁺ przez otwarte kanały
+! Pompa sodowo-potasowa zużywa ATP. Pozostałe procesy są bierne.
+? Kostki ziemniaka zmniejszyły masę w roztworze sacharozy 0,6 mol/l. Dlaczego?
++ Woda wypłynęła osmotycznie do roztworu hipertonicznego
+- Sacharoza wypłynęła z komórek do roztworu hipertonicznego
+- Woda wypłynęła osmotycznie do roztworu hipotonicznego
+- Sacharoza rozpuściła skrobię zgromadzoną w komórkach
+! Roztwór na zewnątrz miał większe stężenie niż sok komórkowy, więc był hipertoniczny.
+? Masa kostek ziemniaka nie zmieniła się w roztworze 0,3 mol/l. Co to oznacza?
++ Roztwór jest izotoniczny względem soku komórkowego
+- Roztwór jest hipotoniczny względem soku komórkowego
+- Woda w ogóle nie przenika wtedy przez błony komórek
+- Komórki ziemniaka zostały uszkodzone i przestały żyć
+! Woda nadal przepływa w obu kierunkach, ale w równych ilościach.
+? Komórki skórki cebuli są w stanie plazmolizy. Jak ją odwrócić?
++ Umieścić je w wodzie destylowanej
+- Umieścić je w roztworze NaCl 10%
+- Umieścić je w roztworze izotonicznym
+- Umieścić je w stężonej sacharozie
+! W środowisku hipotonicznym woda napływa do wakuoli i zachodzi deplazmoliza.
+? Co znajduje się między ścianą komórkową a odsuniętym protoplastem podczas plazmolizy w roztworze NaCl?
++ Roztwór NaCl, bo ściana jest przepuszczalna
+- Powietrze, bo ściana jest nieprzepuszczalna
+- Czysta woda, bo ściana zatrzymuje jony
+- Sok komórkowy, bo pękła błona wakuoli
+! Ściana przepuszcza wodę i substancje rozpuszczone. Selektywną barierą jest błona komórkowa.
+? Dlaczego erytrocyt w wodzie destylowanej pęka, a komórka liścia nie?
++ Komórka liścia ma ścianę, która ogranicza napływ wody
+- Komórka liścia ma błonę nieprzepuszczalną dla wody
+- Erytrocyt aktywnie pobiera wodę, zużywając ATP
+- Erytrocyt ma mniejsze stężenie soli niż woda
+! Rosnące ciśnienie turgorowe przeciwdziała dalszemu napływowi wody.
+? Tilapia żyje w wodzie słodkiej i aktywnie pobiera jony Na⁺ i Cl⁻ przez skrzela. Dlaczego?
++ Jony uciekają z ciała do wody, w której jest ich mniej
+- Jony napływają do ciała z wody, w której jest ich więcej
+- Jony są potrzebne do rozpuszczania tlenu w wodzie
+- Jony pozwalają usunąć wodę z ciała przez skrzela
+! Woda słodka jest hipotoniczna wobec płynów ciała, więc straty jonów trzeba uzupełniać. Podobne zadanie z matury 2025 rozwiązało tylko 23% zdających.
+? Wnikanie LDL do komórki po związaniu z receptorem to:
++ endocytoza
+- egzocytoza
+- dyfuzja ułatwiona
+- symport z Na⁺
+! Cząstka LDL jest duża, więc pobierana jest w pęcherzyku powstałym z błony komórkowej.
+? W jelicie glukoza wnika do komórki razem z Na⁺, nawet gdy w komórce jest jej więcej. Skąd pochodzi energia?
++ Z gradientu Na⁺ wytworzonego przez pompę zużywającą ATP
+- Z gradientu glukozy między światłem jelita a komórką
+- Z hydrolizy glukozy w czasie przechodzenia przez błonę
+- Z osmotycznego napływu wody razem z jonami Na⁺
+! To transport sprzężony. Na⁺ płynie zgodnie z gradientem i wciąga glukozę wbrew jej gradientowi.
+? Szybkość transportu substancji X rosła ze stężeniem, a potem się ustabilizowała. O czym to świadczy?
++ X przenoszą białka, które zostały wysycone
+- X przenika bezpośrednio przez dwuwarstwę lipidową
+- X zostaje rozłożona po przekroczeniu pewnego stężenia
+- X zaczyna być transportowana przez osmozę
+! Liczba nośników jest ograniczona. W dyfuzji prostej szybkość rosłaby dalej wraz ze stężeniem.
+? Neuron uwalnia neuroprzekaźnik z pęcherzyków. Co dzieje się wtedy z błoną komórkową?
++ Jej powierzchnia chwilowo się zwiększa
+- Jej powierzchnia chwilowo się zmniejsza
+- Powstają w niej trwałe otwory na białka
+- Traci lipidy na rzecz przestrzeni synaptycznej
+! W egzocytozie błona pęcherzyka włącza się w błonę komórkową.
+? Ogórki posypane solą puszczają sok. Jaki proces to wyjaśnia?
++ Osmoza z komórek do roztworu soli na powierzchni
+- Dyfuzja soli do komórek i wypieranie z nich wody
+- Aktywny transport wody z wakuoli na zewnątrz
+- Egzocytoza soku komórkowego z wakuoli
+! Na powierzchni powstaje roztwór hipertoniczny. Nie istnieją pompy transportujące wodę.
+? Inhibitory oddychania hamują pobieranie jonów mineralnych przez korzeń. Czego to dowodzi?
++ Pobieranie jonów wymaga energii z oddychania
+- Pobieranie jonów zachodzi wyłącznie przez osmozę
+- Jony są substratem w procesie oddychania
+- Oddychanie zachodzi tylko w komórkach korzenia
+! Korzeń gromadzi jony wbrew gradientowi, dlatego potrzebuje ATP.
+? Toksyna cholery powoduje wydzielanie Cl⁻ do światła jelita. Dlaczego prowadzi to do biegunki?
++ Woda osmotycznie podąża do światła jelita
+- Woda jest aktywnie wchłaniana z jelita do krwi
+- Jony Cl⁻ niszczą kosmki jelitowe i naczynia
+- Jony Cl⁻ rozkładają wodę w świetle jelita
+! Wzrasta stężenie substancji osmotycznie czynnych w jelicie, więc woda zostaje w nim zatrzymana.
+# 3.4
+? Z komórki usunięto jąderko. Co zostanie zaburzone najpierw?
++ Powstawanie podjednostek rybosomów
+- Replikacja DNA mitochondrialnego
+- Wytwarzanie ATP w cytozolu
+- Trawienie zużytych organelli
+! W jąderku powstaje rRNA, który łączy się z białkami. Skutkiem wtórnym będzie spadek syntezy białek.
+? W jądrach komórek intensywnie produkujących białka jest dużo porów. Dlaczego?
++ Przez pory wychodzą mRNA i podjednostki rybosomów
+- Przez pory wychodzi DNA potrzebny do syntezy białek
+- Przez pory wychodzą białka zsyntetyzowane w jądrze
+- Przez pory wnika ATP wytwarzany w siateczce
+! Synteza białek zachodzi w cytozolu, a informację przenosi mRNA. DNA nie opuszcza jądra.
+? Paklitaksel uniemożliwia rozpad mikrotubul wrzeciona. Dlaczego hamuje rozwój nowotworu?
++ Chromosomy nie mogą się prawidłowo rozejść, więc podział się zatrzymuje
+- Chromosomy nie mogą się zreplikować, więc ubywa w komórce DNA
+- Komórki nowotworowe nie mogą pobierać glukozy, więc tracą energię
+- Komórki nowotworowe tracą błony, więc rozpoznaje je odporność
+! Skracanie mikrotubul przesuwa chromosomy w anafazie. Zadanie o tym leku jest w informatorze CKE.
+? Które struktury zbudowane są z mikrotubul?
++ Wrzeciono podziałowe i wici eukariotyczne
+- Mikrokosmki i wrzeciono podziałowe
+- Włókna kurczliwe mięśni i rzęski
+- Pierścień kurczliwy i mikrokosmki
+! Mikrokosmki, pierścień kurczliwy i włókna mięśni zawierają filamenty aktynowe.
+? Substancja blokuje polimeryzację aktyny. Który proces ustanie w komórkach zwierzęcych?
++ Przewężanie cytoplazmy podczas cytokinezy
+- Rozchodzenie się chromosomów w anafazie
+- Ruch wici plemnika w stronę komórki jajowej
+- Replikacja DNA w fazie S cyklu komórkowego
+! Pierścień kurczliwy tworzą aktyna i miozyna. Wici i wrzeciono zbudowane są z mikrotubul.
+? Dlaczego dojrzałe erytrocyty człowieka nie mogą odnowić zużytych białek?
++ Nie mają jądra ani rybosomów
+- Nie mają hemoglobiny ani tlenu
+- Nie mają błony ani cytozolu
+- Nie mają glukozy ani ATP
+! Bez DNA nie powstaje mRNA, a bez rybosomów nie zachodzi translacja. Dlatego żyją ok. 120 dni.
+? Jak DNA o długości ok. 2 m mieści się w jądrze komórki człowieka?
++ Nawija się na histony i tworzy kolejne poziomy upakowania
+- Dzieli się na krótkie fragmenty rozproszone w cytozolu
+- Występuje w postaci kolistej i silnie rozciągniętej nici
+- Tworzy jedną nić połączoną z rybosomami w jąderku
+! Podstawową jednostką upakowania jest nukleosom.
+? W komórkach tej samej osoby neuron i hepatocyt mają taki sam DNA. Dlaczego się różnią?
++ Odczytywane są w nich różne geny
+- Odziedziczyły geny po innym rodzicu
+- Utraciły geny, których nie potrzebują
+- Mają inny kod genetyczny w jądrze
+! Specjalizacja wynika z różnej ekspresji genów, a nie z różnicy materiału genetycznego.
+? Włókno mięśnia szkieletowego ma wiele jąder. Jak powstało?
++ Przez połączenie się wielu komórek
+- Przez podziały jądra bez podziału komórki
+- Przez pochłonięcie jąder innych tkanek
+- Przez rozpad jednego dużego jądra
+! To syncytium. Wiele jąder zaopatruje w mRNA bardzo dużą komórkę.
+? U pacjenta rzęski nabłonka oddechowego i wici plemników są nieruchome. Wada którego elementu to wyjaśnia?
++ Mikrotubul i związanych z nimi białek
+- Filamentów aktynowych i miozyny
+- Filamentów pośrednich z keratyny
+- Kolagenu w istocie międzykomórkowej
+! Rzęski i wici mają wspólną budowę. Skutkiem są infekcje dróg oddechowych i niepłodność.
+? Które cząsteczki przemieszczają się przez pory z cytozolu do jądra?
++ Histony
+- mRNA
+- Podjednostki rybosomów
+- tRNA
+! Histony powstają na rybosomach w cytozolu, a działają w jądrze. Pozostałe elementy opuszczają jądro.
+? Histony są syntetyzowane głównie w fazie S. Dlaczego?
++ Nowo powstały DNA musi się z nimi połączyć
+- Replikację DNA katalizują właśnie histony
+- W fazie S chromosomy osiągają największe skrócenie
+- W fazie S zanika otoczka jądrowa i histony giną
+! Ilość DNA się podwaja, więc potrzeba dwa razy więcej histonów.
+? W komórkach moczarki widać krążenie chloroplastów. Co je napędza?
++ Filamenty aktynowe współpracujące z miozyną
+- Wici chloroplastów zbudowane z mikrotubul
+- Skurcze ściany komórkowej pod wpływem światła
+- Osmotyczny przepływ wody między wakuolami
+! To ruch cytoplazmy. Chloroplasty są przesuwane biernie i nie mają wici.
+? Która funkcja przysługuje filamentom pośrednim?
++ Zapewnianie wytrzymałości mechanicznej komórek naskórka
+- Przesuwanie chromosomów do biegunów komórki
+- Umożliwianie ruchu pełzakowatego leukocytów
+- Tworzenie szkieletu rzęsek nabłonka oskrzeli
+! Filamenty pośrednie, np. z keratyny, są trwałe i odporne na rozciąganie.
+? Wspólną cechą filamentów aktynowych, pośrednich i mikrotubul jest to, że:
++ są zbudowane z białek
+- są zbudowane z tubuliny
+- otacza je błona lipidowa
+- występują tylko u zwierząt
+! Tubulina buduje wyłącznie mikrotubule. Cytoszkielet mają wszystkie eukarionty.
+# 3.5
+? Jaka cecha budowy jest wspólna dla chloroplastów, chromoplastów, amyloplastów i etioplastów?
++ Otaczają je dwie błony
+- Zawierają chlorofil
+- Mają grana tylakoidów
+- Magazynują skrobię
+! Podobne pytanie było najtrudniejszym zadaniem matury 2025 (16% poprawnych odpowiedzi). Zdający pisali m.in. o jednej błonie.
+? Który argument przemawia za bakteryjnym pochodzeniem mitochondriów?
++ Mają kolisty DNA i rybosomy zbliżone do bakteryjnych
+- Mają liniowy DNA związany z histonami i rybosomy 80S
+- Są otoczone jedną błoną, taką jak lizosomy i wakuole
+- Powstają przez odpączkowanie od siateczki szorstkiej
+! Poza tym mitochondria namnażają się przez podział, podobnie jak bakterie.
+? Dlaczego mitochondria nazywa się półautonomicznymi?
++ Wytwarzają część własnych białek, ale zależą od genów jądrowych
+- Wytwarzają wszystkie własne białka, ale nie mają własnego DNA
+- Mogą żyć poza komórką, ale nie mogą się poza nią dzielić
+- Wytwarzają ATP w świetle, ale zużywają go tylko w ciemności
+! W uzasadnieniu trzeba podać obie strony: własny DNA z rybosomami i zależność od jądra.
+? Choroba wynika z mutacji mtDNA. Ojciec jest chory, matka zdrowa. Jakie jest ryzyko dla dzieci?
++ Praktycznie zerowe, bo mitochondria pochodzą od matki
+- 50%, bo dziecko dostaje połowę mitochondriów od ojca
+- 100% dla synów, bo mitochondria są sprzężone z płcią
+- 25%, bo choroba dziedziczy się w sposób recesywny
+! Mitochondria zygoty pochodzą z cytoplazmy komórki jajowej.
+? Komórki mięśnia sercowego mają bardzo dużo mitochondriów. Jaki jest związek z ich funkcją?
++ Ciągłe skurcze wymagają dużej ilości ATP
+- Ciągłe skurcze wymagają dużej ilości CO₂
+- Mitochondria są źródłem jonów Ca²⁺ z pokarmu
+- Mitochondria budują włókna kurczliwe serca
+! Mitochondria wytwarzają ATP w oddychaniu tlenowym, a ATP jest niezbędny do skurczu.
+? Jaki jest sens pofałdowania wewnętrznej błony mitochondrium?
++ Więcej miejsca dla białek łańcucha oddechowego i syntazy ATP
+- Więcej miejsca dla enzymów glikolizy i rybosomów 80S
+- Mniejsza powierzchnia, przez którą uciekają protony z matriks
+- Łatwiejsze wnikanie glukozy, która jest utleniana w matriks
+! Glikoliza zachodzi w cytozolu, a do mitochondrium wnika pirogronian, nie glukoza.
+? Bulwa ziemniaka zzieleniała na świetle. Co zaszło?
++ Amyloplasty przekształciły się w chloroplasty
+- Chromoplasty przekształciły się w amyloplasty
+- Mitochondria przekształciły się w chloroplasty
+- Skrobia przekształciła się w chlorofil
+! Plastydy mogą się wzajemnie przekształcać. Skrobia jest cukrem i nie zmienia się w barwnik.
+? Amyloplasty w czapeczce korzenia opadają zgodnie z siłą ciężkości. Jakie to ma znaczenie?
++ Korzeń rozpoznaje kierunek grawitacji i rośnie w dół
+- Korzeń rozpoznaje kierunek światła i rośnie w jego stronę
+- Skrobia zagęszcza cytoplazmę i blokuje wzrost korzenia
+- Skrobia z czapeczki uwalnia się do gleby i wabi grzyby
+! Opadające ziarna skrobi (statolity) umożliwiają geotropizm. O statolitach było na maturze w 2025 roku.
+? Siewka wykiełkowana w ciemności jest żółta. Co stanie się po wystawieniu jej na światło?
++ Etioplasty przekształcą się w chloroplasty
+- Etioplasty przekształcą się w mitochondria
+- Chromoplasty przekształcą się w etioplasty
+- Karotenoidy przekształcą się w chlorofil
+! Światło jest potrzebne do powstania chlorofilu i tylakoidów.
+? Gdzie zachodzi faza zależna od światła, a gdzie cykl Calvina?
++ W błonach tylakoidów i w stromie
+- W stromie i w błonach tylakoidów
+- W matriks i w błonach grzebieni
+- W błonach tylakoidów i w cytozolu
+! Barwniki i syntaza ATP są w tylakoidach, a enzymy wiążące CO₂ w stromie.
+? Według teorii endosymbiozy wewnętrzna błona mitochondrium pochodzi:
++ od błony pochłoniętej bakterii
+- od błony komórki gospodarza
+- od otoczki jądrowej gospodarza
+- od tylakoidów pochłoniętej sinicy
+! Zewnętrzna błona odpowiada błonie pęcherzyka, w którym bakteria została zamknięta.
+? Komórka roślinna w liściu ma i chloroplasty, i mitochondria. Dlaczego potrzebuje mitochondriów?
++ Dostarczają ATP do procesów w całej komórce, także nocą
+- Dostarczają chloroplastom tlenu potrzebnego do fotolizy
+- Magazynują glukozę wytworzoną podczas fotosyntezy
+- Wytwarzają NADPH potrzebny do cyklu Calvina
+! ATP z chloroplastów jest zużywany głównie w cyklu Calvina. Oddychanie zachodzi przez całą dobę.
+? Defekt mitochondriów zmniejsza syntezę ATP. Dlaczego we krwi pacjenta rośnie stężenie mleczanu?
++ Komórki intensywniej prowadzą glikolizę, a pirogronian redukują do mleczanu
+- Komórki intensywniej prowadzą cykl Krebsa, którego produktem jest mleczan
+- Mleczan nie może być syntetyzowany, więc uwalnia się z mitochondriów
+- Komórki zużywają mleczan zamiast glukozy, dlatego trafia on do krwi
+! Gdy oddychanie tlenowe jest niewydolne, fermentacja odtwarza NAD⁺. Wątek ten był na maturze w 2024 roku.
+? Dojrzewająca papryka zmienia kolor z zielonego na czerwony. Które zdanie to opisuje?
++ Ubywa chlorofilu, a w chromoplastach przybywa karotenoidów
+- Ubywa karotenoidów, a w chloroplastach przybywa chlorofilu
+- Antocyjany z wakuoli przechodzą do chloroplastów
+- Chloroplasty pękają, a chlorofil utlenia się na czerwono
+! Chloroplasty przekształcają się w chromoplasty, a barwa sprzyja rozsiewaniu nasion przez zwierzęta.
+? Na mikrofotografii organellum ma dwie błony, a wewnątrz stosy spłaszczonych pęcherzyków. Co to jest?
++ Chloroplast z granami
+- Mitochondrium z grzebieniami
+- Struktura Golgiego z cysternami
+- Jądro komórkowe z chromatyną
+! Struktura Golgiego też wygląda jak stos cystern, ale nie otaczają jej dwie błony.
+# 3.6
+? Komórkom podano znakowane aminokwasy. W jakiej kolejności pojawi się radioaktywność w drodze białka wydzielniczego?
++ Siateczka szorstka, aparat Golgiego, pęcherzyki, otoczenie komórki
+- Aparat Golgiego, siateczka szorstka, pęcherzyki, otoczenie komórki
+- Siateczka gładka, lizosomy, aparat Golgiego, otoczenie komórki
+- Jądro komórkowe, aparat Golgiego, siateczka szorstka, pęcherzyki
+! Białko powstaje na rybosomach siateczki, a w aparacie Golgiego jest modyfikowane i sortowane.
+? Lek zablokował pompę protonową w błonie lizosomów. Dlaczego trawienie ustało?
++ Wzrosło pH lizosomu, a jego enzymy działają w środowisku kwaśnym
+- Spadło pH lizosomu, a jego enzymy działają w środowisku zasadowym
+- Do lizosomu nie dociera ATP, który jest substratem trawienia
+- Enzymy lizosomu wypłynęły do cytozolu i strawiły komórkę
+! Pompa wprowadza H⁺ do lizosomu. Zależność tę sprawdzano na maturze w czerwcu 2025 roku.
+? Dlaczego pęknięcie jednego lizosomu zwykle nie zabija komórki?
++ W cytozolu pH jest prawie obojętne i enzymy słabo działają
+- W cytozolu pH jest bardzo kwaśne i enzymy denaturują
+- Enzymy lizosomu trawią tylko składniki obcych bakterii
+- Enzymy lizosomu wymagają kontaktu ze światłem jelita
+! To przykład korzyści z kompartmentacji: różne przedziały mają różne pH.
+? Po długim przyjmowaniu leku w hepatocytach przybyło siateczki gładkiej. Dlaczego?
++ Siateczka gładka uczestniczy w unieszkodliwianiu leków
+- Siateczka gładka wytwarza białka, które wiążą leki
+- Siateczka gładka magazynuje leki i oddaje je do krwi
+- Siateczka gładka wytwarza ATP do transportu leków
+! W wątrobie jej enzymy przekształcają toksyny. Dlatego ta sama dawka może z czasem słabiej działać.
+? Które organellum będzie szczególnie rozwinięte w komórkach jąder wytwarzających testosteron?
++ Siateczka gładka
+- Siateczka szorstka
+- Lizosom
+- Jąderko
+! Testosteron jest steroidem, a więc lipidem, a te powstają w siateczce gładkiej.
+? Co łączy siateczkę, aparat Golgiego, lizosomy i błonę komórkową w jeden system?
++ Wymiana fragmentów błon za pomocą pęcherzyków
+- Wspólny DNA, który koduje ich białka błonowe
+- Obecność rybosomów na powierzchni każdej z nich
+- Dwie błony, których budowa jest u nich identyczna
+! CKE wymaga rozumienia błon wewnątrzkomórkowych jako zintegrowanego systemu.
+? Pantofelka przeniesiono z wody słodkiej do lekko zasolonej. Jak zmieni się praca wodniczek tętniących?
++ Będą kurczyć się rzadziej, bo napływa mniej wody
+- Będą kurczyć się częściej, bo napływa więcej wody
+- Będą kurczyć się częściej, bo muszą usuwać sól
+- Będą kurczyć się tak samo, bo błona nie przepuszcza wody
+! Różnica stężeń zmalała, więc osmotyczny napływ wody jest mniejszy.
+? Roślina zwiędła, a po podlaniu odzyskała jędrność. Która struktura miała w tym największy udział?
++ Wakuola, która wypełniła się wodą i napiera na ścianę
+- Mitochondrium, które wytworzyło ATP do pompowania wody
+- Lizosom, który pękł i uwolnił nagromadzoną wodę
+- Aparat Golgiego, który wydzielił wodę do ściany komórkowej
+! Turgor wynika z ciśnienia protoplastu na ścianę komórkową.
+? Rybosomy wolne w cytozolu wytwarzają głównie:
++ białka działające w cytozolu, np. enzymy glikolizy
+- białka wydzielane z komórki, np. enzymy trawienne
+- białka lizosomów i białka błony komórkowej
+- lipidy błonowe i hormony steroidowe
+! Białka wydzielnicze, błonowe i lizosomalne powstają na siateczce szorstkiej.
+? Makrofag pochłonął bakterię. Co dzieje się dalej?
++ Pęcherzyk z bakterią łączy się z lizosomem
+- Pęcherzyk z bakterią łączy się z jądrem
+- Bakteria przenika do cytozolu i jest tam trawiona
+- Bakteria zostaje strawiona w mitochondriach
+! Trawienie odbywa się w zamkniętym przedziale, dzięki czemu enzymy nie niszczą komórki.
+? Do kawałka surowej wątroby dodano H₂O₂ i pojawiła się piana. Co ją tworzy i jaki enzym działa?
++ Tlen, katalaza
+- Wodór, katalaza
+- Dwutlenek węgla, amylaza
+- Tlen, lipaza
+! Katalaza rozkłada H₂O₂ na wodę i tlen. Żarzące się łuczywko zapaliłoby się w tym gazie.
+? Która struktura nie jest otoczona błoną?
++ Rybosom
+- Peroksysom
+- Wakuola
+- Lizosom
+! Rybosom zbudowany jest z rRNA i białek.
+? Szkorbut wynika z niedoboru witaminy C, niezbędnej do modyfikacji kolagenu. Jaki jest skutek?
++ Włókna kolagenu są słabsze, więc naczynia łatwiej pękają
+- Włókna kolagenu są grubsze, więc naczynia się zwężają
+- Kolagen zamienia się w elastynę, więc skóra się rozciąga
+- Kolagen gromadzi się we krwi, więc krew szybciej krzepnie
+! Bez hydroksylacji potrójna helisa jest nietrwała. Objawem są m.in. krwawienia z dziąseł.
+? Komórka roślinna gromadzi w wakuoli toksyczne alkaloidy. Dlaczego sama się nie zatruwa?
++ Tonoplast oddziela je od cytozolu
+- Ściana komórkowa natychmiast je pochłania
+- Alkaloidy działają tylko w chloroplastach
+- Rybosomy rozkładają alkaloidy w cytozolu
+! Kompartmentacja umożliwia magazynowanie związków, które chronią roślinę przed zjadaniem.
+? Mikrofotografia pokazuje stos spłaszczonych cystern, od których odrywają się pęcherzyki, bez rybosomów. Co robi ta struktura?
++ Modyfikuje i sortuje białka oraz lipidy
+- Syntetyzuje białka na podstawie mRNA
+- Wytwarza ATP w obecności tlenu
+- Przechowuje i powiela DNA komórki
+! To aparat Golgiego. Brak rybosomów odróżnia go od siateczki szorstkiej.
+# 3.7
+? Penicylina hamuje syntezę mureiny. Dlaczego nie działa na grzybicę skóry?
++ Ściana komórek grzybów zawiera chitynę, a nie mureinę
+- Komórki grzybów nie mają ściany komórkowej ani błony
+- Grzyby rozkładają mureinę szybciej, niż działa penicylina
+- Ściana komórek grzybów jest zbudowana z grubej mureiny
+! Antybiotyk działa tylko na organizmy mające strukturę, którą atakuje.
+? Bakterie traktowane penicyliną pękają w środowisku hipotonicznym. Dlaczego?
++ Osłabiona ściana nie wytrzymuje ciśnienia napływającej wody
+- Osłabiona błona aktywnie wypompowuje wodę z komórki
+- Penicylina zwiększa stężenie soli w otoczeniu bakterii
+- Penicylina rozkłada DNA, który utrzymuje kształt komórki
+! W środowisku izotonicznym takie bakterie mogłyby przetrwać dłużej.
+? Czym różni się ściana wtórna od pierwotnej?
++ Jest grubsza, ma więcej celulozy i powstaje po zakończeniu wzrostu
+- Jest cieńsza, ma więcej pektyn i powstaje na początku wzrostu
+- Jest grubsza, ma więcej wody i odkłada się na zewnątrz pierwotnej
+- Jest cieńsza, zawiera chitynę i występuje tylko u młodych komórek
+! Ściana wtórna odkłada się od strony protoplastu, czyli wewnątrz ściany pierwotnej.
+? Naczynia drewna są martwe, a mimo to przewodzą wodę. Która cecha im to umożliwia?
++ Zdrewniałe ściany i brak protoplastu
+- Elastyczne ściany i duża wakuola
+- Skorkowaciałe ściany i liczne mitochondria
+- Cienkie ściany i żywa cytoplazma
+! Lignina zapobiega zapadaniu się naczyń, a brak protoplastu zmniejsza opór przepływu.
+? Dlaczego skórka owocu jabłka ogranicza utratę wody?
++ Pokrywa ją kutykula z kutyny i wosków
+- Pokrywa ją gruba warstwa ligniny i chityny
+- Jej ściany są zbudowane wyłącznie z celulozy
+- Jej komórki aktywnie pompują wodę do środka
+! Kutyna i woski są hydrofobowe. Celuloza sama nie zatrzymuje wody.
+? Dojrzewający owoc mięknie. Rozkład czego za to odpowiada?
++ Pektyn blaszki środkowej
+- Ligniny ścian wtórnych
+- Chityny ścian pierwotnych
+- Glikogenu w wakuolach
+! Pektyny spajają sąsiednie komórki. Po ich rozkładzie komórki łatwo się rozdzielają.
+? Wirus roślinny rozprzestrzenia się z komórki do komórki bez niszczenia ścian. Którędy?
++ Przez plazmodesmy
+- Przez pory jądrowe
+- Przez aparaty szparkowe
+- Przez blaszkę środkową
+! Plazmodesmy łączą cytoplazmę sąsiednich komórek i przechodzą przez ściany.
+? Która funkcja ściany komórkowej jest najważniejsza dla glonu żyjącego w wodzie słodkiej?
++ Ochrona komórki przed pęknięciem
+- Aktywne pobieranie jonów z wody
+- Przeprowadzanie fotolizy wody
+- Selektywne przepuszczanie wody
+! Woda słodka jest hipotoniczna. Selektywną barierą jest błona, a nie ściana.
+? Korek dobrze izoluje i nie przepuszcza wody. Dlaczego jego komórki są martwe?
++ Suberyna w ścianach odcięła dopływ wody i gazów
+- Lignina w ścianach rozpuściła błonę komórkową
+- Pektyny w ścianach pobrały z komórek cały tlen
+- Kutyna w ścianach zatrzymała podziały mitotyczne
+! Skorkowaciałe ściany są nieprzepuszczalne, a martwe komórki wypełnia powietrze, które izoluje.
+? Które przyporządkowanie składnika ściany do organizmu jest poprawne?
++ Mureina: bakterie; chityna: grzyby; celuloza: rośliny
+- Mureina: grzyby; chityna: bakterie; celuloza: rośliny
+- Mureina: rośliny; chityna: grzyby; celuloza: bakterie
+- Mureina: bakterie; chityna: rośliny; celuloza: grzyby
+! Chityna buduje także oskórek stawonogów.
+? Bakterie Gram-ujemne są często mniej wrażliwe na penicylinę. Dlaczego?
++ Dodatkowa błona zewnętrzna utrudnia dostęp do mureiny
+- Gruba warstwa mureiny zatrzymuje cząsteczki leku
+- Ich ściana zawiera chitynę zamiast cienkiej mureiny
+- W ogóle nie mają mureiny ani innej ściany komórkowej
+! Mają cienką warstwę mureiny osłoniętą błoną zewnętrzną. Grubą mureinę mają bakterie Gram-dodatnie.
+? Dlaczego komórki zwierzęce mogą tworzyć pseudopodia, a roślinne nie?
++ Nie mają sztywnej ściany komórkowej
+- Nie mają filamentów aktynowych
+- Mają więcej mitochondriów i ATP
+- Mają mniej wody w cytozolu
+! Ściana usztywnia kształt komórki. Filamenty aktynowe są w obu typach komórek.
+? Z komórek liścia usunięto enzymatycznie ściany, a uzyskane protoplasty umieszczono w wodzie. Co się stanie?
++ Protoplasty napęcznieją i pękną
+- Protoplasty skurczą się i zginą
+- Protoplasty zachowają swój kształt
+- Protoplasty natychmiast odtworzą ściany
+! Bez ściany komórka roślinna zachowuje się w roztworze hipotonicznym jak erytrocyt.
+? Zielona łodyga jest wyprostowana, ale więdnie bez wody. Pień drzewa nie więdnie. Dlaczego?
++ Pień usztywnia lignina, a zieloną łodygę głównie turgor
+- Pień usztywnia turgor, a zieloną łodygę głównie lignina
+- Pień pobiera wodę bezpośrednio z powietrza przez korek
+- Pień nie zawiera wody, dlatego nie może jej utracić
+! Zdrewniałe ściany podtrzymują roślinę niezależnie od jej uwodnienia.
+? Dlaczego celuloza nadaje się na budulec, a skrobia nie?
++ Jej proste łańcuchy łączą się w trwałe włókna
+- Jej rozgałęzione łańcuchy łatwo ulegają trawieniu
+- Jej łańcuchy zawierają azot i są przez to twardsze
+- Jej łańcuchy są zwinięte w helisę i rozpuszczalne
+! Między równoległymi łańcuchami powstają liczne wiązania wodorowe.
+# 3.8
+? Komórka w fazie G1 zawiera 6 pg DNA. Ile DNA ma w metafazie mitozy?
++ 12 pg
+- 6 pg
+- 3 pg
+- 24 pg
+! DNA podwoił się w fazie S, a chromatydy rozdzielą się dopiero w anafazie i trafią do różnych komórek.
+? Dlaczego replikacja DNA musi poprzedzać mitozę?
++ Aby obie komórki potomne otrzymały komplet informacji genetycznej
+- Aby obie komórki potomne otrzymały różne zestawy alleli
+- Aby liczba chromosomów w komórkach potomnych się podwoiła
+- Aby chromosomy homologiczne mogły utworzyć biwalenty
+! Bez replikacji ilość DNA w komórkach malałaby z każdym podziałem.
+? Komórka ma 2n = 10. Ile chromosomów i cząsteczek DNA jest w niej w metafazie mitozy?
++ 10 chromosomów i 20 cząsteczek DNA
+- 20 chromosomów i 20 cząsteczek DNA
+- 10 chromosomów i 10 cząsteczek DNA
+- 5 chromosomów i 10 cząsteczek DNA
+! Każdy chromosom ma dwie chromatydy, a każda chromatyda to jedna cząsteczka DNA.
+? Aktywne białko Rb hamuje przejście z fazy G1 do S. Jaki skutek ma utrata obu kopii jego genu?
++ Komórka dzieli się bez kontroli
+- Komórka przestaje się dzielić
+- Komórka od razu ulega apoptozie
+- Komórka przechodzi w fazę G0
+! Rb działa jak hamulec cyklu. Jego brak sprzyja nowotworom, np. siatkówczakowi (matura 2022).
+? Mutacja unieczynniła białko p53. Dlaczego zwiększa to ryzyko nowotworu?
++ Komórki z uszkodzonym DNA nadal się dzielą
+- Komórki z uszkodzonym DNA szybciej obumierają
+- Komórki przestają replikować DNA przed podziałem
+- Komórki nie wytwarzają wrzeciona podziałowego
+! p53 zatrzymuje cykl lub kieruje komórkę na drogę apoptozy, gdy DNA jest uszkodzony.
+? Chromatydy siostrzane rozdzieliły się i wędrują do biegunów. Jaka to faza i co było bezpośrednio przed nią?
++ Anafaza, a przed nią metafaza
+- Metafaza, a przed nią profaza
+- Telofaza, a przed nią anafaza
+- Anafaza, a przed nią profaza
+! W metafazie chromosomy są ustawione w płaszczyźnie równikowej, a potem pękają połączenia chromatyd.
+? Do badania kariotypu używa się komórek w metafazie. Dlaczego?
++ Chromosomy są wtedy najsilniej skondensowane i dobrze widoczne
+- Chromosomy są wtedy rozluźnione i można odczytać ich geny
+- W tej fazie w komórce jest najmniej chromosomów do policzenia
+- W tej fazie chromosomy homologiczne tworzą widoczne pary
+! W mitozie homologi nie łączą się w pary. Pary układa się dopiero na zdjęciu.
+? Komórkę potraktowano kolchicyną, która blokuje powstawanie wrzeciona. Co może z niej powstać?
++ Komórka z podwojoną liczbą chromosomów
+- Dwie komórki haploidalne
+- Cztery komórki o różnych allelach
+- Komórka pozbawiona jądra i DNA
+! DNA jest zreplikowany, ale chromatydy nie trafiają do osobnych komórek. Tak uzyskuje się poliploidy.
+? Jak przebiega cytokineza komórki roślinnej?
++ Pęcherzyki Golgiego tworzą przegrodę od środka komórki
+- Pierścień aktynowy przewęża komórkę od zewnątrz
+- Ściana komórkowa pęka w połowie i się rozsuwa
+- Wrzeciono rozrywa błonę podczas skracania się
+! Sztywna ściana uniemożliwia przewężenie, które zachodzi w komórkach zwierzęcych.
+? Dlaczego apoptoza nie wywołuje stanu zapalnego, a nekroza tak?
++ Zawartość komórki pozostaje zamknięta w ciałkach apoptotycznych
+- Zawartość komórki jest natychmiast wydalana z moczem
+- Komórka pęcznieje i uwalnia enzymy do przestrzeni wokół
+- Komórka dzieli się na dwie mniejsze, żywe komórki
+! Ciałka są pochłaniane przez fagocyty. W nekrozie zawartość komórki wylewa się i drażni tkanki.
+? W elektroforezie DNA widać regularną „drabinkę” fragmentów. O jakim procesie świadczy?
++ Apoptozie, bo DNA jest cięty między nukleosomami
+- Nekrozie, bo DNA jest cięty między nukleosomami
+- Replikacji, bo DNA jest kopiowany po fragmencie
+- Mitozie, bo DNA jest dzielony na chromosomy
+! W nekrozie DNA rozpada się przypadkowo i daje smugę. Podobne zadanie z matury 2025 rozwiązało tylko 26% zdających.
+? Rozwój palców u zarodka człowieka wymaga apoptozy. Dlaczego?
++ Usuwane są komórki błony łączącej palce
+- Zwiększa się liczba komórek między palcami
+- Usuwane są uszkodzone komórki kości palców
+- Komórki palców wymieniają się genami
+! Apoptoza to zaprogramowany proces, niezbędny do prawidłowego rozwoju.
+? Komórki korzenia cebuli liczono pod mikroskopem. Najwięcej było w interfazie. Co z tego wynika?
++ Interfaza trwa najdłużej w cyklu komórkowym
+- Interfaza jest najkrótszą fazą cyklu komórkowego
+- W korzeniu cebuli komórki nigdy się nie dzielą
+- Większość komórek korzenia utraciła chromosomy
+! Im dłużej trwa faza, tym większy odsetek komórek w niej spotykamy.
+? Po co komórkom zdolność zatrzymania cyklu w punktach kontrolnych?
++ Aby naprawić DNA, zanim zostanie przekazany dalej
+- Aby zwiększyć liczbę mutacji w komórkach potomnych
+- Aby skrócić czas trwania interfazy w każdej tkance
+- Aby zmniejszyć ilość DNA przed rozpoczęciem podziału
+! Kontrola ogranicza powielanie błędów. Po nieudanej naprawie komórka może ulec apoptozie.
+? Komórka 2n = 4 dzieli się mitotycznie. Jaki będzie zestaw chromosomów każdej komórki potomnej?
++ 4 chromosomy jednochromatydowe
+- 4 chromosomy dwuchromatydowe
+- 2 chromosomy jednochromatydowe
+- 2 chromosomy dwuchromatydowe
+! W anafazie rozdzielają się chromatydy, więc liczba chromosomów się nie zmienia.
+# 3.9
+? Komórka w fazie G1 zawiera 2c DNA. Ile DNA ma każda komórka po pierwszym podziale mejotycznym?
++ 2c
+- 1c
+- 4c
+- 8c
+! W fazie S ilość DNA rośnie do 4c, po I podziale wynosi 2c, a dopiero po II podziale 1c.
+? Co odróżnia anafazę I mejozy od anafazy mitozy?
++ Rozchodzą się całe chromosomy homologiczne
+- Rozchodzą się chromatydy siostrzane
+- Rozchodzą się pojedyncze nici DNA
+- Chromosomy pozostają w płaszczyźnie równika
+! W anafazie mitozy i anafazie II rozdzielają się chromatydy.
+? Komórka o 2n = 8. Ile chromosomów i cząsteczek DNA ma komórka po I podziale mejotycznym?
++ 4 chromosomy i 8 cząsteczek DNA
+- 4 chromosomy i 4 cząsteczki DNA
+- 8 chromosomów i 8 cząsteczek DNA
+- 8 chromosomów i 16 cząsteczek DNA
+! Chromosomów jest o połowę mniej, ale każdy nadal ma dwie chromatydy.
+? Dlaczego rodzeństwo (poza bliźniętami jednojajowymi) różni się genetycznie?
++ Mejoza i losowe zapłodnienie tworzą różne kombinacje alleli
+- Mitoza w zarodku losowo rozdziela chromosomy homologiczne
+- Każde dziecko dostaje inną liczbę chromosomów od matki
+- Każde dziecko dostaje geny tylko od jednego z rodziców
+! W mejozie działają crossing-over i niezależna segregacja chromosomów.
+? W jakiej fazie zachodzi crossing-over i między czym?
++ W profazie I, między chromatydami chromosomów homologicznych
+- W profazie II, między chromatydami siostrzanymi chromosomu
+- W metafazie I, między chromosomami niehomologicznymi
+- W interfazie, między nićmi tej samej cząsteczki DNA
+! Wymiana wymaga wcześniejszego ułożenia się homologów w pary, czyli koniugacji.
+? Dlaczego muł (62 + 64 chromosomy rodziców) jest zwykle bezpłodny?
++ Chromosomy rodziców nie tworzą prawidłowych par w mejozie
+- Chromosomy rodziców nie mogą się replikować przed mitozą
+- Komórki muła nie mogą dzielić się mitotycznie
+- Komórki muła zawierają zbyt mało mitochondriów
+! Gamety zwykle nie powstają prawidłowo. Mitoza zachodzi, bo nie wymaga par homologicznych.
+? Gameta człowieka ma 24 chromosomy. Co mogło się wydarzyć?
++ Nie rozeszła się para chromosomów homologicznych
+- Zaszedł crossing-over między dwoma homologami
+- DNA nie zreplikował się przed mejozą
+- Zaszła dodatkowa replikacja między podziałami
+! Nondysjunkcja może też dotyczyć chromatyd w anafazie II. Po zapłodnieniu powstaje trisomia.
+? Jaką rolę odgrywa mejoza w cyklu życiowym organizmów rozmnażających się płciowo?
++ Umożliwia zachowanie stałej liczby chromosomów w pokoleniach
+- Umożliwia podwajanie liczby chromosomów w każdym pokoleniu
+- Zapewnia wzrost ciała i gojenie się uszkodzonych tkanek
+- Zapewnia powstawanie potomstwa identycznego z rodzicem
+! Bez redukcji liczba chromosomów podwajałaby się przy każdym zapłodnieniu.
+? Komórka roślinna n dzieli się i powstają dwie komórki n. Jaki to podział?
++ Mitoza, bo liczba chromosomów się nie zmieniła
+- Mejoza, bo powstały komórki haploidalne
+- Mejoza, bo komórka macierzysta była haploidalna
+- Mitoza, bo u roślin mejoza w ogóle nie zachodzi
+! Haploidalny gametofit rośnie i wytwarza gamety przez mitozę. Mejoza wymaga komórki 2n.
+? Ile różnych gamet (bez crossing-over) może wytworzyć organizm o 2n = 8?
++ 16
+- 8
+- 4
+- 64
+! Liczba kombinacji to 2ⁿ, a tu n = 4, więc 2⁴ = 16.
+? Na schemacie w płaszczyźnie równikowej leżą pary chromosomów homologicznych. Jaka to faza?
++ Metafaza I mejozy
+- Metafaza II mejozy
+- Metafaza mitozy
+- Anafaza I mejozy
+! W metafazie mitozy i metafazie II ustawiają się pojedyncze chromosomy, a nie biwalenty.
+? Między I a II podziałem mejotycznym nie ma fazy S. Dlaczego to ważne?
++ Dzięki temu gamety mają 1n i 1c
+- Dzięki temu gamety mają 2n i 2c
+- Dzięki temu zachodzi crossing-over
+- Dzięki temu powstają dwie, a nie cztery komórki
+! Druga replikacja zniweczyłaby zmniejszenie ilości DNA.
+? Które potomstwo będzie zróżnicowane genetycznie?
++ Powstałe z zapłodnionych jaj dwóch osobników
+- Powstałe przez pączkowanie jednej stułbi
+- Powstałe z rozłogów jednej truskawki
+- Powstałe przez podział jednego pierwotniaka
+! Rozmnażanie bezpłciowe opiera się na mitozie, więc potomstwo jest klonem.
+? Komórka po replikacji ma 40 chromatyd. Ile chromosomów będzie miała gameta?
++ 10
+- 20
+- 40
+- 5
+! 40 chromatyd to 20 chromosomów dwuchromatydowych (2n), więc n = 10.
+? Pierwszy podział mejotyczny nazywa się redukcyjnym. Co ulega redukcji?
++ Liczba chromosomów z 2n do n
+- Liczba chromatyd w chromosomie z 2 do 1
+- Długość chromosomów o połowę
+- Liczba genów w każdym chromosomie
+! Chromatydy rozdzielają się dopiero w drugim podziale.

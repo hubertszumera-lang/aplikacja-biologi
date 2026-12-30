@@ -2,7 +2,7 @@
 
 Aplikacje do nauki biologii (zakres rozszerzony, klasa 1).
 
-- `biologia-rozszerzona/` — główna aplikacja według podręcznika „Biologia na czasie 1”, zakres rozszerzony: 4 działy, 28 tematów, streszczenia, 425 fiszek z powtórkami w odstępach, mini-testy, plan nauki na godzinę dziennie i zakładka „Komórka” z interaktywnym schematem komórki. Treść kursu jest w tym samym pliku (`window.KURS`), bez fragmentów oznaczonych w podręczniku nożyczkami (treści niewymagane od września 2024).
+- `biologia-rozszerzona/` — główna aplikacja według podręcznika „Biologia na czasie 1”, zakres rozszerzony: 4 działy, 28 tematów, streszczenia, 541 fiszek pod maturę z powtórkami w odstępach, testy tematów (420 pytań z wyjaśnieniami, źródło: `testy/p1.txt`–`p4.txt`, wbudowuje je `testy/wbuduj_pytania.py`), obsługa klawiaturą (spacja odwraca fiszkę, 1–4 wybiera odpowiedź), plan nauki na godzinę dziennie i zakładka „Komórka” z interaktywnym schematem komórki. Treść kursu jest w tym samym pliku (`window.KURS`), bez fragmentów oznaczonych w podręczniku nożyczkami (treści niewymagane od września 2024).
 - `komorka-od-srodka/` — pierwsza, prostsza aplikacja (schemat komórki, fiszki, quiz). Jej schemat jest już wbudowany w główną aplikację.
 
 ## Instalacja jako aplikacja (Windows, Android, iPhone)
